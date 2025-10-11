@@ -4,3 +4,6 @@
 
 > <br> TusoAI: Agentic Optimization for Scientific Methods </br>
 > <br> https://arxiv.org/abs/2509.23986 </br>
+
+> <br> Towards agentic science for advancing scientific discovery </br>
+> <br> https://www.nature.com/articles/s42256-025-01110-x </br>
