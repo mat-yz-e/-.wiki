@@ -1,1 +1,6 @@
-Hi
+
+> <br> Code World Models for General Game Playing </br>
+> <br> https://arxiv.org/abs/2510.04542 </br>
+
+> <br> Symbolic World Models in Lean 4 for Reinforcement Learning </br>
+> <br> https://openreview.net/forum?id=CBFAMnax09&noteId=CBFAMnax09 </br>
