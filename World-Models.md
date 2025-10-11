@@ -7,3 +7,6 @@
 
 > <br> Imagined Autocurricula </br>
 > <br> https://arxiv.org/abs/2509.13341 </br>
+
+> <br> Uncovering Untapped Potential in Sample-Efficient World Model Agents </br>
+> <br> https://arxiv.org/abs/2502.11537v3 </br>
