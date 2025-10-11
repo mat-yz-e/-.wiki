@@ -9,4 +9,7 @@
 > <br> In-the-Flow Agentic System Optimization for Effective Planning and Tool Use </br>
 > <br> https://agentflow.stanford.edu </br>
 
+> <br> Weak-for-Strong: Training Weak Meta-Agent to Harness Strong Executors </br>
+> <br> https://arxiv.org/abs/2504.04785 </br>
+
 
