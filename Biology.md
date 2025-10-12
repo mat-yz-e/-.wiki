@@ -7,3 +7,6 @@
 
 > <br> How to go with the flow: flow matching in bioinformatics and computational biology </br>
 > <br> https://amorehead.github.io/assets/pdf/How_to_go_with_the_flow__flow_matching_in_bioinformatics_and_computational_biology.pdf </br>
+
+> <br> Molecular Simulations: The Fun Way to Predict Binding Affinity </br>
+> <br> https://blog.litefold.ai/mds </br>
