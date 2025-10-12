@@ -4,3 +4,6 @@
 
 > <br> Generative AI for computational chemistry: A roadmap to predicting emergent phenomena </br>
 > <br> https://www.pnas.org/doi/10.1073/pnas.2415655121 </br>
+
+> <br> fairchem by the FAIR Chemistry team </br>
+> <br> https://github.com/facebookresearch/fairchem </br>
