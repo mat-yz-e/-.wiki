@@ -10,7 +10,11 @@
 > <br> An alignment auditing agent capable of quickly exploring alignment hypothesis </br>
 > <br> https://github.com/safety-research/petri </br>
 
+> <br> GitVizz: Understand Any Codebase in Minutes, Not Hours </br> 
+> <br> https://github.com/adithya-s-k/GitVizz </br>
 
+> <br> AIO Sandbox - All-in-One Agent Sandbox Environment </br>
+> <br> https://github.com/agent-infra/sandbox </br>
 
 
 
