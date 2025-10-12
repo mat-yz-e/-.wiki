@@ -7,3 +7,6 @@
 
 > <br> Fireplexity v2 - AI search engine with web, news, and images </br>
 > <br> https://github.com/firecrawl/fireplexity </br>
+
+> <br> Building a web search engine from scratch in two months with 3 billion neural embeddings </br>
+> <br> https://blog.wilsonl.in/search-engine/ </br>
