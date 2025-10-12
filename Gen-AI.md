@@ -4,3 +4,9 @@
 
 > <br> Energy-Weighted Flow Matching: Unlocking Continuous Normalizing Flows for Efficient and Scalable Boltzmann Sampling </br>
 > <br> https://arxiv.org/abs/2509.03726 </br>
+
+> <br> Equilibrium Matching: Generative Modeling with Implicit Energy-Based Models </br> 
+> <br> https://arxiv.org/abs/2510.02300 </br>
+
+> <br> A Theoretical Analysis of Discrete Flow Matching Generative Models </br>
+> <br> https://arxiv.org/abs/2509.22623 </br>
