@@ -6,3 +6,6 @@
 > <br> https://arxiv.org/abs/2409.18359 </br>
 
 
+> <br> Discovery of Unstable Singularities </br>
+> <br> https://arxiv.org/abs/2509.14185 </br> 
+
