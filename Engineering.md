@@ -12,3 +12,6 @@
 > <br> An overview of Koopman-based control: From error bounds to closed-loop guarantees </br>
 > <br> https://arxiv.org/abs/2509.02839 </br>
 
+> <br> Topological classification of driven-dissipative nonlinear systems </br>
+> <br> https://www.science.org/doi/10.1126/sciadv.adt9311 </br>
+
