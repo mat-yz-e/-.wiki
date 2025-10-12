@@ -17,6 +17,9 @@
 > <br> Data-Driven Physical Simulations) seminars </br>
 > <br> https://www.librom.net/ddps.html </br>
 
+> <br> Flow Matching Meets PDEs: A Unified Framework for Physics-Constrained Generation </br>
+> <br> https://arxiv.org/abs/2506.08604 </br>
+
 > <br> Anant-Net: Breaking the curse of dimensionality with scalable and interpretable neural surrogate for high-dimensional PDEs </br>
 > <br> https://www.sciencedirect.com/science/article/pii/S0045782525006759 </br>
 
