@@ -25,3 +25,6 @@
 
 > <br> P3D: Scalable Neural Surrogates for High-Resolution 3D Physics Simulations with Global Context </br>
 > <br> https://arxiv.org/abs/2509.10186 </br>
+
+> <br> PINNeAPPle - PINNFactory </br>
+> <br> https://github.com/barrosyan/pinnfactory </br>
