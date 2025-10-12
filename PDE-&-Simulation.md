@@ -10,3 +10,6 @@
 
 > <br> Rollout-LaSDI: Enhancing the long-term accuracy of Latent Space Dynamics </br>
 > <br> https://arxiv.org/pdf/2509.08191 </br>
+
+> <br> Training of physical neural networks </br>
+> <br> https://www.nature.com/articles/s41586-025-09384-2 </br>
