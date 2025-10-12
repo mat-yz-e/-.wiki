@@ -4,3 +4,6 @@
 
 > <br> Approximate Controllability of Continuity Equation of Transformers </br> 
 > <br> https://ieeexplore.ieee.org/abstract/document/10540044 </br>
+
+> <br> Navigating the Latent Space Dynamics of Neural Models </br>
+> <br> https://arxiv.org/abs/2505.22785 </br>
