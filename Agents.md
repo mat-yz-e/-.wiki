@@ -12,4 +12,7 @@
 > <br> Weak-for-Strong: Training Weak Meta-Agent to Harness Strong Executors </br>
 > <br> https://arxiv.org/abs/2504.04785 </br>
 
+> <br>  An Asynchronous Coding Agent </br>
+> <br> https://jules.google/ </br>
+
 
