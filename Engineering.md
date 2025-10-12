@@ -15,3 +15,5 @@
 > <br> Topological classification of driven-dissipative nonlinear systems </br>
 > <br> https://www.science.org/doi/10.1126/sciadv.adt9311 </br>
 
+> <br> Stable Sparse Operator Inference for Nonlinear Structural Dynamics </br>
+> <br> https://arxiv.org/abs/2407.21672 </br>
