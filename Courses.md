@@ -5,4 +5,9 @@
 > <br> Agentic AI </br>
 > <br> https://www.deeplearning.ai/courses/agentic-ai </br>
 
+> <br> CS 4/5780: Intro to Machine Learning </br>
+> <br> https://www.cs.cornell.edu/courses/cs4780/2024sp/#Header </br>
+
+
+
 
