@@ -4,3 +4,7 @@
 
 > <br> Safe Flow Matching: Robot Motion Planning with Control Barrier Functions </br>
 > <br> https://arxiv.org/abs/2504.08661 </br>
+
+
+> <br> Dynamics-aware Diffusion Models for Planning and Control </br>
+> <br> https://arxiv.org/abs/2504.00236 </br>
