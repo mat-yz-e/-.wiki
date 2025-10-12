@@ -7,3 +7,6 @@
 
 > <br> Navigating the Latent Space Dynamics of Neural Models </br>
 > <br> https://arxiv.org/abs/2505.22785 </br>
+
+> <br> Understanding Optimization in Deep Learning with Central Flows </br>
+> <br> https://arxiv.org/abs/2410.24206 </br>
