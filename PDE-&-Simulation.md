@@ -19,3 +19,6 @@
 
 > <br> Anant-Net: Breaking the curse of dimensionality with scalable and interpretable neural surrogate for high-dimensional PDEs </br>
 > <br> https://www.sciencedirect.com/science/article/pii/S0045782525006759 </br>
+
+> <br> Physics informed neural network framework for unsteady discretized reduced order system </br>
+> <br> https://www.sciencedirect.com/science/article/abs/pii/S0898122125001944 </br>
