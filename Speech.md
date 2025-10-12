@@ -1,3 +1,15 @@
 
 > <br> Liquid Audio - Speech-to-Speech audio models by Liquid AI </br> 
 > <br> https://github.com/Liquid4All/liquid-audio </br>
+
+> <br> SoTA open-source TTS </br>
+> <br> https://github.com/resemble-ai/chatterbox </br>
+
+> <br> VibeVoice: A Frontier Open-Source Text-to-Speech Model </br>
+> <br> https://huggingface.co/microsoft/VibeVoice-1.5B </br>
+
+> <br> nvidia/diar_sortformer_4spk-v1 </br> 
+> <br> https://huggingface.co/nvidia/diar_sortformer_4spk-v1 </br>
+
+> <br> Hibiki: High-Fidelity Simultaneous Speech-To-Speech Translation </br>
+> https://github.com/kyutai-labs/hibiki </br>
