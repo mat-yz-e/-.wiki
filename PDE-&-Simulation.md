@@ -22,3 +22,6 @@
 
 > <br> Physics informed neural network framework for unsteady discretized reduced order system </br>
 > <br> https://www.sciencedirect.com/science/article/abs/pii/S0898122125001944 </br>
+
+> <br> P3D: Scalable Neural Surrogates for High-Resolution 3D Physics Simulations with Global Context </br>
+> <br> https://arxiv.org/abs/2509.10186 </br>
