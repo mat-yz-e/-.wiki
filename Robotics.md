@@ -1,3 +1,6 @@
 
 > <br> FlowMP: Learning Motion Fields for Robot Planning with Conditional Flow Matching </br>
 > <br> https://arxiv.org/abs/2503.06135 </br>
+
+> <br> Safe Flow Matching: Robot Motion Planning with Control Barrier Functions </br>
+> <br> https://arxiv.org/abs/2504.08661 </br>
