@@ -10,5 +10,7 @@
 
 🧭 *Head over to the sidebar to explore topics.*
 
+⭐️ If you find it useful, consider giving the project a star to support and encourage us!
+
 </div>
 
