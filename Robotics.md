@@ -8,3 +8,6 @@
 
 > <br> Dynamics-aware Diffusion Models for Planning and Control </br>
 > <br> https://arxiv.org/abs/2504.00236 </br>
+
+> <br> A Python based lightweight robot simulator for the development of algorithms in robotics navigation, control, and learning </br>
+> <br> https://github.com/hanruihua/ir-sim </br>
