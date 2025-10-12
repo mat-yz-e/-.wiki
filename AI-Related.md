@@ -1,3 +1,9 @@
 
 > <br> Self-replication and Computational Universality </br>
 > <br> https://arxiv.org/abs/2510.08342 </br>
+
+> <br> Fundamental of Virtual Memory </br> 
+> <br> https://nghiant3223.github.io/2025/05/29/fundamental_of_virtual_memory.html#fundamental-of-virtual-memory </br>
+
+> <br> The future of universities </br>
+> <br> https://www.nature.com/immersive/d41586-025-03086-5/index.html </br>
