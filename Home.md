@@ -2,7 +2,7 @@
 
 # 🌍 AI World
 
-**Curated list of AI papers, projects, and breakthroughs**
+**Selected list of AI papers, projects, and breakthroughs**
 
 📚 Papers • 🧪 Projects • 🤖 Agents • 🎨 Generative Models  
 
