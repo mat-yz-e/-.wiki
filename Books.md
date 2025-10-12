@@ -11,5 +11,8 @@
 > <br> The Hundred-Page Language Models Book </br>
 > <br> https://www.thelmbook.com </br>
 
+> <br> Differential Privacy in Artificial Intelligence: From Theory to Practice </br> 
+> <br> https://www.nowpublishers.com/article/BookDetails/9781638284765 </br>
+
 > <br> Open access books in AI, computing, applied math and related areas </br>
 > <br> https://github.com/unverciftci/books </br>
