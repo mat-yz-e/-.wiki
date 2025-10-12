@@ -1,4 +1,7 @@
 
+> <br> Accelerating Porous Media Flow Simulations With Fourier Neural Operators: An Application to Geologic Storage of CO2 </br>
+> <br> https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adts.202500747 </br>
+
 > <br> One-shot learning for solution operators of partial differential equations </br>
 > <br> https://www.nature.com/articles/s41467-025-63076-z </br>
 
