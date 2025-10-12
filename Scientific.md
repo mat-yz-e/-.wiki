@@ -7,3 +7,6 @@
 
 > <br> Towards agentic science for advancing scientific discovery </br>
 > <br> https://www.nature.com/articles/s42256-025-01110-x </br>
+
+> <br> Beyond backpropagation: JAX's symbolic power unlocks new frontiers in scientific computing </br>
+> <br> https://developers.googleblog.com/en/jax-symbolic-power-unlocks-new-frontiers-in-scientific-computing </br>
