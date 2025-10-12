@@ -7,6 +7,9 @@
 > <br> The Next Horizon of System Intelligence </br>
 > <br> https://www.sigops.org/2025/the-next-horizon-of-system-intelligence </br>
 
+> <br> An alignment auditing agent capable of quickly exploring alignment hypothesis </br>
+> <br> https://github.com/safety-research/petri </br>
+
 
 
 
