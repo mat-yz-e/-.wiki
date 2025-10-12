@@ -17,3 +17,6 @@
 
 > <br> Stable Sparse Operator Inference for Nonlinear Structural Dynamics </br>
 > <br> https://arxiv.org/abs/2407.21672 </br>
+
+> <br> Hamiltonian Theory and Computation of Optimal Probability Density Control in High Dimensions </br> 
+> <br> https://arxiv.org/abs/2505.18362 </br>
