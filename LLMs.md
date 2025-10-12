@@ -4,3 +4,6 @@
 
 > <br> GEPA: System Optimization through Reflective Text Evolution </br>
 > <br> https://github.com/gepa-ai/gepa </br>
+
+> <br> LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures </br>
+> <br> https://arxiv.org/abs/2509.14252 </br>
