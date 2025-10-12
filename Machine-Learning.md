@@ -4,3 +4,6 @@
 
 > <br> Least squares variational inference </br>
 > <br> https://arxiv.org/abs/2502.18475 </br>
+
+> <br> One Sample is Enough to Make Conformal Prediction Robust </br>
+> <br> https://arxiv.org/abs/2506.16553 </br>
