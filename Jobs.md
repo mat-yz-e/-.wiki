@@ -1,5 +1,5 @@
 
-> <br> https://www.linkedin.com/posts/ioannis-alexandros-antonoglou-45393253_today-were-sharing-the-next-phase-of-reflection-activity-7382092400401395713-wc5_? </br>
+> <br> https://www.linkedin.com/posts/ioannis-alexandros-antonoglou-45393253_today-were-sharing-the-next-phase-of-reflection-activity-7382092400401395713-wc5_ </br>
 
 > <br> https://www.linkedin.com/posts/activity-7382789720373735424-tTYN? </br>
 
