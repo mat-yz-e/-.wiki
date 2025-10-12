@@ -13,3 +13,6 @@
 
 > <br> Training of physical neural networks </br>
 > <br> https://www.nature.com/articles/s41586-025-09384-2 </br>
+
+> <br> Data-Driven Physical Simulations) seminars </br>
+> <br> https://www.librom.net/ddps.html </br>
