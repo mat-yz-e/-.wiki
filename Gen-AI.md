@@ -10,3 +10,6 @@
 
 > <br> A Theoretical Analysis of Discrete Flow Matching Generative Models </br>
 > <br> https://arxiv.org/abs/2509.22623 </br>
+
+> <br> TinyWorlds is a minimal autoregressive world model built on Google Deepmind's Genie Architecture </br>
+> <br> https://github.com/AlmondGod/tinyworlds </br>
