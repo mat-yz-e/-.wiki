@@ -12,7 +12,6 @@
 > <br> https://introml.mit.edu/notes/ </br>
 
 > <br> Generative AI Course </br>
-Generative AI Course
 > <br> https://www.cs.cmu.edu/~mgormley/courses/10423 </br>
 
 
