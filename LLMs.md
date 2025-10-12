@@ -1,4 +1,7 @@
 
+> <br> RND1: Scaling Diffusion Language Models </br>
+> <br> https://github.com/RadicalNumerics/RND1 </br>
+
 > <br> CS 329X: Human-Centered LLMs </br>
 > <br> https://web.stanford.edu/class/cs329x </br>
 
@@ -7,3 +10,14 @@
 
 > <br> LLM-JEPA: Large Language Models Meet Joint Embedding Predictive Architectures </br>
 > <br> https://arxiv.org/abs/2509.14252 </br>
+
+> <br> Regression Language Models for Code </br>
+> <br> https://arxiv.org/abs/2509.26476 </br>
+
+> <br> Learning to Reason for Hallucination Span Detection </br>
+> <br> https://arxiv.org/abs/2510.02173 </br>
+
+> <br> Prompt optimization can enable AI control research </br> 
+> <br> https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research </br>
+
+
