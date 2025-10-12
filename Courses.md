@@ -8,6 +8,9 @@
 > <br> CS 4/5780: Intro to Machine Learning </br>
 > <br> https://www.cs.cornell.edu/courses/cs4780/2024sp/#Header </br>
 
+> <br> 6.390 - Intro to Machine Learning </br>
+> <br> https://introml.mit.edu/notes/ </br>
+
 
 
 
