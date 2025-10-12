@@ -7,3 +7,6 @@
 
 > <br> Simulating a neural operating system with Gemini 2.5 Flash-Lite </br>
 > <br> https://developers.googleblog.com/en/simulating-a-neural-operating-system-with-gemini-2-5-flash-lite </br>
+
+> <br> Rollout-LaSDI: Enhancing the long-term accuracy of Latent Space Dynamics </br>
+> <br> https://arxiv.org/pdf/2509.08191 </br>
