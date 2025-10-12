@@ -12,4 +12,4 @@
 > <br> https://huggingface.co/nvidia/diar_sortformer_4spk-v1 </br>
 
 > <br> Hibiki: High-Fidelity Simultaneous Speech-To-Speech Translation </br>
-> https://github.com/kyutai-labs/hibiki </br>
+> <br> https://github.com/kyutai-labs/hibiki </br>
