@@ -1,3 +1,3 @@
 
 > <br> Quantifying artificial intelligence through algorithmic generalization </br>
-> <br> Quantifying artificial intelligence through algorithmic generalization </br>
+> <br> https://www.nature.com/articles/s42256-025-01092-w </br>
