@@ -1,0 +1,9 @@
+
+> <br> AutoRoaster: A Coffee Roaster Digital Twin </br>
+> <br> https://autoroaster.com/ <(br>
+
+> <br> Gen-AI-Experiments </br> 
+> <br> https://github.com/buildfastwithai/gen-ai-experiments </br>
+
+> <br> AI for Smell and Taste </br>
+> <br> https://www.media.mit.edu/projects/ai-for-smell-and-taste/overview/ </br>
