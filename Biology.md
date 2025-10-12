@@ -10,3 +10,6 @@
 
 > <br> Molecular Simulations: The Fun Way to Predict Binding Affinity </br>
 > <br> https://blog.litefold.ai/mds </br>
+
+> <br>  SO3krates and Universal Pairwise Force Field for Molecular Simulation </br>
+> <br> https://github.com/general-molecular-simulations/so3lr </br>
