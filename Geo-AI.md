@@ -5,3 +5,6 @@
 
 > <br> AlphaEarth Foundations </br> 
 > <br> https://github.com/Brayden-Zhang/alphaearth-foundations </br>
+
+> <br> city2graph: GeoAI with Graph Neural Networks (GNNs) and Spatial Network Analysis </br>
+> <br> https://github.com/c2g-dev/city2graph </br>
