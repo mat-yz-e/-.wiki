@@ -1,0 +1,12 @@
+
+> <br> SSDD: Single-Step Diffusion Decoder for Efficient Image Tokenization </br>
+> <br> https://huggingface.co/facebook/SSDD </br>
+
+> <br> 3D Human Motion Generation and Simulation Tutorial </br> 
+> <br> https://3dmogen.github.io/ </br>
+
+> <br> DINO-Foresight: Looking into the Future with DINO  </br>
+> <br> https://github.com/Sta8is/DINO-Foresight </br>
+
+> <br> AToken: A Unified Tokenizer for Vision </br>
+> <br> https://arxiv.org/abs/2509.14476 </br>
