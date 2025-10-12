@@ -7,3 +7,7 @@
 
 > <br> The future of universities </br>
 > <br> https://www.nature.com/immersive/d41586-025-03086-5/index.html </br>
+
+> <br> Algorithmica </br> 
+> <br> https://en.algorithmica.org/ </br>
+
