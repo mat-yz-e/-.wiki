@@ -9,3 +9,6 @@
 > <br> Discovery of Unstable Singularities </br>
 > <br> https://arxiv.org/abs/2509.14185 </br> 
 
+> <br> An overview of Koopman-based control: From error bounds to closed-loop guarantees </br>
+> <br> https://arxiv.org/abs/2509.02839 </br>
+
