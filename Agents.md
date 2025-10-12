@@ -15,4 +15,16 @@
 > <br>  An Asynchronous Coding Agent </br>
 > <br> https://jules.google/ </br>
 
+> <br> Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents with minimal human input </br>
+> <br> https://github.com/jmiao24/Paper2Agent </br>
+
+> <br> Agent Distillation </br>
+> <br> https://github.com/Nardien/agent-distillation <br>
+
+> <br> Nanobot - Build MCP Agents </br>
+> <br> https://github.com/nanobot-ai/nanobot </br>
+
+> <br> Tongyi DeepResearch </br>
+> <br> https://github.com/Alibaba-NLP/DeepResearch </br>
+
 
