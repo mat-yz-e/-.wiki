@@ -4,3 +4,6 @@
 
 > <br> Open-Source Neural Networks for Biomolecular Tasks </br>
 > <br> https://github.com/RosettaCommons/modelforge </br>
+
+> <br> How to go with the flow: flow matching in bioinformatics and computational biology </br>
+> <br> https://amorehead.github.io/assets/pdf/How_to_go_with_the_flow__flow_matching_in_bioinformatics_and_computational_biology.pdf </br>
