@@ -4,3 +4,6 @@
 
 > <br> Thermodynamics-informed graph neural networks for real-time simulation of digital human twins </br>
 > <br> https://link.springer.com/article/10.1007/s00466-025-02633-1 </br>
+
+> <br> Simulating a neural operating system with Gemini 2.5 Flash-Lite </br>
+> <br> https://developers.googleblog.com/en/simulating-a-neural-operating-system-with-gemini-2-5-flash-lite </br>
