@@ -10,3 +10,6 @@
 
 > <br> ToolUniverse:Build an AI Scientist  </br>
 > <br> https://aiscientist.tools/ </br>
+
+> <br> Discovering equations from data: symbolic regression in dynamical systems </br>
+> <br> https://arxiv.org/abs/2508.20257 </br>
