@@ -20,3 +20,6 @@
 
 > <br> Hamiltonian Theory and Computation of Optimal Probability Density Control in High Dimensions </br> 
 > <br> https://arxiv.org/abs/2505.18362 </br>
+
+> <br> A Physics-Informed Machine Learning Framework for Safe and Optimal Control of Autonomous Systems </br>
+> <br> https://arxiv.org/abs/2502.11057 </br>
