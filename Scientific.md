@@ -8,3 +8,5 @@
 > <br> Beyond backpropagation: JAX's symbolic power unlocks new frontiers in scientific computing </br>
 > <br> https://developers.googleblog.com/en/jax-symbolic-power-unlocks-new-frontiers-in-scientific-computing </br>
 
+> <br> ToolUniverse:Build an AI Scientist  </br>
+> <br> https://aiscientist.tools/ </br>
