@@ -23,3 +23,6 @@
 
 > <br> A Physics-Informed Machine Learning Framework for Safe and Optimal Control of Autonomous Systems </br>
 > <br> https://arxiv.org/abs/2502.11057 </br>
+
+> <br> Score Matching Diffusion Based Feedback Control and Planning of Nonlinear Systems </br>
+> <br> https://arxiv.org/abs/2504.09836 </br>
