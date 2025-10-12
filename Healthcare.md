@@ -7,3 +7,6 @@
 
 > <br> TIMER: temporal instruction modeling and evaluation for longitudinal clinical records </br>
 > <br> https://www.nature.com/articles/s41746-025-01965-9#Fig1 </br>
+
+> <br> Learning the natural history of human disease with generative transformers </br>
+> <br> https://www.nature.com/articles/s41586-025-09529-3 </br>
