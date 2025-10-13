@@ -1,4 +1,6 @@
 
+> <br> https://www.linkedin.com/posts/guyrosman_toyota-research-institute-humanaware-interaction-activity-7383491346906488832-MCvz </br>
+
 > <br> https://x.com/ethayarajh/status/1977757589803860171 </br>
 
 > <br> https://x.com/Teknium1/status/1977611646228189541 </br>
