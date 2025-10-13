@@ -1,4 +1,6 @@
 
+> <br> https://x.com/ethayarajh/status/1977757589803860171 </br>
+
 > <br> https://x.com/Teknium1/status/1977611646228189541 </br>
 
 > <br> https://x.com/Diego__Pasini/status/1977575379058733138 </br>
