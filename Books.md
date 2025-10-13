@@ -20,5 +20,8 @@
 > <br> Differential Privacy in Artificial Intelligence: From Theory to Practice </br> 
 > <br> https://www.nowpublishers.com/article/BookDetails/9781638284765 </br>
 
+> <br> Deep Learning and Computational Physics (Lecture Notes) </br>
+> <br> https://arxiv.org/abs/2301.00942 </br> 
+
 > <br> Open access books in AI, computing, applied math and related areas </br>
 > <br> https://github.com/unverciftci/books </br>
