@@ -1,4 +1,6 @@
 
+> <br> https://x.com/Teknium1/status/1977611646228189541 </br>
+
 > <br> https://x.com/Diego__Pasini/status/1977575379058733138 </br>
 
 > <br> https://www.linkedin.com/posts/txie-93_ai4science-ai-ugcPost-7383441332385767425-qqbb </br>
