@@ -7,3 +7,6 @@
 
 > <br> fairchem by the FAIR Chemistry team </br>
 > <br> https://github.com/facebookresearch/fairchem </br>
+
+> <br> Physics-Constrained Machine Learning for Chemical Engineering
+> <br> https://arxiv.org/abs/2508.20649 </br>
