@@ -11,3 +11,6 @@
 > <br> Algorithmica </br> 
 > <br> https://en.algorithmica.org/ </br>
 
+> <br> Optimal Smoothed Analysis of the Simplex Method </br>
+> <br> https://arxiv.org/abs/2504.04197 </br>
+
