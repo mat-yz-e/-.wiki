@@ -1,4 +1,7 @@
 
+> <br> Introduction to Machine Learning Systems </br>
+> <br> https://github.com/harvard-edge/cs249r_book </br>
+
 > <br> Learning Deep Representations of Data Distributions </br>
 > <br> https://ma-lab-berkeley.github.io/deep-representation-learning-book </br>
 
