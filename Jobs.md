@@ -1,4 +1,12 @@
 
+> <br> https://www.linkedin.com/posts/chester-chen-3205992_nvidia-activity-7383285370832134144-sDLH </br>
+
+> <br> https://www.linkedin.com/posts/xinxing-xu-945b2189_microsoftresearch-hiring-ai-activity-7383346021419925504-c-a1 </br>
+
+> <br> https://x.com/andre_t_martins/status/1977387052040597772 </br>
+
+> <br> https://x.com/SamuelMLSmith/status/1977689807737483646 </br>
+
 > <br> https://www.linkedin.com/posts/reflectionai_today-were-sharing-the-next-phase-of-reflection-activity-7382075993852870656-9Bcn </br>
 
 > <br> https://www.linkedin.com/posts/activity-7382789720373735424-tTYN? </br>
