@@ -1,4 +1,7 @@
 
+> <br> Learn to Guide Your Diffusion Model </br>
+> <br> https://arxiv.org/abs/2510.00815 </br>
+
 > <br> STARFlow: Scaling Latent Normalizing Flows for High-resolution Image Synthesis </br>
 > <br> https://arxiv.org/abs/2506.06276 </br>
 
