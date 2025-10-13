@@ -2,6 +2,9 @@
 > <br> Learning Deep Representations of Data Distributions </br>
 > <br> https://ma-lab-berkeley.github.io/deep-representation-learning-book </br>
 
+> <br> Causal Artificial Intelligence - A Roadmap for Building Causally Intelligent Systems </br>
+> <br> https://causalai-book.net </br>
+
 > <br> Understanding Deep Learning </br>
 > <br> https://udlbook.github.io/udlbook </br>
 
