@@ -4,3 +4,18 @@
 > <br> Causal AI Scientist </br>
 > <br> https://zhijing-jin.com/home </br>
 > <br> https://drive.google.com/file/d/1RWKlAOLgExB22plsH6XAFz_uSpJzOblL/ </br>
+
+> <br> Combinatorial prediction of therapeutic perturbations using causally-inspired neural networks </br> 
+> <br> https://github.com/mims-harvard/PDGrapher <(br>
+
+> <br> Efficient Causal Graph Discovery Using Large Language Models </br> 
+> <br> https://arxiv.org/abs/2402.01207 </br>
+
+> <br> CausalGraph2LLM: Evaluating LLMs for Causal Queries </br> 
+> <br> https://github.com/ivaxi0s/CausalGraph2LLM </br>
+
+> <br> Harnessing the Power of Knowledge Graphs to Improve Causal Discovery </br> 
+> <br> https://ieeexplore.ieee.org/document/10916810 </br>
+
+
+
