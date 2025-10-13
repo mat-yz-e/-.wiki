@@ -1,4 +1,7 @@
 
+> <br> Learning Deep Representations of Data Distributions </br>
+> <br> https://ma-lab-berkeley.github.io/deep-representation-learning-book </br>
+
 > <br> Understanding Deep Learning </br>
 > <br> https://udlbook.github.io/udlbook </br>
 
