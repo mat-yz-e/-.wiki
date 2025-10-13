@@ -10,3 +10,6 @@
 
 > <br> Understanding Optimization in Deep Learning with Central Flows </br>
 > <br> https://arxiv.org/abs/2410.24206 </br>
+
+> <br> Stochastic activations </br>
+> <br> https://arxiv.org/abs/2509.22358 </b>
