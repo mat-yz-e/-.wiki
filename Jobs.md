@@ -1,4 +1,6 @@
 
+> <br> https://www.linkedin.com/posts/txie-93_ai4science-ai-ugcPost-7383441332385767425-qqbb </br>
+
 > <br> https://www.linkedin.com/posts/activity-7383494152866508800-UElt </br>
 
 > <br> https://www.linkedin.com/posts/chester-chen-3205992_nvidia-activity-7383285370832134144-sDLH </br>
