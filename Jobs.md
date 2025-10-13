@@ -1,4 +1,6 @@
 
+> <br> https://www.linkedin.com/posts/activity-7383494152866508800-UElt </br>
+
 > <br> https://www.linkedin.com/posts/chester-chen-3205992_nvidia-activity-7383285370832134144-sDLH </br>
 
 > <br> https://www.linkedin.com/posts/xinxing-xu-945b2189_microsoftresearch-hiring-ai-activity-7383346021419925504-c-a1 </br>
