@@ -1,4 +1,7 @@
 
+> <br> How AI agents will change research: a scientist’s guide </br>
+> <br> https://www.nature.com/articles/d41586-025-03246-7 </br>
+
 > <br> TusoAI: Agentic Optimization for Scientific Methods </br>
 > <br> https://arxiv.org/abs/2509.23986 </br>
 
