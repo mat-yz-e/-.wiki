@@ -1,4 +1,7 @@
 
+> <br> DiffuseNNX library for diffusion and flow matching generative algorithms </br>
+> <br> https://github.com/willisma/diffuse_nnx </br>
+
 > <br> Learn to Guide Your Diffusion Model </br>
 > <br> https://arxiv.org/abs/2510.00815 </br>
 
