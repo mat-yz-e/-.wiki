@@ -1,4 +1,7 @@
 
+> <br> DotDB - Vector Database from Scratch </br> 
+> <br> https://github.com/biraj21/vector-db-from-scratch-in-browser </br> 
+
 > <br> AutoRoaster: A Coffee Roaster Digital Twin </br>
 > <br> https://autoroaster.com/ <(br>
 
