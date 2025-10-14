@@ -1,4 +1,6 @@
 
+> <br> nanochat - The best ChatGPT that $100 can buy </br>
+> <br> https://github.com/karpathy/nanochat </br>
 
 > <br> Architecture 2.0 </br>
 > <br> Agentic AI for Computer Systems Design </br>
