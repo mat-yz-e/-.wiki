@@ -1,4 +1,7 @@
 
+> <br> Render any git repo into a single static HTML page for humans or LLMs </br>
+> <br> https://github.com/karpathy/rendergit </br>
+
 > <br> Miscellaneous HTML+JavaScript tools built mostly with the help of LLMs </br>
 > <br> https://tools.simonwillison.net </br>
 
