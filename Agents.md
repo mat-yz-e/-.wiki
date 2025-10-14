@@ -1,4 +1,7 @@
 
+> <br> Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models </br>
+> <br> https://arxiv.org/abs/2510.04618 </br>
+
 > <br> CS329A Self-Improving AI Agents </br> 
 > <br> https://cs329a.stanford.edu/index.html </br>
 
