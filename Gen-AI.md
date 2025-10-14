@@ -1,4 +1,7 @@
 
+> <br> Diffusion Transformers with Representation Autoencoders </br>
+> <br> https://github.com/bytetriper/RAE </br>
+
 > <br> DiffuseNNX library for diffusion and flow matching generative algorithms </br>
 > <br> https://github.com/willisma/diffuse_nnx </br>
 
