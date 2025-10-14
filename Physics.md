@@ -1,4 +1,7 @@
 
+> <br> CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers </br>
+> <br> https://arxiv.org/abs/2510.05228 </br>
+
 > <br> AI tensor network-based computational framework cracks a 100-year-old physics challenge </br>
 > <br> https://www.lanl.gov/media/news/0915-thor-ai </br>
 
