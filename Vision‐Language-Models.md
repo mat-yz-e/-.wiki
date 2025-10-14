@@ -1,4 +1,7 @@
 
+> <br> Qwen3-VL — the most powerful vision-language model in the Qwen series </br>
+> <br> https://github.com/QwenLM/Qwen3-VL </br>
+
 > <br> DepthLM: Metric Depth from Vision Language Models </br>
 > <br> https://arxiv.org/abs/2509.25413 </br>
 
