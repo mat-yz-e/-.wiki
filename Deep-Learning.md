@@ -1,4 +1,7 @@
 
+> <br> Who Said Neural Networks Aren't Linear? </br>
+> <br> https://arxiv.org/abs/2510.08570 </br>
+
 > <br> Local Linear Attention: An Optimal Interpolation of Linear and Softmax Attention For Test-Time Regression </br>
 > <br> https://www.arxiv.org/abs/2510.01450 </br>
 
