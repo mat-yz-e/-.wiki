@@ -1,4 +1,7 @@
 
+> <br>  Robot Learning 2025: Foundational Models for Robotics and Scaling DeepRL </br>
+> <br> https://youtube.com/playlist?list=PLMe2pHxzxHp-UJ1jd-uuGSGK7P7Phtm-f&si=cDL8WDj4PcvuAl1n </br>
+
 > <br> FlowMP: Learning Motion Fields for Robot Planning with Conditional Flow Matching </br>
 > <br> https://arxiv.org/abs/2503.06135 </br>
 
