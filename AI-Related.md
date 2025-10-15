@@ -14,3 +14,6 @@
 > <br> Optimal Smoothed Analysis of the Simplex Method </br>
 > <br> https://arxiv.org/abs/2504.04197 </br>
 
+> <br> A New Study May Rewrite the Rules of Computational Time and Space </br> 
+> <br> https://www.popularmechanics.com/science/a64022202/space-time-computer/ </br>
+
