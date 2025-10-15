@@ -8,7 +8,7 @@
 
 ---
 
-🧭 *Head over to the sidebar to explore topics.*
+
 
 ⭐️ If you find it useful, consider giving the project a star to support and encourage us!
 
@@ -31,12 +31,7 @@ Here, you can explore how foundational theories connect to modern systems like *
 Our mission is simple:
 > 🧠 *To map the evolving landscape of artificial intelligence and make it understandable.*
 
----
-
-## 🗺️ The AI-World Map
-
-Start with our **[AI-World Map](https://github.com/Math-AI-Institute/AI-World/wiki/AI-World-Map)** —  
-a visual overview showing how everything fits together:
+*Head over to the sidebar to explore topics.* 👉
 
 
 
