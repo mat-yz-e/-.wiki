@@ -1,4 +1,7 @@
 
+> <br> Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling </br>
+> <br> https://arxiv.org/abs/2510.01329 </br>
+
 > <br> Diffusion Transformers with Representation Autoencoders </br>
 > <br> https://github.com/bytetriper/RAE </br>
 
