@@ -1,4 +1,7 @@
 
+> <br> Let Physics Guide Your Protein Flows: Topology-aware Unfolding and Generation </br>
+> <br> https://arxiv.org/abs/2509.25379v1 </br>
+
 ><br> ProT-VAE: Protein Transformer Variational AutoEncoder for functional protein design </br>
 > <br> https://www.pnas.org/doi/10.1073/pnas.2408737122 </br>
 
