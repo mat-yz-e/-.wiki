@@ -1,4 +1,7 @@
 
+> <br> Enzyme specificity prediction using cross attention graph neural networks </br>
+> <br> https://www.nature.com/articles/s41586-025-09697-2 </br>
+
 > <br> Transferable Generative Models Bridge Femtosecond to Nanosecond Time-Step Molecular Dynamics </br>
 > <br> https://arxiv.org/abs/2510.07589 </br>
 
