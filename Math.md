@@ -1,4 +1,8 @@
 
+> <br> https://x.com/deedydas/status/1975041407531532668 </br>
+
+> <br> https://mathstodon.xyz/@tao/115306424727150237 </br>
+
 > <br> LeanTutor: A Formally-Verified AI Tutor for Mathematical Proofs </br>
 > <br> https://arxiv.org/abs/2506.08321 </br>
 
