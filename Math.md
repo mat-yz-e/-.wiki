@@ -1,4 +1,8 @@
 
+
+> <br> Mathematical discovery in the age of artificial intelligence </br>
+> <br> https://www.nature.com/articles/s41567-025-03042-0 </br>
+
 > <br> Aristotle: IMO-level Automated Theorem Proving </br>
 > <br> https://arxiv.org/abs/2510.01346 </br>
 
