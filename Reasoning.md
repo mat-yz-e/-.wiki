@@ -1,4 +1,7 @@
 
+> <br> Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner </br>
+> <br> https://arxiv.org/abs/2510.03206 </br>
+
 > <br> Verifying Chain-of-Thought Reasoning via Its Computational Graph </br>
 > <br> https://arxiv.org/abs/2510.09312 </br>
 
