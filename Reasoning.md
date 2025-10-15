@@ -1,4 +1,7 @@
 
+> <br> Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts </br>
+> <br> https://arxiv.org/pdf/2510.07358 </br>
+
 > <br> LightReasoner: Can Small Language Models Teach Large Language Models Reasoning </br>
 > <br> https://github.com/HKUDS/LightReasoner </br>
 
