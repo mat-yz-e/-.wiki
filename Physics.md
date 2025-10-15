@@ -1,4 +1,7 @@
 
+> <br> Deep Learning in Astrophysics </br>
+> <br> https://arxiv.org/abs/2510.10713 </br>
+
 > <br> CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers </br>
 > <br> https://arxiv.org/abs/2510.05228 </br>
 
