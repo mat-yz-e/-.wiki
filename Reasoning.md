@@ -1,4 +1,7 @@
 
+> <br> Verifying Chain-of-Thought Reasoning via Its Computational Graph </br>
+> <br> https://arxiv.org/abs/2510.09312 </br>
+
 > <br> Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts </br>
 > <br> https://arxiv.org/pdf/2510.07358 </br>
 
