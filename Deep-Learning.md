@@ -1,4 +1,7 @@
 
+> <br> Stability of Transformers under Layer Normalization </br>
+> <br> https://arxiv.org/abs/2510.09904 </br>
+
 > <br> Fisher Information Flow in Artificial Neural Networks </br>
 > <br> https://journals.aps.org/prx/abstract/10.1103/kn3z-rmm8 </br>
 
