@@ -1,4 +1,8 @@
 
+> <br> https://x.com/sophiamyang/status/1978156287201247612 </br>
+
+> <br> https://x.com/sophiamyang/status/1978156239684075604 </br>
+
 > <br> https://x.com/AlpayAriyak/status/1978214525330464997 </br>
 
 > <br> https://www.linkedin.com/posts/guyrosman_toyota-research-institute-humanaware-interaction-activity-7383491346906488832-MCvz </br>
