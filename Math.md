@@ -1,5 +1,5 @@
 
-> <br> https://x.com/deedydas/status/1975041407531532668 </br>
+> <br> https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U </br>
 
 > <br> https://mathstodon.xyz/@tao/115306424727150237 </br>
 
