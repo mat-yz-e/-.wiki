@@ -1,4 +1,8 @@
 
+
+> <br> Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry </br>
+> <br> https://arxiv.org/pdf/2510.08638 </br>
+
 > <br> SSDD: Single-Step Diffusion Decoder for Efficient Image Tokenization </br>
 > <br> https://huggingface.co/facebook/SSDD </br>
 
