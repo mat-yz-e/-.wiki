@@ -1,4 +1,7 @@
 
+> <br> Local Linear Attention: An Optimal Interpolation of Linear and Softmax Attention For Test-Time Regression </br>
+> <br> https://www.arxiv.org/abs/2510.01450 </br>
+
 > <br> Stability of Transformers under Layer Normalization </br>
 > <br> https://arxiv.org/abs/2510.09904 </br>
 
