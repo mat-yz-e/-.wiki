@@ -1,4 +1,7 @@
 
+><br> ProT-VAE: Protein Transformer Variational AutoEncoder for functional protein design </br>
+> <br> https://www.pnas.org/doi/10.1073/pnas.2408737122 </br>
+
 > <br> Enzyme specificity prediction using cross attention graph neural networks </br>
 > <br> https://www.nature.com/articles/s41586-025-09697-2 </br>
 
