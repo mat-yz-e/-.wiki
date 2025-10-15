@@ -1,5 +1,5 @@
 
-> <br> https://arxiv.org/abs/2510.01346 </br>
+> <br> Aristotle: IMO-level Automated Theorem Proving </br>
 > <br> https://arxiv.org/abs/2510.01346 </br>
 
 > <br> https://www.linkedin.com/posts/moritz-frenzel-75a11289_genaide-phd-generativeai-activity-7383655669326966784-qW3U </br>
