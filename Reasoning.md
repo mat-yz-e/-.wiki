@@ -1,4 +1,7 @@
 
+> <br> LightReasoner: Can Small Language Models Teach Large Language Models Reasoning </br>
+> <br> https://github.com/HKUDS/LightReasoner </br>
+
 > <br> The Markovian Thinker </br>
 > <br> https://github.com/McGill-NLP/the-markovian-thinker </br>
 
