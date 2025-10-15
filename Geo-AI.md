@@ -1,5 +1,8 @@
 
 
+> <br> Vibe Check Your Geospatial Foundation Model </br>
+> <br> https://christopherren.substack.com/p/vibe-check-your-geospatial-foundation </br>
+
 > <br> GeoAI.js is a javascript library for use with transformers.js to perform GeoAI on the frontend </br>
 > <br> https://github.com/decision-labs/geoai.js </br>
 
