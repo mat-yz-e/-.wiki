@@ -1,4 +1,8 @@
 
+
+> <br>  OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data  </br>
+> <br> https://github.com/StanfordBDHG/OpenTSLM </br>
+
 > <br> This Time is Different: An Observability Perspective on Time Series Foundation Models </br>
 > <br> https://arxiv.org/abs/2505.14766 </br>
 
