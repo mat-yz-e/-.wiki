@@ -20,6 +20,9 @@
 > <br> The Hundred-Page Language Models Book </br>
 > <br> https://www.thelmbook.com </br>
 
+> <br> Neuroevolution </br> 
+> <br> https://neuroevolutionbook.com </br>
+
 > <br> Differential Privacy in Artificial Intelligence: From Theory to Practice </br> 
 > <br> https://www.nowpublishers.com/article/BookDetails/9781638284765 </br>
 
