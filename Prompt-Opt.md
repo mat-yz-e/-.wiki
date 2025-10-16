@@ -1,0 +1,20 @@
+
+
+> <br> Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity </br>
+> <br> https://github.com/CHATS-lab/verbalized-sampling </br>
+
+> <br> [Prompt optimization can enable AI control </br>
+> <br> https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research </br>
+
+> <br> PromptSuite: A Task-Agnostic Framework for Multi-Prompt Generation </br>
+> <br> https://eliyahabba.github.io/PromptSuite/ </br>
+
+> <br> Prompt Orchestration Markup Language </br>
+> <br> https://arxiv.org/abs/2508.13948 </br>
+
+> <br> GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning </br> 
+> <br> https://arxiv.org/abs/2507.19457 </br>
+
+> <br> Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens </br>
+> <br> https://arxiv.org/abs/2508.01191 </br>
+
