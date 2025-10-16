@@ -1,4 +1,8 @@
 
+
+> <br> Robot Learning: A Tutorial </br>
+> <br> https://arxiv.org/abs/2510.12403 </br>
+
 > <br>  Robot Learning 2025: Foundational Models for Robotics and Scaling DeepRL </br>
 > <br> https://youtube.com/playlist?list=PLMe2pHxzxHp-UJ1jd-uuGSGK7P7Phtm-f&si=cDL8WDj4PcvuAl1n </br>
 
