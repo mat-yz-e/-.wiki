@@ -3,7 +3,7 @@
 > <br> Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity </br>
 > <br> https://github.com/CHATS-lab/verbalized-sampling </br>
 
-> <br> [Prompt optimization can enable AI control </br>
+> <br> Prompt optimization can enable AI control </br>
 > <br> https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research </br>
 
 > <br> PromptSuite: A Task-Agnostic Framework for Multi-Prompt Generation </br>
