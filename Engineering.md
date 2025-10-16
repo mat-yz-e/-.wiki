@@ -1,4 +1,7 @@
 
+> <br>  Koopman operator identification library in Python, compatible with `scikit-learn`  </br>
+> https://github.com/decargroup/pykoop </br>
+
 > <br> Introduction to reinforcement learning and control theory </br>
 > <br> https://www2.compute.dtu.dk/courses/02465/index.html </br>
 
