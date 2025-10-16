@@ -7,3 +7,6 @@
 
 > <br> SuperDec: 3D Scene Decomposition with  Superquadric Primitives </br>
 > <br> https://github.com/elisabettafedele/superdec </br>
+
+> <br> FlowR: Flowing from Sparse to Dense 3D Reconstructions </br>
+> <br> https://tobiasfshr.github.io/pub/flowr/ </br>
