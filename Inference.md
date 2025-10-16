@@ -1,4 +1,7 @@
 
+> <br> Coral NPU is a hardware accelerator for ML inferencing </br>
+> <br> https://github.com/google-coral/coralnpu </br>
+
 > <br>  dInfer: An Efficient Inference Framework for Diffusion Language Models  </br>
 > <br> https://github.com/inclusionAI/dInfer </br>
 
