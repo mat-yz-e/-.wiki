@@ -1,4 +1,7 @@
 
+> <br> Cell2Sentence: Teaching Large Language Models the Language of Biology </br>
+> <br> https://github.com/vandijklab/cell2sentence </br>
+
 > <br> Let Physics Guide Your Protein Flows: Topology-aware Unfolding and Generation </br>
 > <br> https://arxiv.org/abs/2509.25379v1 </br>
 
