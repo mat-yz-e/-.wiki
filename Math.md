@@ -1,4 +1,6 @@
 
+> <br> Automated Lean Proofs for Every Type </br>
+> <br> https://www.galois.com/articles/automated-lean-proofs-for-every-type </br>
 
 > <br> Mathematical discovery in the age of artificial intelligence </br>
 > <br> https://www.nature.com/articles/s41567-025-03042-0 </br>
