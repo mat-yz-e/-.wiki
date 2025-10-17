@@ -1,4 +1,7 @@
 
+> <br> Dual Goal Representations </br>
+> <br> https://arxiv.org/abs/2510.06714 </br>
+
 > <br> Democratizing Reinforcement Learning for LLMs  </br>
 > <br> https://github.com/rllm-org/rllm </br>
 
