@@ -1,13 +1,13 @@
-# 🌍 Welcome to **AI-World**
+# 🌍 Welcome to **AI-Holistic**
 
 > **A living map of Artificial Intelligence — connecting ideas, models, and people.**
 
-AI-World is an open knowledge base curated by the **Math-AI Institute**.  
+AI-Holistic is an open knowledge base curated by the **Math-AI Institute**.  
 It’s designed to make AI exploration more **structured, accessible, and intelligent** — for learners, researchers, and builders alike.
 
 ---
 
-## 🧭 What is AI-World?
+## 🧭 What is AI-Holistic?
 
 **AI-World** is both a **wiki** and a **conceptual world** of AI knowledge.  
 Here, you can explore how foundational theories connect to modern systems like **agents, generative models, and world models**.
