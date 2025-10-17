@@ -9,7 +9,7 @@ It’s designed to make AI exploration more **structured, accessible, and intell
 
 ## 🧭 What is AI-Holistic?
 
-**AI-World** is both a **wiki** and a **conceptual world** of AI knowledge.  
+**AI-Holistic** is both a **wiki** and a **conceptual world** of AI knowledge.  
 Here, you can explore how foundational theories connect to modern systems like **agents, generative models, and world models**.
 
 Our mission is simple:
