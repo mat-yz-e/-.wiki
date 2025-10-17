@@ -1,4 +1,6 @@
 
+> <br> Democratizing Reinforcement Learning for LLMs  </br>
+> <br> https://github.com/rllm-org/rllm </br>
 
 > <br> floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL </br>
 > <br> https://arxiv.org/abs/2509.06863 </br>
