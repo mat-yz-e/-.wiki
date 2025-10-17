@@ -1,4 +1,7 @@
 
+> <br> Steerable Scene Generation with Post Training and Inference-Time Search </br>
+> <br> https://steerable-scene-generation.github.io/ </br>
+
 > <br> Open-YOLO 3D: Towards Fast and Accurate Open-Vocabulary 3D Instance Segmentation </br>
 > <br> https://github.com/aminebdj/OpenYOLO3D </br>
 
