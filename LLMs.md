@@ -17,6 +17,9 @@
 > <br> Learning to Reason for Hallucination Span Detection </br>
 > <br> https://arxiv.org/abs/2510.02173 </br>
 
+> <br> Understanding In-context Learning of Addition via Activation Subspaces </br>
+> <br> https://arxiv.org/abs/2505.05145 </br>
+
 > <br> Prompt optimization can enable AI control research </br> 
 > <br> https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research </br>
 
