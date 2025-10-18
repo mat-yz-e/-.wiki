@@ -13,3 +13,6 @@
 
 > <br> Physics-Constrained Machine Learning for Chemical Engineering
 > <br> https://arxiv.org/abs/2508.20649 </br>
+
+> <br> Jupyter Notebook Tutorials for Machine Learning in Chemistry </br>
+> <br> https://xuhuihuang.github.io/mlchem/html/ </br>
