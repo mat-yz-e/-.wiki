@@ -1,4 +1,6 @@
 
+> <br> Pixel-Perfect Depth </br>
+> <br> https://github.com/gangweix/pixel-perfect-depth </br>
 
 > <br> Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry </br>
 > <br> https://arxiv.org/pdf/2510.08638 </br>
