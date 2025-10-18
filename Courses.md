@@ -1,4 +1,7 @@
 
+> <br> CME 295 - Transformers & Large Language Models </br>
+> <br> https://cme295.stanford.edu/ </br>
+
 > <br> Advanced NLP, Fall 2025 </br>
 > <br> https://github.com/cmu-l3/anlp-fall2025-code </br>
 
