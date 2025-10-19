@@ -13,3 +13,9 @@
 
 > <br> How Instacart Built a Modern Search Infrastructure on Postgres </br>
 > <br> https://tech.instacart.com/how-instacart-built-a-modern-search-infrastructure-on-postgres-c528fa601d54 </br>
+
+> <br> Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine  </br>
+> <br> https://github.com/zaidmukaddam/scira </br>
+
+> <br>  ZeroSearch: Incentivize the Search Capability of LLMs without Searching  </br> 
+> <br> https://github.com/Alibaba-NLP/ZeroSearch </br>
