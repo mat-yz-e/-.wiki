@@ -4,3 +4,9 @@
 
 > <br> SkyRL tx: An open source project to implement the Tinker API </br>
 > <br> https://novasky-ai.notion.site/skyrl-tx </br>
+
+> <br> Tunix: A JAX-Native Library for LLM Post-Training </br>
+> <br> https://developers.googleblog.com/en/introducing-tunix-a-jax-native-library-for-llm-post-training/ </br>
+
+> <br> torchtitan - A PyTorch native platform for training generative AI models </br>
+> <br> https://github.com/pytorch/torchtitan </br>
