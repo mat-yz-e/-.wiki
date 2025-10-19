@@ -10,3 +10,6 @@
 
 > <br> Building a web search engine from scratch in two months with 3 billion neural embeddings </br>
 > <br> https://blog.wilsonl.in/search-engine/ </br>
+
+> <br> How Instacart Built a Modern Search Infrastructure on Postgres </br>
+> <br> https://tech.instacart.com/how-instacart-built-a-modern-search-infrastructure-on-postgres-c528fa601d54 </br>
