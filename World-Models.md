@@ -13,3 +13,6 @@
 
 > <br> Uncovering Untapped Potential in Sample-Efficient World Model Agents </br>
 > <br> https://arxiv.org/abs/2502.11537v3 </br>
+
+> <br> Reinforcing World Model Reasoning for Multi-Turn VLM Agents </br>
+> <br> https://vagen-ai.github.io/ </br>
