@@ -19,3 +19,7 @@
 
 > <br> What is Reasoning Behind LLM  </br>
 > <br> https://rz0718.github.io/articles/2025/07/18/Reasoning-LLM.html </br>
+
+> <br> The Geometry of Reasoning: Flowing Logics in Representation Space </br>
+> <br> https://github.com/MasterZhou1/Reasoning-Flow </br>
+
