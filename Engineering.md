@@ -1,4 +1,7 @@
 
+> <br> Build Arena - The First Physics-Aligned Interactive Benchmark for Language-Driven Engineering Construction </br>
+> <br> https://github.com/AI4Science-WestlakeU/BuildArena </br>
+
 > <br>  Koopman operator identification library in Python, compatible with `scikit-learn` </br>
 > <br> https://github.com/decargroup/pykoop </br>
 
