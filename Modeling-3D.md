@@ -1,4 +1,7 @@
 
+> <br> OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion  </br>
+> <br> https://github.com/HKU-MMLab/OmniPart </br>
+
 > <br> Steerable Scene Generation with Post Training and Inference-Time Search </br>
 > <br> https://steerable-scene-generation.github.io/ </br>
 
