@@ -1,4 +1,7 @@
 
+> <br> FlashWorld: High-quality 3D Scene Generation within Seconds </br>
+> <br> https://github.com/imlixinyang/FlashWorld </br>
+
 > <br> OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion  </br>
 > <br> https://github.com/HKU-MMLab/OmniPart </br>
 
