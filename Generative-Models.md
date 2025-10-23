@@ -1,6 +1,9 @@
 
+> <br> Video-As-Prompt: Unified Semantic Control for Video Generation </br>
+> <br> https://github.com/bytedance/Video-As-Prompt </br>
+
 > <br> Calibrating Generative Models </br>
-> https://github.com/smithhenryd/cgm </br>
+> <br> https://github.com/smithhenryd/cgm </br>
 
 > <br> Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling </br>
 > <br> https://arxiv.org/abs/2510.01329 </br>
