@@ -1,4 +1,7 @@
 
+> <br> REPA-E: Unlocking VAE for End-to-End Tuning of Latent Diffusion Transformers  </br>
+> <br> https://github.com/End2End-Diffusion/REPA-E </br>
+
 > <br> Video-As-Prompt: Unified Semantic Control for Video Generation </br>
 > <br> https://github.com/bytedance/Video-As-Prompt </br>
 
