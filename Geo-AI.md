@@ -1,4 +1,6 @@
 
+> <br>  LLM-Driven Knowledge Graph Construction from Earth Observation Data for Extreme Events  </br>
+> <br> https://github.com/teoaivalis/XtremeKG </br>
 
 > <br> Vibe Check Your Geospatial Foundation Model </br>
 > <br> https://christopherren.substack.com/p/vibe-check-your-geospatial-foundation </br>
