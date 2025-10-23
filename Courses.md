@@ -1,4 +1,13 @@
 
+> <br> Natural Language Processing Fall 2025 </br>
+> <br> https://cal-nlp-class.github.io/fa25/ </br>
+
+> <br> CS 189/289A: Intro to Machine Learning </br>
+> <br> https://eecs189.org/fa25/ </br>
+
+> <br> CSE 234: Data Systems for Machine Learning </br>
+> <br> https://hao-ai-lab.github.io/cse234-w25/index.html </br>
+
 > <br> CME 295 - Transformers & Large Language Models </br>
 > <br> https://cme295.stanford.edu/ </br>
 
