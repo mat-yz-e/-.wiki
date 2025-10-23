@@ -1,4 +1,7 @@
 
+> <br> Homomorphically encrypted consciousness and its implications </br>
+> <br> https://unstableontology.com/2025/10/22/homomorphically-encrypted-consciousness-and-its-implications/ </br>
+
 > <br> Self-replication and Computational Universality </br>
 > <br> https://arxiv.org/abs/2510.08342 </br>
 
