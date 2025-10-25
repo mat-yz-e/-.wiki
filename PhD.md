@@ -1,4 +1,6 @@
 
+> <br> https://www.linkedin.com/posts/viacheslav-borovitskiy-60067638b_phd-ml-activity-7387451714167144448-9Rg3 </br>
+
 > <br> https://x.com/bogdan_mazoure/status/1978464114037977350 </br>
 
 > <br> https://x.com/MoleiTaoMath/status/1978085423906762944 </br>
