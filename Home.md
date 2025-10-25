@@ -1,4 +1,4 @@
-# 🌍 Welcome to ** AI Holistic View **
+# 🌍 Welcome to AI Holistic View 
 
 > **A living map of Artificial Intelligence — connecting ideas, models, and people.**
 
