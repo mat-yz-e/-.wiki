@@ -1,4 +1,7 @@
 
+> <br> Extracting alignment data in open models </br>
+> <br> https://arxiv.org/abs/2510.18554 </br>
+
 > <br> RND1: Scaling Diffusion Language Models </br>
 > <br> https://github.com/RadicalNumerics/RND1 </br>
 
