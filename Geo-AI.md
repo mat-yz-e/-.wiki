@@ -1,5 +1,8 @@
 
-> <br>  LLM-Driven Knowledge Graph Construction from Earth Observation Data for Extreme Events  </br>
+> <br> GeoAI: Artificial Intelligence for Geospatial Data </br>
+> <br> https://github.com/opengeos/geoai </br>
+
+> <br> LLM-Driven Knowledge Graph Construction from Earth Observation Data for Extreme Events  </br>
 > <br> https://github.com/teoaivalis/XtremeKG </br>
 
 > <br> Vibe Check Your Geospatial Foundation Model </br>
