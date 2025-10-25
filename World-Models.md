@@ -1,4 +1,10 @@
 
+> <br> Semantic World Models </br> 
+> <br> https://weirdlabuw.github.io/swm/ </br>
+
+> <br> GigaBrain-0: A World Model-Powered Vision-Language-Action Model </br>
+> <br> https://huggingface.co/papers/2510.19430 </br>
+
 > <br> Code World Models for General Game Playing </br>
 > <br> https://arxiv.org/abs/2510.04542 </br>
 
