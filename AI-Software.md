@@ -1,4 +1,8 @@
 
+> <br> Modular Platform - A unified platform for AI development and deployment </br> 
+> br> https://github.com/modular/modular </br>
+
+
 > <br> nanochat - The best ChatGPT that $100 can buy </br>
 > <br> https://github.com/karpathy/nanochat </br>
 
