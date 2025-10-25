@@ -1,4 +1,6 @@
 
+> <br> TypeAgent is sample code that explores an architecture for building a single personal agent </br>
+> <br> https://github.com/microsoft/TypeAgent </br>
 
 > <br> Agent Learning via Early Experience </br>
 > <br> https://arxiv.org/abs/2510.08558 </br>
