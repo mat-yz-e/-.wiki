@@ -1,4 +1,7 @@
 
+> <br> Two Roads to Koopman Operator Theory for Control </br>
+> <br> https://arxiv.org/pdf/2510.15166 </br>
+
 > <br> Build Arena - The First Physics-Aligned Interactive Benchmark for Language-Driven Engineering Construction </br>
 > <br> https://github.com/AI4Science-WestlakeU/BuildArena </br>
 
