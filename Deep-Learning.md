@@ -1,4 +1,7 @@
 
+> <br> On Surjectivity of Neural Networks: Can you elicit any behavior from your model? </br> 
+> <br> https://arxiv.org/abs/2508.19445 </br>
+
 > <br> Who Said Neural Networks Aren't Linear? </br>
 > <br> https://arxiv.org/abs/2510.08570 </br>
 
