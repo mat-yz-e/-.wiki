@@ -1,0 +1,12 @@
+
+> <br> Geometric Uncertainty for Detecting and Correcting Hallucinations in LLMs </br>
+> <br> https://arxiv.org/abs/2509.13813 </br>
+
+> <br> Learning to Reason for Hallucination Span Detection </br>
+> <br> https://arxiv.org/abs/2510.02173 </br>
+
+<br> Hallucination Risk Calculator & Prompt Re-engineering Toolkit </br>
+> <br> https://github.com/leochlon/hallbayes </br>
+
+> <br>  Let the LLM Write the Prompts: An Intro to DSPy in Compound AI Pipelines </br>
+> <br> https://openai.com/index/why-language-models-hallucinate/ </br>
