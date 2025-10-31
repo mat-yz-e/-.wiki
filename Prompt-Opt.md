@@ -18,3 +18,5 @@
 > <br> Is Chain-of-Thought Reasoning of LLMs a Mirage? A Data Distribution Lens </br>
 > <br> https://arxiv.org/abs/2508.01191 </br>
 
+> <br> Prompting 101 </br>
+> <br> https://youtu.be/ysPbXH0LpIE </br>
