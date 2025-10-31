@@ -10,3 +10,6 @@
 
 > <br> torchtitan - A PyTorch native platform for training generative AI models </br>
 > <br> https://github.com/pytorch/torchtitan </br>
+
+> <br> The Ultra-Scale Playbook: Training LLMs on GPU Clusters </br>
+> <br> https://huggingface.co/nanotron </br>
