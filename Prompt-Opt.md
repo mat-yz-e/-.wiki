@@ -20,3 +20,6 @@
 
 > <br> Prompting 101 </br>
 > <br> https://youtu.be/ysPbXH0LpIE </br>
+
+> <br> Prompt optimization can enable AI control research </br> 
+> <br>  https://www.lesswrong.com/posts/bALBxf3yGGx4bvvem/prompt-optimization-can-enable-ai-control-research </br>
