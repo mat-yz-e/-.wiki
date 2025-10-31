@@ -16,3 +16,6 @@
 
 > <br> Jupyter Notebook Tutorials for Machine Learning in Chemistry </br>
 > <br> https://xuhuihuang.github.io/mlchem/html/ </br>
+
+> <br> Open Free Energy </br>
+> <br> https://openfree.energy/projects/ </br>
