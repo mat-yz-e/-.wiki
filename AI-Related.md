@@ -20,3 +20,6 @@
 > <br> A New Study May Rewrite the Rules of Computational Time and Space </br> 
 > <br> https://www.popularmechanics.com/science/a64022202/space-time-computer/ </br>
 
+> <br> Adventures in Triton Kernels, Profiling, Parallelism and More </br>
+> <br> https://ut21.github.io/blog/triton.html </br>
+
