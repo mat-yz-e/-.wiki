@@ -16,6 +16,8 @@
 > <br> Dynamics-aware Diffusion Models for Planning and Control </br>
 > <br> https://arxiv.org/abs/2504.00236 </br>
 
+> <br> ROS MCP Server </br>
+> <br> https://github.com/robotmcp/ros-mcp-server </br>
 > <br> Neural Robot Dynamics </br>
 > <br> https://arxiv.org/pdf/2508.15755 </br>
 
