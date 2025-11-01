@@ -1,4 +1,7 @@
 
+> <br>  Synthetic Dialog Generation and Analysis with LLMs  </br>
+> <br> https://github.com/idiap/sdialog </br>
+
 > <br> Liquid Audio - Speech-to-Speech audio models by Liquid AI </br> 
 > <br> https://github.com/Liquid4All/liquid-audio </br>
 
