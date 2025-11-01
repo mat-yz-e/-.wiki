@@ -1,4 +1,7 @@
 
+> <br> Gabber - Real-time AI Engine </br>
+> <br> https://github.com/gabber-dev/gabber </br>
+
 > <br> Modular Platform - A unified platform for AI development and deployment </br> 
 > <br> https://github.com/modular/modular </br>
 
