@@ -1,4 +1,6 @@
 
+> <br> MolmoAct: An Action Reasoning Model that reasons in 3D space </br>
+> <br> https://allenai.org/blog/molmoact </br>
 
 > <br> Robot Learning: A Tutorial </br>
 > <br> https://arxiv.org/abs/2510.12403 </br>
