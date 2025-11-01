@@ -1,4 +1,7 @@
 
+> <br> Curious Beginner's Guide to AI Evaluations </br> 
+> <br> https://creatoreconomy.so/p/curious-beginners-guide-to-ai-evaluations </br>
+
 > <br> ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery </br>
 > <br> https://github.com/OSU-NLP-Group/ScienceAgentBench </br>
 
