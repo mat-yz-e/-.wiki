@@ -1,4 +1,7 @@
 
+> <br> A Foundation Policy for Quadrotor Control </br> 
+> <br> https://github.com/rl-tools/raptor </br>
+
 > <br> Two Roads to Koopman Operator Theory for Control </br>
 > <br> https://arxiv.org/pdf/2510.15166 </br>
 
@@ -13,7 +16,6 @@
 
 > <br> Generative AI for fast and accurate Statistical Computation of Fluids </br> 
 > <br> https://arxiv.org/abs/2409.18359 </br>
-
 
 > <br> Discovery of Unstable Singularities </br>
 > <br> https://arxiv.org/abs/2509.14185 </br> 
