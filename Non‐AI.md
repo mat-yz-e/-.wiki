@@ -2,3 +2,39 @@
 
  > <br> Truly independent web browser </br>
 > <br> https://github.com/LadybirdBrowser/ladybird </br>
+
+> <br> Backend from first principles </br>
+> <br> https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1 </br>
+
+> <br> Campfire is a web-based chat application </br>
+> <br> https://github.com/basecamp/once-campfire </br>
+
+> <br> Building a Simple HTTP Server from Scratch </br>
+> <br> https://devlogs.xyz/blog/simple-http-server </br>
+
+> <br> OpenFreeMap lets you display custom maps on your website and apps for free </br>
+> <br> https://github.com/hyperknot/openfreemap </br>
+
+> <br> [Stirling-PDF](https://www.stirlingpdf.com/) is a robust, locally hosted web-based PDF manipulation tool using Docker </br>
+> <br> https://github.com/Stirling-Tools/Stirling-PDF </br>
+
+> <br> A Compiler Writing Journey </br>
+> <br> https://github.com/DoctorWkt/acwj </br> 
+
+> <br> Geospatial Rendering in Three.js </br> 
+> <br> https://github.com/takram-design-engineering/three-geospatial </br>
+
+> <br> Spec Kit - Build high-quality software faster </br>
+> <br> https://github.com/github/spec-kit </br>
+
+> <br>  Ghidra is a software reverse engineering (SRE) framework  </br>
+> <br> https://github.com/NationalSecurityAgency/ghidra </br>
+
+> <br> A powerful and user-friendly binary analysis platform </br>
+> <br> https://github.com/angr/angr </br>
+
+> <br> TypeScript Astrodynamics Software for Non-Engineers </br>
+> <br> https://github.com/thkruz/keeptrack.space </br>
+
+> <br> Beautiful, Modern & Opinionated Linux by DHH </br>
+> <br> https://dhh.dk/ </br>
