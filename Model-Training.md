@@ -13,3 +13,6 @@
 
 > <br> The Ultra-Scale Playbook: Training LLMs on GPU Clusters </br>
 > <br> https://huggingface.co/nanotron </br>
+
+> <br> How to Scale Your Model </br> 
+> <br> https://jax-ml.github.io/scaling-book/index </br>
