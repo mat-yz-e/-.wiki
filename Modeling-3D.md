@@ -1,4 +1,7 @@
 
+> <br> Rectified Point Flow: Generic Point Cloud Pose Estimation  </br>
+> <br> https://rectified-pointflow.github.io/ </br>
+
 > <br> FlashWorld: High-quality 3D Scene Generation within Seconds </br>
 > <br> https://github.com/imlixinyang/FlashWorld </br>
 
@@ -20,5 +23,11 @@
 > <br> FlowR: Flowing from Sparse to Dense 3D Reconstructions </br>
 > <br> https://tobiasfshr.github.io/pub/flowr/ </br>
 
+> <br> Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation </br>
 > <br> https://research.nvidia.com/labs/toronto-ai/lyra/ </br>
-> <br> https://research.nvidia.com/labs/toronto-ai/lyra/ </br>
+
+> <br> CityDreamer4D: Compositional Generative Model of Unbounded 4D Cities </br>
+> <br> https://github.com/hzxie/CityDreamer4D. </br>
+
+> <br>  4DNeX: Feed-Forward 4D Generative Modeling Made Easy  </br>
+> <br> https://4dnex.github.io/ </br>
