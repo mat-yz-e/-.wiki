@@ -1,4 +1,7 @@
 
+> <br> The Smol Training Playbook </br>
+> <br> https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook </br>
+
 > <br> Post-training 101 </br>
 > <br> https://tokens-for-thoughts.notion.site/post-training-101 </br>
 
