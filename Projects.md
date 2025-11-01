@@ -1,4 +1,7 @@
 
+> <br> Bag of words — deploy an AI Analyst in minutes </br>
+> <br> https://github.com/bagofwords1/bagofwords </br>
+
 > <br>  Real Deep Research for AI, Robotics and Beyond </br>
 > <br> https://realdeepresearch.github.io/ </br> 
 
