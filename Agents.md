@@ -1,4 +1,7 @@
 
+> <br> Agent Lightning - The absolute trainer to light up AI agents </br>
+> <br> https://github.com/microsoft/agent-lightning </br>
+
 > <br> TypeAgent is sample code that explores an architecture for building a single personal agent </br>
 > <br> https://github.com/microsoft/TypeAgent </br>
 
