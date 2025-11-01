@@ -16,3 +16,6 @@
 
 > <br> city2graph: GeoAI with Graph Neural Networks (GNNs) and Spatial Network Analysis </br>
 > <br> https://github.com/c2g-dev/city2graph </br>
+
+> <br> Temporal Embeddings of Surface Spectra for Earth Representation and Analysis </br>
+> <br> https://github.com/ucam-eo/tessera </br>
