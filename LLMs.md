@@ -1,4 +1,7 @@
 
+> <br> Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning </br>
+> <br> https://arxiv.org/abs/2509.13351 </br>
+
 > <br> Extracting alignment data in open models </br>
 > <br> https://arxiv.org/abs/2510.18554 </br>
 
