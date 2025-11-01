@@ -1,4 +1,7 @@
 
+> <br> Simulating Time With Square-Root Space </br>
+> <br> https://people.csail.mit.edu/rrw/time-vs-space.pdf </br>
+
 > <br> Homomorphically encrypted consciousness and its implications </br>
 > <br> https://unstableontology.com/2025/10/22/homomorphically-encrypted-consciousness-and-its-implications/ </br>
 
