@@ -17,5 +17,8 @@
 > <br> Discovering equations from data: symbolic regression in dynamical systems </br>
 > <br> https://arxiv.org/abs/2508.20257 </br>
 
+> <br> Artificial Intelligence Research for Science </br> 
+> <br> https://github.com/divelab/AIRS </br>
+
 > <br> How AI agents will change research: a scientist’s guide </br>
 > <br> https://www.nature.com/articles/d41586-025-03246-7 </br>
