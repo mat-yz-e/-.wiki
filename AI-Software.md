@@ -1,4 +1,10 @@
 
+> <br> Universal Deep Research </br>
+> <br> https://github.com/NVlabs/UniversalDeepResearch </br>
+
+> <br> Tongyi Deep Research </br>
+> <br> https://github.com/Alibaba-NLP/DeepResearch </br>
+
 > <br> Gabber - Real-time AI Engine </br>
 > <br> https://github.com/gabber-dev/gabber </br>
 
