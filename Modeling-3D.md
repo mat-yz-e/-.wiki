@@ -19,3 +19,6 @@
 
 > <br> FlowR: Flowing from Sparse to Dense 3D Reconstructions </br>
 > <br> https://tobiasfshr.github.io/pub/flowr/ </br>
+
+> <br> https://research.nvidia.com/labs/toronto-ai/lyra/ </br>
+> <br> https://research.nvidia.com/labs/toronto-ai/lyra/ </br>
