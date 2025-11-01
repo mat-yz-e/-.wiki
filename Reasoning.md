@@ -1,4 +1,7 @@
 
+> <br> Algorithmic Primitives and Compositional Geometry of Reasoning in Language Models </br>
+> <br> https://www.arxiv.org/abs/2510.15987# </br>
+
 > <br> Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner </br>
 > <br> https://arxiv.org/abs/2510.03206 </br>
 
