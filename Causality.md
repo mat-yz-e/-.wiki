@@ -6,7 +6,7 @@
 > <br> https://drive.google.com/file/d/1RWKlAOLgExB22plsH6XAFz_uSpJzOblL/ </br>
 
 > <br> Combinatorial prediction of therapeutic perturbations using causally-inspired neural networks </br> 
-> <br> https://github.com/mims-harvard/PDGrapher <(br>
+> <br> https://github.com/mims-harvard/PDGrapher </br>
 
 > <br> Efficient Causal Graph Discovery Using Large Language Models </br> 
 > <br> https://arxiv.org/abs/2402.01207 </br>
