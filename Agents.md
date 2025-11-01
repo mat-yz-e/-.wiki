@@ -1,4 +1,7 @@
 
+> <br> PokeeResearch-7B Agent </br>
+> <br> https://github.com/Pokee-AI/PokeeResearchOSS </br>
+
 > <br> Agent Lightning - The absolute trainer to light up AI agents </br>
 > <br> https://github.com/microsoft/agent-lightning </br>
 
