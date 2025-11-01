@@ -9,7 +9,7 @@
 > <br> Learning to Reason for Hallucination Span Detection </br>
 > <br> https://arxiv.org/abs/2510.02173 </br>
 
-<br> Hallucination Risk Calculator & Prompt Re-engineering Toolkit </br>
+> <br> Hallucination Risk Calculator & Prompt Re-engineering Toolkit </br>
 > <br> https://github.com/leochlon/hallbayes </br>
 
 > <br>  Let the LLM Write the Prompts: An Intro to DSPy in Compound AI Pipelines </br>
