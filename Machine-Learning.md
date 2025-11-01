@@ -1,5 +1,5 @@
 
-> <br> https://github.com/ageron/handson-mlp </br>
+> <br> Hands-On Machine Learning with Scikit-Learn and PyTorch </br>
 > <br> https://github.com/ageron/handson-mlp </br>
 
 > <br> AutoML-Zero: Evolving Machine Learning Algorithms From Scratch </br>
