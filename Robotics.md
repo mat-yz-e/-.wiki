@@ -26,3 +26,6 @@
 
 > <br> SLAM Handbook </br>
 > <br> https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release </br>
+
+> <br> ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training  </br> 
+> <br> https://github.com/geyan21/ManiFlow_Policy </br>
