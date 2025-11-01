@@ -1,6 +1,7 @@
 
 > <br> Chronos: Pretrained Models for Probabilistic Time Series Forecasting  </br>
 > <br> https://github.com/amazon-science/chronos-forecasting/tree/main </br>
+> <br> https://github.com/amazon-science/chronos-forecasting/blob/main/notebooks/chronos-2-quickstart.ipynb </br>
 
 > <br>  OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data  </br>
 > <br> https://github.com/StanfordBDHG/OpenTSLM </br>
