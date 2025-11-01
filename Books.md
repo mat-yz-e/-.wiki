@@ -1,4 +1,7 @@
 
+> <br> The Principles of Diffusion Models </br> 
+> <br> https://www.arxiv.org/abs/2510.21890 </br>
+
 > <br> Introduction to Machine Learning Systems </br>
 > <br> https://github.com/harvard-edge/cs249r_book </br>
 
