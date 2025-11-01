@@ -1,4 +1,7 @@
 
+> <br>  SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer  </br>
+> <br> https://github.com/NVlabs/Sana </br>
+
 > <br> REPA-E: Unlocking VAE for End-to-End Tuning of Latent Diffusion Transformers  </br>
 > <br> https://github.com/End2End-Diffusion/REPA-E </br>
 
