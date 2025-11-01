@@ -7,3 +7,6 @@
 
 > <br> EmbeddingGemma </br>
 > <br> https://huggingface.co/blog/embeddinggemma </br>
+
+> <br>  mmBERT: A Modern Multilingual Encoder </br>
+> <br> https://huggingface.co/jhu-clsp/mmBERT-base </br>
