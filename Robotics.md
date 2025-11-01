@@ -21,3 +21,6 @@
 
 > <br> A Python based lightweight robot simulator for the development of algorithms in robotics navigation, control, and learning </br>
 > <br> https://github.com/hanruihua/ir-sim </br>
+
+> <br> SLAM Handbook </br>
+> <br> https://github.com/SLAM-Handbook-contributors/slam-handbook-public-release </br>
