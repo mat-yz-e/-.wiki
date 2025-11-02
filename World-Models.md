@@ -1,4 +1,7 @@
 
+> <br>  Ctrl-World: A Controllable Generative World Model for Robot Manipualtion </br>
+> <br> https://github.com/Robert-gyj/Ctrl-World </br>
+
 > <br> Training Agents Inside of Scalable World Models </br>
 > <br> https://danijar.com/project/dreamer4/ </br>
 
