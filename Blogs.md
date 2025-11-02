@@ -1,4 +1,7 @@
 
+> <br>  Agentic software is just software 04 Jun 2025  </br>
+> <br> https://www.livinginthepast.org/blog/agents/ </br>
+
 > <br> Agent Labs Are Eating the Software World </br>
 > <br> https://www.nibzard.com/agent-labs </br>
 
