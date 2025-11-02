@@ -1,4 +1,7 @@
 
+> <br>  Run AI Models with Docker - No Setup, No Headaches  </br>
+> <br> https://www.youtube.com/watch?v=4YA1n2zs6XA </br>
+
 > <br> Universal Deep Research </br>
 > <br> https://github.com/NVlabs/UniversalDeepResearch </br>
 
