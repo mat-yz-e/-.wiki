@@ -13,3 +13,6 @@
 
 > <br> Evaluating multiple models using labeled and unlabeled data </br>
 > <br> https://arxiv.org/abs/2501.11866 </br>
+
+> <br> SWE-smith is a toolkit for training </br>
+> <br> https://github.com/SWE-agent/SWE-agent </br
