@@ -1,4 +1,8 @@
 
+
+> <br> FlashRAG: A Python Toolkit for Efficient RAG Research </br>
+> <br> https://github.com/RUC-NLPIR/FlashRAG </br>
+
 > <br> LATTICE: LLM-guided Hierarchical Retrieval </br>
 > <br> https://github.com/nilesh2797/lattice </br>
 
