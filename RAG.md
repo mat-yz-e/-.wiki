@@ -1,4 +1,7 @@
 
+> <br> The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more </br>
+> <br> https://github.com/agentset-ai/agentset </br>
+
 > <br> REFRAG: Rethinking RAG based Decoding </br>
 > <br> https://arxiv.org/abs/2509.01092 </br>
 
