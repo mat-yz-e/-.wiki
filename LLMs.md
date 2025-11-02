@@ -1,4 +1,7 @@
 
+> <br> Less is More: Recursive Reasoning with Tiny Networks </br>
+> <br> https://github.com/SamsungSAILMontreal/TinyRecursiveModels </br>
+
 > <br> Language Models are Injective and Hence Invertible </br>
 > <br> https://huggingface.co/papers/2510.15511 </br>
 
