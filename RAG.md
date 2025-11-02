@@ -1,4 +1,7 @@
 
+> <br> LATTICE: LLM-guided Hierarchical Retrieval </br>
+> <br> https://github.com/nilesh2797/lattice </br>
+
 > <br> The open-source RAG platform: built-in citations, deep research, 22+ file formats, partitions, MCP server, and more </br>
 > <br> https://github.com/agentset-ai/agentset </br>
 
