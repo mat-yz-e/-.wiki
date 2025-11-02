@@ -1,4 +1,7 @@
 
+> <br> Training Agents Inside of Scalable World Models </br>
+> <br> https://danijar.com/project/dreamer4/ </br>
+
 > <br> TinyWorlds is a minimal autoregressive world model built on Google Deepmind's Genie Architecture </br> 
 > <br> https://arxiv.org/pdf/2402.15391 </br>
 
