@@ -1,4 +1,7 @@
 
+> <br> NeMo Evaluator SDK </br>
+> <br> https://github.com/NVIDIA-NeMo/Evaluator </br>
+
 > <br> Curious Beginner's Guide to AI Evaluations </br> 
 > <br> https://creatoreconomy.so/p/curious-beginners-guide-to-ai-evaluations </br>
 
