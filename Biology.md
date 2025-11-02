@@ -1,4 +1,7 @@
 
+> <br> BoltzGen: Toward Universal Binder Design </br>
+> <br> https://boltz.bio/boltzgen </br>
+
 > <br> OpenFold3-preview </br>
 > <br> https://github.com/aqlaboratory/openfold-3 </br>
 
