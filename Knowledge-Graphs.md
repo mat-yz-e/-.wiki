@@ -1,4 +1,7 @@
 
+> <br> AdapTive and OptiMized Dynamic Temporal Knowledge Graph Construction Using LLMs </br>
+> <br> https://github.com/AuvaLab/itext2kg </br>
+
 > <br>  Build Real-Time Knowledge Graphs for AI Agents </br>
 > <br> https://github.com/getzep/graphiti </br> 
 
