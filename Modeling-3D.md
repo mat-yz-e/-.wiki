@@ -1,4 +1,7 @@
 
+> <br>  Fast and Universal 3D reconstruction model for versatile tasks  </br>
+> <br> https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror </br>
+
 > <br> Rectified Point Flow: Generic Point Cloud Pose Estimation  </br>
 > <br> https://rectified-pointflow.github.io/ </br>
 
