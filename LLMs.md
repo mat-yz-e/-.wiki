@@ -1,4 +1,7 @@
 
+> <br> Language Models are Injective and Hence Invertible </br>
+> <br> https://huggingface.co/papers/2510.15511 </br>
+
 > <br> Teaching LLMs to Plan: Logical Chain-of-Thought Instruction Tuning for Symbolic Planning </br>
 > <br> https://arxiv.org/abs/2509.13351 </br>
 
