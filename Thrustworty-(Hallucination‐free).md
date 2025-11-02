@@ -1,4 +1,8 @@
 
+> <br> ControlArena: A library for running AI control experiments </br>
+> <br> https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments </br>
+> <br> https://control-arena.aisi.org.uk/tutorial.html </br>
+
 > <br> Real-Time Detection of Hallucinated Entities in Long-Form Generation </br>
 > <br> https://www.hallucination-probes.com/ </br>
 
