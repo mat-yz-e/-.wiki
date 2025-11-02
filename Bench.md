@@ -15,4 +15,7 @@
 > <br> https://arxiv.org/abs/2501.11866 </br>
 
 > <br> SWE-smith is a toolkit for training </br>
-> <br> https://github.com/SWE-agent/SWE-agent </br
+> <br> https://github.com/SWE-agent/SWE-agent </br>
+
+> <br>  Provider-agnostic, open-source evaluation infrastructure for language models  </br>
+> <br> https://github.com/groq/openbench </br>
