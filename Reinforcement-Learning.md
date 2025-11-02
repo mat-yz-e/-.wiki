@@ -1,4 +1,7 @@
 
+> <br> Value Flows </br>
+> <br> https://arxiv.org/abs/2510.07650 </br>  
+
 > <br> OpenEnv: Agentic Execution Environments </br>
 > <br> https://github.com/meta-pytorch/OpenEnv </br>
 
