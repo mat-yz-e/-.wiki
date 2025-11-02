@@ -1,4 +1,7 @@
 
+> <br> Training Critics via Flow-Matching for Scaling Compute In Value-Based RL  </br>
+> <br> https://github.com/CMU-AIRe/floq </br>
+
 > <br> Value Flows </br>
 > <br> https://arxiv.org/abs/2510.07650 </br>  
 
