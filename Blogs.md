@@ -1,4 +1,7 @@
 
+> <br> Agent Labs Are Eating the Software World </br>
+> <br> https://www.nibzard.com/agent-labs </br>
+
 > <br> Agent Engineering 101 </br>
 > <br> https://www.ashpreetbedi.com/articles/agent-engineering </br>
 
