@@ -1,4 +1,7 @@
 
+> <br> DeepAgent: A General Reasoning Agent with Scalable Toolsets  </br>
+> <br> https://github.com/RUC-NLPIR/DeepAgent </br>
+
 > <br> PokeeResearch-7B Agent </br>
 > <br> https://github.com/Pokee-AI/PokeeResearchOSS </br>
 
