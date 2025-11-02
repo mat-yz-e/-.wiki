@@ -37,3 +37,6 @@
 
 > <br> Score Matching Diffusion Based Feedback Control and Planning of Nonlinear Systems </br>
 > <br> https://arxiv.org/abs/2504.09836 </br>
+
+> <br> EngiBench: A standard API, Open-Source Datasets and Benchmarks for Engineering Design </br>
+> <br> https://engibench.ethz.ch/ </br>
