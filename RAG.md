@@ -10,3 +10,6 @@
 
 > <br> LangExtract is a Python library that uses LLMs to extract structured information </br>
 > <br> https://github.com/google/langextract </br>
+
+> <br> The no-nonsense ultra-light RAG pipeline that CHONKs, refines, and ships your texts </br>
+> <br> https://github.com/chonkie-inc/chonkie </br>
