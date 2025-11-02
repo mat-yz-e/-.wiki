@@ -7,3 +7,6 @@
 
 > <br>  AutoBench 1.0 - Collective-LLM-as-a-Judge Benchmark System </br>
 > <br> https://huggingface.co/AutoBench/AutoBench_1.0 </br>
+
+> <br> Open Evals </br>
+> <br> https://open-evals.com/ </br>
