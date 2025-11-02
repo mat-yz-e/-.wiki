@@ -1,4 +1,7 @@
 
+> <br> Reasoning with Sampling </br>
+> <br> https://github.com/aakaran/reasoning-with-sampling </br>
+
 > <br> Algorithmic Primitives and Compositional Geometry of Reasoning in Language Models </br>
 > <br> https://www.arxiv.org/abs/2510.15987# </br>
 
