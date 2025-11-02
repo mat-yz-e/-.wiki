@@ -5,3 +5,9 @@
 
 > <br> Intro to Quantization in LLMs </br>
 > <br> https://medium.com/@prathamgrover777/intro-to-quantization-in-llms-adfae03bf447 </br>
+
+> <br> Claude Agent Skills: A First Principles Deep Dive </br>
+> <br> https://leehanchung.github.io/blogs/2025/10/26/claude-skills-deep-dive </br>
+
+> <br> PyTorch internals </br> 
+> <br> https://blog.ezyang.com/2019/05/pytorch-internals/ </br>
