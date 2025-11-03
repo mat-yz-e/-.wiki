@@ -1,4 +1,4 @@
-<img src="./aihview-animated-title-only.svg" alt="AI Holistic View — Animated Title" width="50%">
+<img src="[./aihview-animated-title-only.svg](https://raw.githubusercontent.com/AI-Holistic-View/AI-Holistic-View/refs/heads/main/aihview-animated-title-only.svg)" alt="AI Holistic View — Animated Title" width="50%">
 
 > **A living map of Artificial Intelligence **
 
