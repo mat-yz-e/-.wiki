@@ -1,4 +1,7 @@
 
+> <br> Belief in the Machine: Investigating Epistemological Blind Spots of Language Models <br>
+> <br> https://github.com/suzgunmirac/belief-in-the-machine </br>
+
 > <br> Less is More: Recursive Reasoning with Tiny Networks </br>
 > <br> https://github.com/SamsungSAILMontreal/TinyRecursiveModels </br>
 
