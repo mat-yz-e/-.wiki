@@ -1,4 +1,7 @@
 
+> <br> Variational Continual Learning </br>
+> <br> https://arxiv.org/abs/1710.10628 </br>
+
 > <br> On Surjectivity of Neural Networks: Can you elicit any behavior from your model? </br> 
 > <br> https://arxiv.org/abs/2508.19445 </br>
 
