@@ -1,4 +1,7 @@
 
+> <br> Continuous Autoregressive Language Models </br>
+> <br> https://huggingface.co/papers/2510.27688 </br>
+
 > <br> Belief in the Machine: Investigating Epistemological Blind Spots of Language Models <br>
 > <br> https://github.com/suzgunmirac/belief-in-the-machine </br>
 
