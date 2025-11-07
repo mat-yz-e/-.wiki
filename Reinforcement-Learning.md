@@ -19,3 +19,6 @@
 
 > <br> Flow Matching Policy Gradients </br> 
 > <br> https://arxiv.org/abs/2507.21053 </br>
+
+> <br> ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models </br>
+> <br> https://arxiv.org/abs/2505.24864 >/br>
