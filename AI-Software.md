@@ -1,4 +1,8 @@
 
+
+> <br> Run Any LLM with a Single API: Introducing any-llm v1.0 </br>
+> <br> https://blog.mozilla.ai/run-any-llm-with-a-single-api-introducing-any-llm-v1-0/ </br>
+
 > <br>  Run AI Models with Docker - No Setup, No Headaches  </br>
 > <br> https://www.youtube.com/watch?v=4YA1n2zs6XA </br>
 
