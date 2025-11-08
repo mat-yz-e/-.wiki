@@ -1,4 +1,7 @@
 
+> <br>  Practical software engineering for software-writing scientists Available to Purchase  </br>
+> <br> https://pubs.aip.org/aip/jcp/article-abstract/163/17/171502/3370674/Practical-software-engineering-for-software </br>
+
 > <br>  Modular Multi-Agent System for Scientific Research Assistance  </br>
 > <br> https://github.com/AstroPilot-AI/Denario </br>
 
