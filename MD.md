@@ -1,3 +1,6 @@
 
 > <br> Consistent Sampling and Simulation: Molecular Dynamics with Energy-Based Diffusion Models </br>
 > <br> https://github.com/noegroup/ScoreMD </br>
+
+> <br>  TorchSim: A new PyTorch-based molecular dynamics engine  </br>
+> <br> https://huggingface.co/blog/Nekkrad/introduction-to-torchsim </br>
