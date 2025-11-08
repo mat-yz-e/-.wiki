@@ -1,4 +1,7 @@
 
+> <br> Nested Learning: The Illusion of Deep Learning Architectures </br>
+> <br> https://abehrouz.github.io/files/NL.pdf </br>
+
 > <br> Variational Continual Learning </br>
 > <br> https://arxiv.org/abs/1710.10628 </br>
 
