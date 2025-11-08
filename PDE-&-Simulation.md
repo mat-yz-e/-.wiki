@@ -1,4 +1,7 @@
 
+> <br> PhysiX: A Foundation Model for Physics Simulations </br>
+> <br> https://github.com/ArshKA/PhysiX </br>
+
 > <br> Accelerating Porous Media Flow Simulations With Fourier Neural Operators: An Application to Geologic Storage of CO2 </br>
 > <br> https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adts.202500747 </br>
 
