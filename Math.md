@@ -1,4 +1,7 @@
 
+> <br> Mathematical exploration and discovery at scale </br>
+> <br> https://arxiv.org/abs/2511.02864 </br>
+
 > <br> Automated Lean Proofs for Every Type </br>
 > <br> https://www.galois.com/articles/automated-lean-proofs-for-every-type </br>
 
