@@ -1,4 +1,7 @@
 
+> <br> TerraMind Blue-Sky Challenge </br>
+> <br> https://huggingface.co/spaces/ibm-esa-geospatial/challenge </br>
+
 > <br> GeoAI: Artificial Intelligence for Geospatial Data </br>
 > <br> https://github.com/opengeos/geoai </br>
 
