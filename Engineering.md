@@ -1,4 +1,7 @@
 
+> <br> Toward Autonomous Engineering Design: A Knowledge-Guided Multi-Agent Framework </br>
+> <br> https://arxiv.org/abs/2511.03179 </br>
+
 > <br> A Foundation Policy for Quadrotor Control </br> 
 > <br> https://github.com/rl-tools/raptor </br>
 
