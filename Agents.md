@@ -1,4 +1,7 @@
 
+> <br> Scaling Agent Learning via Experience Synthesis </br>
+> <br> https://huggingface.co/papers/2511.03773 </br>
+
 > <br> DeepAgent: A General Reasoning Agent with Scalable Toolsets  </br>
 > <br> https://github.com/RUC-NLPIR/DeepAgent </br>
 
