@@ -1,4 +1,7 @@
 
+> <br> ChemTorch · Modular Deep Learning for Reactive Chemistry </br>
+> <br> https://github.com/heid-lab/ChemTorch </br>
+
 > <br> Torch-native, batchable, atomistic simulations </br>
 > <br> https://github.com/torchSim/torch-sim/ </br>
 
