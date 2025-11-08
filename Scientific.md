@@ -1,4 +1,7 @@
 
+> <br>  Modular Multi-Agent System for Scientific Research Assistance  </br>
+> <br> https://github.com/AstroPilot-AI/Denario </br>
+
 > <br> How AI agents will change research: a scientist’s guide </br>
 > <br> https://www.nature.com/articles/d41586-025-03246-7 </br>
 
