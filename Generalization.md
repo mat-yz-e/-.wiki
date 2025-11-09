@@ -2,27 +2,33 @@
 > <br> Provable Separations between Memorization and Generalization in Diffusion Models </br> 
 > <br> https://arxiv.org/abs/2511.03202 </br> 
 
-https://arxiv.org/abs/2509.16499
+> <br> Towards a Mechanistic Explanation of Diffusion Model Generalization </br> 
+> <br> https://arxiv.org/abs/2411.19339 </br> 
 
-https://arxiv.org/abs/2505.20123
+> <br> A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective </br> 
+> <br> https://arxiv.org/abs/2509.16499 </br>
 
-https://arxiv.org/abs/1611.03530
+> <br> Understanding Generalization in Diffusion Models via Probability Flow Distance </br<
+> <br> https://arxiv.org/abs/2505.20123 </br>
 
-https://arxiv.org/abs/2510.05930
+> <br> Carré du champ flow matching: better quality-generalisation tradeoff in generative models </br>
+> <br>  https://arxiv.org/abs/2510.05930 </br>
 
-https://arxiv.org/abs/2508.17689
+> <br> On the Edge of Memorization in Diffusion Models </br> 
+> <br> https://arxiv.org/abs/2508.17689 </br>
 
-https://arxiv.org/abs/2510.01378
+> <br> Selective Underfitting in Diffusion Models </br> 
+> <br> https://arxiv.org/abs/2510.01378 </br>
 
-https://www.quantamagazine.org/researchers-uncover-hidden-ingredients-behind-ai-creativity-20250630/
+> <br> Researchers Uncover Hidden Ingredients Behind AI Creativity </br>
+> <br> https://www.quantamagazine.org/researchers-uncover-hidden-ingredients-behind-ai-creativity-20250630/ </br>
 
-https://angkor.univ-mlv.fr/~vialard/post/diffusionmodel/
 
-https://arxiv.org/abs/2411.19339
+> <br> On the Closed-Form of Flow Matching: Generalization Does Not Arise from Target Stochasticity </br>
+> <br> https://www.arxiv.org/pdf/2506.03719 </br>
 
-https://www.arxiv.org/pdf/2506.03719
-
-https://arxiv.org/abs/2509.09672
+> <br> Locality in Image Diffusion Models Emerges from Data Statistics </br>
+> <br> https://arxiv.org/abs/2509.09672 </br>
 
 > <br> Aligning generalization between humans and machines </br>
 > <br> https://www.nature.com/articles/s42256-025-01109-4 </br>
