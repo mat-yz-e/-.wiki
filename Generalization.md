@@ -2,8 +2,6 @@
 > <br> Provable Separations between Memorization and Generalization in Diffusion Models </br> 
 > <br> https://arxiv.org/abs/2511.03202 </br> 
 
-# generalization of flow matching
-
 https://arxiv.org/abs/2509.16499
 
 https://arxiv.org/abs/2505.20123
