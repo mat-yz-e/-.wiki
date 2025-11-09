@@ -1,4 +1,7 @@
 
+> <br> Aristotle: IMO-level Automated Theorem Proving </br>
+> <br> https://arxiv.org/abs/2510.01346 </br>
+
 > <br> Towards Robust Mathematical Reasoning </br>
 > <br> https://imobench.github.io/ </br>
 
