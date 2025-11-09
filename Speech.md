@@ -1,4 +1,7 @@
 
+> <br> Maya1 is a state-of-the-art speech model for expressive voice generation </br>
+> <br> https://huggingface.co/maya-research/maya1 </br>
+
 > <br>  Synthetic Dialog Generation and Analysis with LLMs  </br>
 > <br> https://github.com/idiap/sdialog </br>
 
