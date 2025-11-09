@@ -1,4 +1,7 @@
 
+> <br> Introduction to Manifold Learning </br>
+> <br> https://www.youtube.com/playlist?list=PLqgZEQsU_8E3ofyYLrAQkPAj-L14NM7ZY </br>
+
 > <br> Natural Language Processing Fall 2025 </br>
 > <br> https://cal-nlp-class.github.io/fa25/ </br>
 
