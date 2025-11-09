@@ -11,3 +11,9 @@
 
 > <br> Time Series Foundation Model </br>
 > <br> https://github.com/google-research/timesfm </br>
+
+> <br> DynaMix: True Zero-Shot Inference of Dynamical Systems Preserving Long-Term Statistics </br>
+> <br> https://github.com/DurstewitzLab/DynaMix-python </br>
+
+> <br> Time Series Library </br>
+> <br> https://github.com/thuml/Time-Series-Library </br>
