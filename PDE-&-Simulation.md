@@ -1,4 +1,7 @@
 
+> <br> Finite basis physics-informed neural networks  </br>
+> <br> https://github.com/benmoseley/FBPINNs </br>
+
 > <br> PhysiX: A Foundation Model for Physics Simulations </br>
 > <br> https://github.com/ArshKA/PhysiX </br>
 
