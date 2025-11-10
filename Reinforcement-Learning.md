@@ -22,3 +22,6 @@
 
 > <br> ProRL: Prolonged Reinforcement Learning Expands Reasoning Boundaries in Large Language Models </br>
 > <br> https://arxiv.org/abs/2505.24864 </br>
+
+> <br> Tianshouis a reinforcement learning library based on pure PyTorch and Gymnasium </br> 
+> <br> https://github.com/thu-ml/tianshou </br>
