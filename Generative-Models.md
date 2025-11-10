@@ -1,4 +1,7 @@
 
+> <br>  pi-Flow: Policy-Based Few-Step Generation via Imitation Distillation  </br> 
+> <br> https://github.com/Lakonik/piFlow </br>
+
 > <br> FARMER: Flow AutoRegressive Transformer over Pixels </br>
 > <br> https://huggingface.co/papers/2510.23588 </br>
 
