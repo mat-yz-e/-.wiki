@@ -1,4 +1,7 @@
 
+> <br> Can Open-Source Guardrails Really Protect AI Agents? </br>
+> <br> https://blog.mozilla.ai/can-open-source-guardrails-really-protect-ai-agents/ </br> 
+
 > <br> ControlArena: A library for running AI control experiments </br>
 > <br> https://www.aisi.gov.uk/blog/introducing-controlarena-a-library-for-running-ai-control-experiments </br>
 > <br> https://control-arena.aisi.org.uk/tutorial.html </br>
