@@ -1,4 +1,7 @@
 
+> <br> Tensor Product Attention Is All You Need </br>
+> <br> https://arxiv.org/abs/2501.06425 </br>
+
 > <br> Nested Learning: The Illusion of Deep Learning Architectures </br>
 > <br> https://abehrouz.github.io/files/NL.pdf </br>
 
