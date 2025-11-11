@@ -1,4 +1,7 @@
 
+> <br>  Microsoft Agent Framework </br>
+> <br> https://github.com/microsoft/agent-framework </br>
+
 > <br> Scaling Agent Learning via Experience Synthesis </br>
 > <br> https://huggingface.co/papers/2511.03773 </br>
 
