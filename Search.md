@@ -1,4 +1,7 @@
 
+> <br> Enhancing GPU-Accelerated Vector Search in Faiss with NVIDIA cuVS </br>
+> <br> https://developer.nvidia.com/blog/enhancing-gpu-accelerated-vector-search-in-faiss-with-nvidia-cuvs/ </br>
+
 > <br>  ASearcher: An Open-Source Large-Scale Reinforcement Learning Project for Search Agents  </br>
 > <br> https://github.com/inclusionAI/ASearcher </br>
 
