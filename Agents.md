@@ -1,4 +1,8 @@
 
+
+> <br> Introduction to Agents </br>
+> <br> https://www.kaggle.com/whitepaper-introduction-to-agents </br> 
+
 > <br>  Microsoft Agent Framework </br>
 > <br> https://github.com/microsoft/agent-framework </br>
 
