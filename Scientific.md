@@ -1,4 +1,7 @@
 
+> <br> AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning </br>
+> <br> https://arxiv.org/abs/2511.07262 </br>
+
 > <br>  Practical software engineering for software-writing scientists Available to Purchase  </br>
 > <br> https://pubs.aip.org/aip/jcp/article-abstract/163/17/171502/3370674/Practical-software-engineering-for-software </br>
 
