@@ -2,3 +2,6 @@
 
 > <br> AutoGluon Tabular - Foundational Models </br>
 > <br> https://auto.gluon.ai/dev/tutorials/tabular/tabular-foundational-models.html </br>
+
+> <br> TabTune - A Unified Library for Inference and Fine-Tuning Tabular Foundation Models </br>
+> <br> https://github.com/Lexsi-Labs/TabTune </br>
