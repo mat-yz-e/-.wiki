@@ -1,4 +1,6 @@
 
+> <br> Alita-G: Self-Evolving Generative Agent for Agent Generation </br>
+> <br> https://arxiv.org/abs/2510.23601 </br>
 
 > <br> Introduction to Agents </br>
 > <br> https://www.kaggle.com/whitepaper-introduction-to-agents </br> 
