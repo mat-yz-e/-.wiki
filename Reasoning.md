@@ -1,4 +1,7 @@
 
+> <br> Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B  </br>
+> <br> https://github.com/WeiboAI/VibeThinker </br>
+
 > <br> Reasoning with Sampling </br>
 > <br> https://github.com/aakaran/reasoning-with-sampling </br>
 
