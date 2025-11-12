@@ -5,8 +5,6 @@
 > <br> FARMER: Flow AutoRegressive Transformer over Pixels </br>
 > <br> https://huggingface.co/papers/2510.23588 </br>
 
-> <br>  SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformer  </br>
-> <br> https://github.com/NVlabs/Sana </br>
 
 > <br> REPA-E: Unlocking VAE for End-to-End Tuning of Latent Diffusion Transformers  </br>
 > <br> https://github.com/End2End-Diffusion/REPA-E </br>
