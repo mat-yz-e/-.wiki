@@ -1,4 +1,6 @@
 
+> <br> NexaSDK - Run any AI model on any backend </br>
+> <br> https://github.com/NexaAI/nexa-sdk </br>
 
 > <br> Run Any LLM with a Single API: Introducing any-llm v1.0 </br>
 > <br> https://blog.mozilla.ai/run-any-llm-with-a-single-api-introducing-any-llm-v1-0/ </br>
