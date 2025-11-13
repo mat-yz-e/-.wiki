@@ -1,4 +1,7 @@
 
+> <br> Qwen-Image-Lightning </br> 
+> <br> https://github.com/ModelTC/Qwen-Image-Lightning/ </br>
+
 > <br> EdgeTAM: On-Device Track Anything Model </br>
 > <br> https://github.com/facebookresearch/EdgeTAM </br> 
 
