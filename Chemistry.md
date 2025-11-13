@@ -1,4 +1,7 @@
 
+> <br>  Manifold-Constrained Nucleus-Level Denoising Diffusion Model for Structure-Based Drug Design </br>
+> <br> https://yanliang3612.github.io/NucleusDiff/ </br>
+
 > <br> ChemTorch · Modular Deep Learning for Reactive Chemistry </br>
 > <br> https://github.com/heid-lab/ChemTorch </br>
 
