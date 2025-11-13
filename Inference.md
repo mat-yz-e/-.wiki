@@ -1,4 +1,7 @@
 
+> <br> A lightweight vLLM implementation built from scratch. </br>
+> <br> https://github.com/GeeeekExplorer/nano-vllm </br>
+
 > <br>  Achieve state of the art inference performance with modern accelerators on Kubernetes  </br> 
 > <br> https://github.com/llm-d/llm-d  </br>
 
