@@ -1,4 +1,7 @@
 
+> </br> Amplifier: Metacognitive AI Development </br>
+> <br> https://github.com/microsoft/amplifier </br>
+
 > <br> NexaSDK - Run any AI model on any backend </br>
 > <br> https://github.com/NexaAI/nexa-sdk </br>
 
