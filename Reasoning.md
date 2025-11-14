@@ -1,4 +1,7 @@
 
+> <br> Baguettotron is a 321 million parameters generalist Small Reasoning Model </br>
+> <br> https://huggingface.co/PleIAs/Baguettotron </br>
+
 > <br> Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B  </br>
 > <br> https://github.com/WeiboAI/VibeThinker </br>
 
