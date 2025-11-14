@@ -1,4 +1,7 @@
 
+> <br>  Depth Anything 3  </br<
+> <br> https://github.com/ByteDance-Seed/Depth-Anything-3 </br>
+
 > <br> Qwen-Image-Lightning </br> 
 > <br> https://github.com/ModelTC/Qwen-Image-Lightning/ </br>
 
