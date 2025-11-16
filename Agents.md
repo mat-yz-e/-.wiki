@@ -1,4 +1,7 @@
 
+> <br> Multi-Agent Research System </br>
+> <br> https://github.com/anthropics/claude-agent-sdk-demos/tree/main/research-agent </br>
+
 > <br> Alita-G: Self-Evolving Generative Agent for Agent Generation </br>
 > <br> https://arxiv.org/abs/2510.23601 </br>
 
