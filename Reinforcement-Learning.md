@@ -1,4 +1,7 @@
 
+> <br> Parallelised Q-Network for Continuous Action Spaces </br>
+> <br> https://mttga.github.io/posts/pqn_continuous/ </br>
+
 > <br> Training Critics via Flow-Matching for Scaling Compute In Value-Based RL  </br>
 > <br> https://github.com/CMU-AIRe/floq </br>
 
