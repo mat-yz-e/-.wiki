@@ -1,4 +1,7 @@
 
+> <br> PAN: A World Model for General, Interactable, and Long-Horizon World Simulation </br>
+> <br> https://arxiv.org/abs/2511.09057 </br>
+
 > <br>  Ctrl-World: A Controllable Generative World Model for Robot Manipualtion </br>
 > <br> https://github.com/Robert-gyj/Ctrl-World </br>
 
