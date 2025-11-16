@@ -1,4 +1,7 @@
 
+> <br> How Long Contexts Fail </br>
+> <br> https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html </br>
+
 > <br>  Agentic software is just software 04 Jun 2025  </br>
 > <br> https://www.livinginthepast.org/blog/agents/ </br>
 
