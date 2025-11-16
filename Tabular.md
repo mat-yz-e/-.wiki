@@ -1,4 +1,6 @@
 
+> <br> TabPFN: Foundation Model for Tabular Data </br>
+> <br> https://github.com/PriorLabs/tabPFN </br>
 
 > <br> AutoGluon Tabular - Foundational Models </br>
 > <br> https://auto.gluon.ai/dev/tutorials/tabular/tabular-foundational-models.html </br>
