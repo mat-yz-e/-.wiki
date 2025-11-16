@@ -1,4 +1,7 @@
 
+> <br> Physics-consistent machine learning: output projection onto physical manifolds </br>
+> <br> https://arxiv.org/abs/2502.15755 </br>
+
 > <br> Deep Learning in Astrophysics </br>
 > <br> https://arxiv.org/abs/2510.10713 </br>
 
