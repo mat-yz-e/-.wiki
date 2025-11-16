@@ -1,4 +1,7 @@
 
+> <br>  RLinf: Reinforcement Learning Infrastructure for Agentic AI  </br>
+> <br> https://github.com/RLinf/RLinf </br>
+
 > <br> The Smol Training Playbook </br>
 > <br> https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook </br>
 
