@@ -1,4 +1,7 @@
 
+> <br>  Geodesic Calculus on Latent Space </br>
+> <br> https://sacha-wendling.vercel.app/posts/geodesic-calculus-on-latent-space </br>
+
 > <br> Uncertainty Modeling in Graph Neural Networks via Stochastic Differential Equations </br>
 > <br> https://arxiv.org/abs/2408.16115 </br>
 
