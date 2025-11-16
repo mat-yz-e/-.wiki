@@ -1,4 +1,7 @@
 
+> <br> Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining </br>
+> <br> https://cookbook.openai.com/examples/partners/self_evolving_agents/autonomous_agent_retraining </br>
+
 > <br> Multi-Agent Research System </br>
 > <br> https://github.com/anthropics/claude-agent-sdk-demos/tree/main/research-agent </br>
 
