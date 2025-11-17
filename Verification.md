@@ -1,0 +1,6 @@
+
+> <br> A Neurosymbolic Approach to Natural Language Formalization and Verification </br>
+> <br> https://arxiv.org/abs/2511.09008 </br>
+
+> <br>  An Introduction to Formal Verification Methods for Neural Networks  </br>
+> <br> https://www.youtube.com/watch?v=kINfn-ZYiLY </br>
