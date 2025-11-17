@@ -1,5 +1,8 @@
 
-> <br>  Depth Anything 3  </br<
+> <br> FoundationStereo: Zero-Shot Stereo Matching </br>
+> <br> https://github.com/NVlabs/FoundationStereo/ </br>
+
+> <br>  Depth Anything 3  </br>
 > <br> https://github.com/ByteDance-Seed/Depth-Anything-3 </br>
 
 > <br> Qwen-Image-Lightning </br> 
