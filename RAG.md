@@ -1,5 +1,8 @@
 
 
+> <br> RAG-Anything: All-in-One RAG Framework </br>
+> <br> https://github.com/HKUDS/RAG-Anything </br>
+
 > <br> FlashRAG: A Python Toolkit for Efficient RAG Research </br>
 > <br> https://github.com/RUC-NLPIR/FlashRAG </br>
 
