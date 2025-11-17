@@ -1,4 +1,7 @@
 
+> <br> Towards a Certificate of Trust: Task-Aware OOD Detection for Scientific AI </br>
+> <br> https://github.com/camlab-ethz/OOD_Detection_ScientificML </br> 
+
 > <br> AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning </br>
 > <br> https://arxiv.org/abs/2511.07262 </br>
 
