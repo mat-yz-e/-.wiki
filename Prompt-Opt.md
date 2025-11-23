@@ -1,5 +1,8 @@
 
 
+> <br> Prompting best practices - Claude </br>
+> <br> https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-4-best-practices#long-horizon-reasoning-and-state-tracking </br> 
+
 > <br> Verbalized Sampling: How to Mitigate Mode Collapse and Unlock LLM Diversity </br>
 > <br> https://github.com/CHATS-lab/verbalized-sampling </br>
 
