@@ -1,4 +1,7 @@
 
+> <br> Flux 2 </br> 
+> <br> https://github.com/black-forest-labs/flux2 </br>
+
 > <br>  ChronoEdit: Towards Temporal Reasoning for Image Editing and World Simulation </br> 
 > <br> https://github.com/nv-tlabs/ChronoEdit </br>
 
