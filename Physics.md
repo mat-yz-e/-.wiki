@@ -1,4 +1,7 @@
 
+> <br> P1: Mastering Physics Olympiads with Reinforcement Learning </br>
+> <br> https://github.com/PRIME-RL/P1 </br>
+
 > <br> Physics-consistent machine learning: output projection onto physical manifolds </br>
 > <br> https://arxiv.org/abs/2502.15755 </br>
 
