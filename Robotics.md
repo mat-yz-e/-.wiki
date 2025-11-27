@@ -38,3 +38,6 @@
 
 > <br> roboplan - Modern robot motion planning library based on Pinocchio </br>
 > <br> https://github.com/open-planning/roboplan </br>
+
+> <br> A brief intro to SLAM with code </br>
+> <br> https://github.com/nstathou/hello-slam </br>
