@@ -1,4 +1,7 @@
 
+> <br>  Continuous batching </br>
+> <br> https://huggingface.co/blog/continuous_batching </br>
+
 > <br> A lightweight vLLM implementation built from scratch. </br>
 > <br> https://github.com/GeeeekExplorer/nano-vllm </br>
 
