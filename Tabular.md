@@ -1,4 +1,7 @@
 
+> <br>  A Living Benchmark for Machine Learning on Tabular Data  </br>
+> <br> https://github.com/autogluon/tabarena </br>
+
 > <br> TabPFN: Foundation Model for Tabular Data </br>
 > <br> https://github.com/PriorLabs/tabPFN </br>
 
