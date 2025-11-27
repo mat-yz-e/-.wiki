@@ -35,3 +35,6 @@
 
 > <br> ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training  </br> 
 > <br> https://github.com/geyan21/ManiFlow_Policy </br>
+
+> <br> roboplan - Modern robot motion planning library based on Pinocchio </br>
+> <br> https://github.com/open-planning/roboplan </br>
