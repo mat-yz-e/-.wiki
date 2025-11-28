@@ -1,4 +1,7 @@
 
+> <br> The Anatomy of a Triton Attention Kernel </br> 
+> <br> https://arxiv.org/abs/2511.11581 </br>
+
 > <br>  Continuous batching </br>
 > <br> https://huggingface.co/blog/continuous_batching </br>
 
