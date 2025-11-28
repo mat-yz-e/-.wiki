@@ -1,4 +1,7 @@
 
+> <br> Diffusion Generative Modeling on Lie Group Representations </br>
+> <br> https://arxiv.org/pdf/2502.02513 </br> 
+
 > <br>  Geodesic Calculus on Latent Space </br>
 > <br> https://sacha-wendling.vercel.app/posts/geodesic-calculus-on-latent-space </br>
 
