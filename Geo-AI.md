@@ -1,4 +1,7 @@
 
+> <br> SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer </br>
+> <br> https://nvlabs.github.io/Sana/Video/ </br>
+
 > <br> TerraMind Blue-Sky Challenge </br>
 > <br> https://huggingface.co/spaces/ibm-esa-geospatial/challenge </br>
 
