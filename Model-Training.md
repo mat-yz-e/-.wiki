@@ -1,4 +1,7 @@
 
+> <br>  Evolution Strategies at the Hyperscale  </br>
+> <br> https://github.com/ESHyperscale/HyperscaleES </br>
+
 > <br>  RLinf: Reinforcement Learning Infrastructure for Agentic AI  </br>
 > <br> https://github.com/RLinf/RLinf </br>
 
