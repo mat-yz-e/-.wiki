@@ -1,4 +1,7 @@
 
+> <br> Just image Transformer (JiT) for Pixel-space Diffusion </br>
+> <br> https://github.com/LTH14/JiT </br>
+
 > <br>  pi-Flow: Policy-Based Few-Step Generation via Imitation Distillation  </br> 
 > <br> https://github.com/Lakonik/piFlow </br>
 
