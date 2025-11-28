@@ -1,4 +1,7 @@
 
+> <br> Can Transformers Do Everything, and Undo It Too? </br>
+> <br> https://astro-eric.github.io/blogs/surjective/ </br>
+
 > <br> How Long Contexts Fail </br>
 > <br> https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html </br>
 
