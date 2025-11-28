@@ -1,4 +1,7 @@
 
+> <br> PhysX-Anything: Simulation-Ready Physical 3D Assets from Single Image  </br>
+> <br> https://github.com/ziangcao0312/PhysX-Anything </br>
+
 > <br> Meta SAM 3D </br>
 > <br> https://ai.meta.com/sam3d/ </br>
 
