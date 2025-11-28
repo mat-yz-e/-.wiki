@@ -1,4 +1,7 @@
 
+> <br> OceanBase seekdb - The AI-Native Search Database </br>
+> <br> https://github.com/oceanbase/seekdb </br>
+
 > <br> Enhancing GPU-Accelerated Vector Search in Faiss with NVIDIA cuVS </br>
 > <br> https://developer.nvidia.com/blog/enhancing-gpu-accelerated-vector-search-in-faiss-with-nvidia-cuvs/ </br>
 
