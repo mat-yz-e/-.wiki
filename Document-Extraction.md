@@ -1,4 +1,6 @@
 
+> <br> LOTUS: LLM-Powered Data Processing Made Fast, Easy, and Robust </br>
+> <br> https://github.com/lotus-data/lotus </br>
 
 > <br> GLiNER2: Unified Schema-Based Information Extraction </br>
 > <br> https://github.com/fastino-ai/GLiNER2 </br> 
