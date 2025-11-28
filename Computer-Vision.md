@@ -1,4 +1,7 @@
 
+> <br> AnyUp: Universal Feature Upsampling </br>
+> <br> https://github.com/wimmerth/anyup </br>
+
 > <br> FoundationStereo: Zero-Shot Stereo Matching </br>
 > <br> https://github.com/NVlabs/FoundationStereo/ </br>
 
