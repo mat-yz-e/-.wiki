@@ -1,4 +1,7 @@
 
+> <br> Robotic World Model </br> 
+> <br> https://sites.google.com/view/roboticworldmodel/home </br>
+
 > <br> MolmoAct: An Action Reasoning Model that reasons in 3D space </br>
 > <br> https://allenai.org/blog/molmoact </br>
 
