@@ -1,4 +1,4 @@
-> **A living map of Artificial Intelligence ** 👉
+> A living map of Artificial Intelligence 👉
 
 
 
