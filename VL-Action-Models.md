@@ -1,0 +1,7 @@
+
+
+> <br> Pelican-VL 1.0: A Foundation Brain Model for Embodied Intelligence </br>
+> <br> https://pelican-vl.github.io/ </br>
+
+> <br>  GigaBrain-0: A World Model-Powered Vision-Language-Action Model  </br>
+> <br> https://github.com/open-gigaai/giga-brain-0 </br>
