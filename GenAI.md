@@ -1,4 +1,7 @@
 
+> <br> ⚡️- Image - An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer </br>
+> <br> https://github.com/Tongyi-MAI/Z-Image </br>
+
 > <br> Flux 2 </br> 
 > <br> https://github.com/black-forest-labs/flux2 </br>
 
