@@ -2,7 +2,7 @@
 > <br> ⚡️- Image - An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer </br>
 > <br> https://github.com/Tongyi-MAI/Z-Image </br>
 
-> <br> > <br> SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer </br>
+> <br> SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer </br>
 > <br> https://nvlabs.github.io/Sana/Video/ </br> 
 
 > <br> Flux 2 </br> 
