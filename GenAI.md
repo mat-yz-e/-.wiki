@@ -1,4 +1,7 @@
 
+> <br>  Vision Bridge Transformer at Scale  </br>
+> <br> https://github.com/Yuanshi9815/ViBT </br>
+
 > <br> ⚡️- Image - An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer </br>
 > <br> https://github.com/Tongyi-MAI/Z-Image </br>
 
