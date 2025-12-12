@@ -1,4 +1,7 @@
 
+> <br> A Rosetta Stone for AI benchmarks </br>
+> <br> https://epoch.ai/blog/a-rosetta-stone-for-ai-benchmarks </br>
+
 > <br> State of the Art </br>
 > <br> https://www.alphaxiv.org/state-of-the-art </br>
 
