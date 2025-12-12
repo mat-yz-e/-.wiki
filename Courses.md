@@ -1,4 +1,7 @@
 
+> <br> CS146S: The Modern Software Developer </br>
+> <br> https://themodernsoftware.dev/ </br>
+
 > <br> Introduction to Manifold Learning </br>
 > <br> https://www.youtube.com/playlist?list=PLqgZEQsU_8E3ofyYLrAQkPAj-L14NM7ZY </br>
 
