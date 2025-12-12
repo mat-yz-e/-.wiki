@@ -1,4 +1,7 @@
 
+> <br>  Reinforcement learning in differentiable multiphysics simulation with NVIDIA Warp. 
+> <br> https://github.com/rewarped/rewarped </br>
+
 > <br> Parallelised Q-Network for Continuous Action Spaces </br>
 > <br> https://mttga.github.io/posts/pqn_continuous/ </br>
 
