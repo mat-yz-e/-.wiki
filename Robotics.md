@@ -1,4 +1,7 @@
 
+> <br>  The Mesh Navigation Stack: Efficient Mobile Robot Navigation in Uneven Terrain  </br>
+> <br> https://github.com/naturerobots/mesh_navigation </br>
+
 > <br> Robotic World Model </br> 
 > <br> https://sites.google.com/view/roboticworldmodel/home </br>
 
