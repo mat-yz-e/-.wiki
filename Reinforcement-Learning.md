@@ -1,4 +1,7 @@
 
+> <br> Normalizing Flows are Capable Models for RL </br>
+> <br> https://arxiv.org/abs/2505.23527 </br>
+
 > <br> LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios </br>
 > <br> https://github.com/opendilab/LightZero </br>
 
