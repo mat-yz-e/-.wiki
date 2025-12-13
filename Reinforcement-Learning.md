@@ -1,4 +1,7 @@
 
+> <br> LightZero: A Unified Benchmark for Monte Carlo Tree Search in General Sequential Decision Scenarios </br>
+> <br> https://github.com/opendilab/LightZero </br>
+
 > <br> 1000 Layer Networks for Self-Supervised RL </br>
 > <br> https://wang-kevin3290.github.io/scaling-crl </br>
 
