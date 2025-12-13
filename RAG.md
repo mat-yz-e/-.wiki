@@ -1,4 +1,6 @@
 
+> <br> CLaRa: Bridging Retrieval and Generation with Continuous Latent Reasoning </br>
+> <br> https://github.com/apple/ml-clara </br>
 
 > <br> RAG-Anything: All-in-One RAG Framework </br>
 > <br> https://github.com/HKUDS/RAG-Anything </br>
