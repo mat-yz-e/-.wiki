@@ -1,4 +1,7 @@
 
+> <br> Protein design with Foundry </br>
+> <br> https://github.com/RosettaCommons/foundry </br>
+
 > <br> BoltzGen: Toward Universal Binder Design </br>
 > <br> https://boltz.bio/boltzgen </br>
 
