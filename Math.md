@@ -1,4 +1,7 @@
 
+> <br> Long-horizon Reasoning Agent for Olympiad-Level Mathematical Problem Solving </br> 
+> <br> https://huggingface.co/papers/2512.10739 </br>
+
 > <br> Aristotle: IMO-level Automated Theorem Proving </br>
 > <br> https://arxiv.org/abs/2510.01346 </br>
 
