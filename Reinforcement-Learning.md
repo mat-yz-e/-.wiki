@@ -1,4 +1,7 @@
 
+> <br> 1000 Layer Networks for Self-Supervised RL </br>
+> <br> https://wang-kevin3290.github.io/scaling-crl </br>
+
 > <br>  Reinforcement learning in differentiable multiphysics simulation with NVIDIA Warp. 
 > <br> https://github.com/rewarped/rewarped </br>
 
