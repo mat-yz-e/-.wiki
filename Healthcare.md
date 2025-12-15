@@ -1,4 +1,7 @@
 
+> <br> DentalGPT: Incentivizing Multimodal Complex Reasoning in Dentistry </br>
+> <br> https://arxiv.org/abs/2512.11558 </br>
+
 > <br> A personal health large language model for sleep and fitness coaching </br>
 > <br> https://www.nature.com/articles/s41591-025-03888-0 </br>
 
