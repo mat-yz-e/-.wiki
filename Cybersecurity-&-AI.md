@@ -1,4 +1,10 @@
 
+> <br> Democratizing ML for Enterprise Security: A Self-Sustained Attack Detection Framework </br> 
+> <br> https://arxiv.org/abs/2512.08802 </br>
+
+> <br> Comparing AI Agents to Cybersecurity Professionals in Real-World Penetration Testing </br> 
+> <br> https://arxiv.org/abs/2512.09882 </br>
+
 > <br>  Cybersecurity AI (CAI), the framework for AI Security  </br>
 > <br> https://github.com/aliasrobotics/cai </br>
 
