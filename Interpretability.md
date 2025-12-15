@@ -1,4 +1,7 @@
 
+> <br> Circuit Sparsity Visualizer and Models </br>
+> <br> https://github.com/openai/circuit_sparsity </br>
+
 > <br>  ConceptAttention: A method for interpreting multi-modal diffusion transformers </br>
 > <br> https://github.com/helblazer811/ConceptAttention </br>
 
