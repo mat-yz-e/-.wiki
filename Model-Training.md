@@ -1,4 +1,7 @@
 
+> <br>  We Got Claude to Fine-Tune an Open Source LLM  </br>
+> <br> https://huggingface.co/blog/hf-skills-training </br>
+
 > <br>  Evolution Strategies at the Hyperscale  </br>
 > <br> https://github.com/ESHyperscale/HyperscaleES </br>
 
