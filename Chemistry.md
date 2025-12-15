@@ -1,4 +1,7 @@
 
+> <br>  Practical Cheminformatics Tutorials  </br>
+> <br> https://github.com/PatWalters/practical_cheminformatics_tutorials </br>
+
 > <br>  Manifold-Constrained Nucleus-Level Denoising Diffusion Model for Structure-Based Drug Design </br>
 > <br> https://yanliang3612.github.io/NucleusDiff/ </br>
 
