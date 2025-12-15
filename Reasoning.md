@@ -1,4 +1,7 @@
 
+> <br> NVIDIA Nemotron 3 Nano - How To Run Guide </br>
+> <br> https://docs.unsloth.ai/models/nemotron-3 </br>
+
 > <br> Baguettotron is a 321 million parameters generalist Small Reasoning Model </br>
 > <br> https://huggingface.co/PleIAs/Baguettotron </br>
 
