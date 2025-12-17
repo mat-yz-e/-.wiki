@@ -1,4 +1,7 @@
 
+> <br>  TurboDiffusion: 100–205× Acceleration of Video Diffusion Models  </br>
+> <br> https://github.com/thu-ml/TurboDiffusion </br>
+
 > <br>  Vision Bridge Transformer at Scale  </br>
 > <br> https://github.com/Yuanshi9815/ViBT </br>
 
