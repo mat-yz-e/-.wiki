@@ -1,4 +1,7 @@
 
+> <br> NVIDIA Nemotron 3 Family of Models  </br>
+> <br> https://research.nvidia.com/labs/nemotron/Nemotron-3/?ncid=ref-inor-399942 </br>
+
 > <br>  MiniMax-M2, a model built for Max coding & agentic workflows </br>
 > <br> https://github.com/MiniMax-AI/MiniMax-M2 </br>
 
