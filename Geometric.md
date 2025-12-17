@@ -1,4 +1,7 @@
 
+> <br> GraphBench: Next-generation graph learning benchmarking </br>
+> <br> https://arxiv.org/abs/2512.04475 </br>
+
 > <br> Diffusion Generative Modeling on Lie Group Representations </br>
 > <br> https://arxiv.org/pdf/2502.02513 </br> 
 
