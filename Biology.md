@@ -1,4 +1,7 @@
 
+> <br> A DNA language model based on multispecies alignment predicts the effects of genome-wide variants </br> 
+> <br> https://www.nature.com/articles/s41587-024-02511-w </br>
+
 > <br> Protein design with Foundry </br>
 > <br> https://github.com/RosettaCommons/foundry </br>
 
