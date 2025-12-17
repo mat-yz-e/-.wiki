@@ -1,4 +1,7 @@
 
+> <br> BEAVER: An Efficient Deterministic LLM Verifier </br> 
+> <br> https://www.arxiv.org/abs/2512.05439 </br>
+
 > <br> A Neurosymbolic Approach to Natural Language Formalization and Verification </br>
 > <br> https://arxiv.org/abs/2511.09008 </br>
 
