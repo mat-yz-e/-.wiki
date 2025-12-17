@@ -1,4 +1,7 @@
 
+> <br> CyberSecEval 4 </br>
+> <br> https://meta-llama.github.io/PurpleLlama/CyberSecEval/ </br>
+
 > <br> Democratizing ML for Enterprise Security: A Self-Sustained Attack Detection Framework </br> 
 > <br> https://arxiv.org/abs/2512.08802 </br>
 
