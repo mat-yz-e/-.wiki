@@ -1,4 +1,8 @@
 
+
+> <br> Error-Free Linear Attention is a Free Lunch: Exact Solution from Continuous-Time Dynamics </br>
+> <br> https://arxiv.org/abs/2512.12602 </br>
+
 > <br> Tensor Product Attention Is All You Need </br>
 > <br> https://arxiv.org/abs/2501.06425 </br>
 
