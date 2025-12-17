@@ -1,8 +1,11 @@
 
+> <br>  MiniMax-M2, a model built for Max coding & agentic workflows </br>
+> <br> https://github.com/MiniMax-AI/MiniMax-M2 </br>
+
 > <br> Continuous Autoregressive Language Models </br>
 > <br> https://huggingface.co/papers/2510.27688 </br>
 
-> <br> Belief in the Machine: Investigating Epistemological Blind Spots of Language Models <br>
+> <br> Belief in the Machine: Investigating Epistemological Blind Spots of Language Models </br>
 > <br> https://github.com/suzgunmirac/belief-in-the-machine </br>
 
 > <br> Less is More: Recursive Reasoning with Tiny Networks </br>
