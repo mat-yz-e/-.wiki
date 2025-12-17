@@ -1,4 +1,7 @@
 
+> <br> Higher-order Linear Attention </br>
+> <br> https://arxiv.org/abs/2510.27258 </br> 
+> <br> https://yifanzhang-pro.github.io/MEA/ </br>
 
 > <br> Error-Free Linear Attention is a Free Lunch: Exact Solution from Continuous-Time Dynamics </br>
 > <br> https://arxiv.org/abs/2512.12602 </br>
