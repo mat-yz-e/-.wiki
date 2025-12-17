@@ -1,4 +1,7 @@
 
+> <br> VulnLLM-R: Specialized Reasoning LLM for Vulnerability Detection </b> 
+> <br> https://github.com/ucsb-mlsec/VulnLLM-R </br>
+
 > <br> CyberSecEval 4 </br>
 > <br> https://meta-llama.github.io/PurpleLlama/CyberSecEval/ </br>
 
