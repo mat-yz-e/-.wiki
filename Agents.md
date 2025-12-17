@@ -1,4 +1,7 @@
 
+> <br> Mini Agent </br> 
+> <br> https://github.com/MiniMax-AI/Mini-Agent </br>
+
 > <br> Self-Evolving Agents - A Cookbook for Autonomous Agent Retraining </br>
 > <br> https://cookbook.openai.com/examples/partners/self_evolving_agents/autonomous_agent_retraining </br>
 
