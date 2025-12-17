@@ -1,4 +1,7 @@
 
+> <br> VL-JEPA: Joint Embedding Predictive Architecture for Vision-language </br>
+> <br> https://arxiv.org/abs/2512.10942 </br>
+
 > <br> Qwen3-VL — the most powerful vision-language model in the Qwen series </br>
 > <br> https://github.com/QwenLM/Qwen3-VL </br>
 
