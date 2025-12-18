@@ -1,4 +1,7 @@
 
+> <br> Evaluating Large Language Models in Scientific Discovery </br> 
+> <br> https://arxiv.org/abs/2512.15567 </br>
+
 > <br> Towards a Certificate of Trust: Task-Aware OOD Detection for Scientific AI </br>
 > <br> https://github.com/camlab-ethz/OOD_Detection_ScientificML </br> 
 
