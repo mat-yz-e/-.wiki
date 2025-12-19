@@ -2,7 +2,7 @@
 > <br> React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents. The Agentic Frontend </br>
 > <br> https://github.com/CopilotKit/CopilotKit </br>
 
-> </br> Amplifier: Metacognitive AI Development </br>
+> <br> Amplifier: Metacognitive AI Development </br>
 > <br> https://github.com/microsoft/amplifier </br>
 
 > <br> NexaSDK - Run any AI model on any backend </br>
