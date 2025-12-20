@@ -1,4 +1,7 @@
 
+> <br> In Pursuit of Pixel Supervision for Visual Pre-training </br>
+> <br> https://github.com/facebookresearch/pixio </br>
+
 > <br> AnyUp: Universal Feature Upsampling </br>
 > <br> https://github.com/wimmerth/anyup </br>
 
