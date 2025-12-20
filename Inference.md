@@ -1,4 +1,7 @@
 
+> <br> Fast and Accurate Causal Parallel Decoding using Jacobi Forcing </br>
+> <br> https://arxiv.org/abs/2512.14681 </br>
+
 > <br> The Anatomy of a Triton Attention Kernel </br> 
 > <br> https://arxiv.org/abs/2511.11581 </br>
 
