@@ -1,4 +1,7 @@
 
+> <br> Evaluating chain-of-thought monitorability </br>
+> <br> https://openai.com/index/evaluating-chain-of-thought-monitorability/ </br>
+
 > <br> A Rosetta Stone for AI benchmarks </br>
 > <br> https://epoch.ai/blog/a-rosetta-stone-for-ai-benchmarks </br>
 
