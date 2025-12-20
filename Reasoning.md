@@ -1,4 +1,7 @@
 
+> <br> Less is More: Recursive Reasoning with Tiny Networks </br>
+> <br> https://arxiv.org/abs/2510.04871 </br>
+
 > <br> NVIDIA Nemotron 3 Nano - How To Run Guide </br>
 > <br> https://docs.unsloth.ai/models/nemotron-3 </br>
 
