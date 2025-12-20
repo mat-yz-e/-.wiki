@@ -1,4 +1,7 @@
 
+> <br> Improved Mean Flows: On the Challenges of Fastforward Generative Models </br>
+> <br> https://arxiv.org/abs/2512.02012 </br> 
+
 > <br> Just image Transformer (JiT) for Pixel-space Diffusion </br>
 > <br> https://github.com/LTH14/JiT </br>
 
