@@ -1,4 +1,10 @@
 
+> <br> https://blog.google/technology/developers/functiongemma/ </br>
+> <br> https://blog.google/technology/developers/t5gemma-2/ </br>
+
+> <br> FunctionGemma: Bringing bespoke function calling to the edge </br>
+> <br> https://blog.google/technology/developers/functiongemma/ </br>
+
 > <br>  Tokenization in Transformers v5: Simpler, Clearer, and More Modular  </br>
 > <br> https://huggingface.co/blog/tokenizers </br>
 
