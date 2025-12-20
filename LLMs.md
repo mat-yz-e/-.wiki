@@ -1,4 +1,7 @@
 
+> <br>  Tokenization in Transformers v5: Simpler, Clearer, and More Modular  </br>
+> <br> https://huggingface.co/blog/tokenizers </br>
+
 > <br> NVIDIA Nemotron 3 Family of Models  </br>
 > <br> https://research.nvidia.com/labs/nemotron/Nemotron-3/?ncid=ref-inor-399942 </br>
 
