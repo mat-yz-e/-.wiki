@@ -1,4 +1,7 @@
 
+> <br> Next-Embedding Prediction Makes Strong Vision Learners </br>
+> <br> https://arxiv.org/pdf/2512.16922 </br>
+
 > <br> VL-JEPA: Joint Embedding Predictive Architecture for Vision-language </br>
 > <br> https://arxiv.org/abs/2512.10942 </br>
 
