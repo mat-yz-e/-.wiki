@@ -1,4 +1,7 @@
 
+> <br> Universal Reasoning Model </br>
+> <br> https://github.com/zitian-gao/URM </br>
+
 > <br> Less is More: Recursive Reasoning with Tiny Networks </br>
 > <br> https://arxiv.org/abs/2510.04871 </br>
 
