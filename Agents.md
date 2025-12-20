@@ -1,4 +1,7 @@
 
+> <br>  Latent Collaboration in Multi-Agent Systems  </br>
+> <br> https://github.com/Gen-Verse/LatentMAS </br>
+
 > <br> Mini Agent </br> 
 > <br> https://github.com/MiniMax-AI/Mini-Agent </br>
 
