@@ -1,4 +1,7 @@
 
+> <br> bloom: An Open Source Tool for Automated Behavior Evaluation of LLMs </br>
+> <br> https://github.com/safety-research/bloom </br>
+
 > <br> Evaluating chain-of-thought monitorability </br>
 > <br> https://openai.com/index/evaluating-chain-of-thought-monitorability/ </br>
 
