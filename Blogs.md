@@ -1,4 +1,7 @@
 
+> <br> Understanding attention </br>
+> <br> https://mbernste.github.io/posts/attention/ </br>
+
 > <br> Can Transformers Do Everything, and Undo It Too? </br>
 > <br> https://astro-eric.github.io/blogs/surjective/ </br>
 
