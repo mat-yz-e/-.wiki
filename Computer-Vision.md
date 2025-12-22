@@ -1,4 +1,7 @@
 
+> <br> Qwen-Image-Layered <br>
+> <br> https://github.com/QwenLM/Qwen-Image-Layered </br>
+
 > <br> In Pursuit of Pixel Supervision for Visual Pre-training </br>
 > <br> https://github.com/facebookresearch/pixio </br>
 
