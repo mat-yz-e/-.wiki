@@ -1,4 +1,7 @@
 
+> <br> Advanced Topics of Deep Generative Models </br>
+> <br> https://jiataogu.me/DeepGenerativeModels/ </br>
+
 > <br> Foundation Models </br>
 > <br> https://pages.cs.wisc.edu/~fredsala/cs839/fall2025/schedule.html </br>
 
