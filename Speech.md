@@ -1,4 +1,7 @@
 
+> <br>  Soprano: Instant, Ultra-Realistic Text-to-Speech  </br>
+> <br> https://github.com/ekwek1/soprano </br>
+
 > <br>  Open Source framework for voice and multimodal conversational AI  </br>
 > <br> https://github.com/pipecat-ai/pipecat </br>
 
