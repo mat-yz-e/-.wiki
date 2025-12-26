@@ -1,4 +1,8 @@
 
+> <br> Physics-Informed Graph Neural Networks for Predicting Deformation in Disordered Fibrous Materials
+Article link copied! </br>
+> <br> https://pubs.acs.org/doi/10.1021/acs.nanolett.5c04895 </br>
+
 > <br> Toward Autonomous Engineering Design: A Knowledge-Guided Multi-Agent Framework </br>
 > <br> https://arxiv.org/abs/2511.03179 </br>
 
