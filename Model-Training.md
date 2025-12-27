@@ -1,4 +1,7 @@
 
+> <br>  NanoGPT (124M) in 3 minutes  </br> 
+> <br> https://github.com/KellerJordan/modded-nanogpt </br>
+
 > <br>  We Got Claude to Fine-Tune an Open Source LLM  </br>
 > <br> https://huggingface.co/blog/hf-skills-training </br>
 
