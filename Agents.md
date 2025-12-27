@@ -1,4 +1,7 @@
 
+> <br> AgentScope: Agent-Oriented Programming for Building LLM Applications </br>
+> <br> https://github.com/agentscope-ai/agentscope </br>
+
 > <br>  Latent Collaboration in Multi-Agent Systems  </br>
 > <br> https://github.com/Gen-Verse/LatentMAS </br>
 
