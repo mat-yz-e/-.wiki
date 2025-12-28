@@ -1,4 +1,7 @@
 
+> <br> Graph Embeddings at scale with Spark and GraphFrames </br>
+> <br> https://semyonsinchenko.github.io/ssinchenko/post/graphframes-embeddings </br>
+
 > <br> GraphBench: Next-generation graph learning benchmarking </br>
 > <br> https://arxiv.org/abs/2512.04475 </br>
 
