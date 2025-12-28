@@ -1,4 +1,7 @@
 
+> <br> Variance Reduction for Long-Horizon LLM-RL </br>
+> <br> https://yingru.notion.site/The-Optimal-Token-Baseline-399211a558b782cfa936014c0d42dfb8 </br>
+
 > <br> Normalizing Flows are Capable Models for RL </br>
 > <br> https://arxiv.org/abs/2505.23527 </br>
 
