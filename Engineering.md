@@ -1,4 +1,7 @@
 
+> <br>  Gym Electric Motor (GEM): An OpenAI Gym Environment for Electric Motors </br>
+> <br> https://github.com/upb-lea/gym-electric-motor <\br>
+
 > <br> Physics-Informed Graph Neural Networks for Predicting Deformation in Disordered Fibrous Materials
 Article link copied! </br>
 > <br> https://pubs.acs.org/doi/10.1021/acs.nanolett.5c04895 </br>
