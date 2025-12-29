@@ -1,4 +1,7 @@
 
+> <br> mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs </br>
+> <br> https://arxiv.org/abs/2512.15692 </br>
+
 > <br> VITRA: Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos  </br>
 > <br> https://github.com/microsoft/VITRA </br>
 
