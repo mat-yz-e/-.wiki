@@ -1,4 +1,7 @@
 
+> <br> A short note on optimizing NNs </br>
+> <br> https://fracapuano.github.io/blog/optimizing-nns </br>
+
 > <br> Understanding attention </br>
 > <br> https://mbernste.github.io/posts/attention/ </br>
 
