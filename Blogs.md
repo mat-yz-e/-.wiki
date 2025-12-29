@@ -1,4 +1,7 @@
 
+> <br> A Gradient-Level Look at PPO/GRPO and CISPO </br> 
+> <br> https://yumoxu.notion.site/a-gradient-level-look-at-ppo-grpo-and-cispo </br>
+
 > <br> A short note on optimizing NNs </br>
 > <br> https://fracapuano.github.io/blog/optimizing-nns </br>
 
