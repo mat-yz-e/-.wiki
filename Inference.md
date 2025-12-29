@@ -1,4 +1,7 @@
 
+> <br>  Light Image Video Generation Inference Framework  </br>
+> <br> https://github.com/ModelTC/LightX2V </br> 
+
 > <br> Fast and Accurate Causal Parallel Decoding using Jacobi Forcing </br>
 > <br> https://arxiv.org/abs/2512.14681 </br>
 
