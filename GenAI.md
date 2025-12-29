@@ -1,4 +1,7 @@
 
+> <br> LongCat-Video </br>
+> <br> https://github.com/meituan-longcat/LongCat-Video </br>
+
 > <br>  TurboDiffusion: 100–205× Acceleration of Video Diffusion Models  </br>
 > <br> https://github.com/thu-ml/TurboDiffusion </br>
 
