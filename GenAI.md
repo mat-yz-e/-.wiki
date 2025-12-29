@@ -1,4 +1,7 @@
 
+> <br>  Wan: Open and Advanced Large-Scale Video Generative Models  </br>
+> <br> https://github.com/Wan-Video/Wan2.2 </br>
+
 > <br> LongCat-Video </br>
 > <br> https://github.com/meituan-longcat/LongCat-Video </br>
 
