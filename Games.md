@@ -1,4 +1,7 @@
 
+> <br> NitroGen: A Foundation Model for Generalist Gaming Agents </br>
+> <br> https://nitrogen.minedojo.org </br>
+
 > <br>  BlockAssist is an AI assistant that learns from its user’s actions in Minecraft </br>
 > <br> https://github.com/gensyn-ai/blockassist </br>
 
