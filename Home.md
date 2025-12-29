@@ -1,6 +1,6 @@
 > A living map of Artificial Intelligence 👉
 
-Updated December 22, 2025
+Updated December 29, 2025
 
 
 
