@@ -1,4 +1,7 @@
 
+> <br> Optimizing diffusion inference for production-ready speeds - I </br>
+> <br> https://a-r-r-o-w.github.io/blog/3_blossom/00001_productionizing_diffusion-1 </br>
+
 > <br> A Gradient-Level Look at PPO/GRPO and CISPO </br> 
 > <br> https://yumoxu.notion.site/a-gradient-level-look-at-ppo-grpo-and-cispo </br>
 
