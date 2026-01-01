@@ -1,4 +1,7 @@
 
+> <br> Building pi-assistant: A Tool-Calling Voice Assistant for Raspberry Pi </br> 
+> <https://alexfi.dev/blog/raspberry-pi-assistant </br> 
+
 > <br> Open-source library for AI agents to control native Android apps </br> 
 > <br> https://github.com/actionstatelabs/android-action-kernel </br>
 
