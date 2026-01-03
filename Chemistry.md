@@ -1,4 +1,7 @@
 
+> <br>  ChemTSv3: Generalizing Molecular Design via Flexible Search Space Control </br>
+> <br> https://chemrxiv.org/engage/chemrxiv/article-details/694351546e8e74030e1a66c4 </br>
+
 > <br>  Practical Cheminformatics Tutorials  </br>
 > <br> https://github.com/PatWalters/practical_cheminformatics_tutorials </br>
 
