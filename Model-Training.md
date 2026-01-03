@@ -1,4 +1,7 @@
 
+> <br> SonicMoE: Accelerating MoE with IO and Tile-aware Optimizations </br>
+> <br> https://github.com/Dao-AILab/sonic-moe </br> 
+
 > <br>  An interface library for RL post training with environments </br>
 > <br> https://github.com/meta-pytorch/OpenEnv </br>
 
