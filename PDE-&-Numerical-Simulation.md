@@ -1,4 +1,7 @@
 
+> <br> PI-MFM: Physics-informed multimodal foundation model for solving partial differential equations </br>
+> <br> https://arxiv.org/abs/2512.23056 </br>
+
 > <br> Finite basis physics-informed neural networks  </br>
 > <br> https://github.com/benmoseley/FBPINNs </br>
 
