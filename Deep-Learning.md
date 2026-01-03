@@ -1,4 +1,7 @@
 
+> <br> Deep Delta Learning </br>
+> <br> https://github.com/yifanzhang-pro/deep-delta-learning </br>
+
 > <br> Attention Is Not What You Need </br>
 > <br> https://arxiv.org/abs/2512.19428 </br> 
 
