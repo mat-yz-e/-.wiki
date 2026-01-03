@@ -1,4 +1,7 @@
 
+> <br> Probabilistic Modelling is Sufficient for Causal Inference </br>
+> <br> https://arxiv.org/abs/2512.23408 </br>
+
 > <br> Causal Inference: A Tale of Three Frameworks </br>
 > <br> https://arxiv.org/abs/2511.21516 </br>
 
