@@ -1,4 +1,7 @@
 
+> <br> Recursive Language Models </br>
+> <br> https://arxiv.org/abs/2512.24601v1 </br>
+
 > <br> https://blog.google/technology/developers/functiongemma/ </br>
 > <br> https://blog.google/technology/developers/t5gemma-2/ </br>
 
