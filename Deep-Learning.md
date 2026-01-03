@@ -1,4 +1,7 @@
 
+> <br> Stronger Normalization-Free Transformers </br>
+> <br> https://github.com/zlab-princeton/Derf </br>
+
 > <br> Deep Delta Learning </br>
 > <br> https://github.com/yifanzhang-pro/deep-delta-learning </br>
 
