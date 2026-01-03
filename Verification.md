@@ -1,4 +1,7 @@
 
+> <br> From Zero to QED </br>
+> <br> https://sdiehl.github.io/zero-to-qed/01_introduction.html </br>
+
 > <br> BEAVER: An Efficient Deterministic LLM Verifier </br> 
 > <br> https://www.arxiv.org/abs/2512.05439 </br>
 
