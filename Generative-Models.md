@@ -1,4 +1,10 @@
 
+> <br>  Implementation of rectified flow and some of its followup research / improvements in Pytorch </br>
+> <br> https://github.com/lucidrains/rectified-flow-pytorch </br>
+
+> <br> TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows </br>
+> <br> https://github.com/inclusionAI/TwinFlow </br>
+
 > <br> Improved Mean Flows: On the Challenges of Fastforward Generative Models </br>
 > <br> https://arxiv.org/abs/2512.02012 </br> 
 
