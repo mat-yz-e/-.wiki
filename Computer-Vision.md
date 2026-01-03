@@ -1,5 +1,8 @@
 
-> <br> Qwen-Image-Layered <br>
+> <br>  OneVision Encoder  </br> 
+> <br> https://github.com/EvolvingLMMs-Lab/OneVision-Encoder </br> 
+
+> <br> Qwen-Image-Layered </br>
 > <br> https://github.com/QwenLM/Qwen-Image-Layered </br>
 
 > <br> In Pursuit of Pixel Supervision for Visual Pre-training </br>
