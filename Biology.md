@@ -1,4 +1,7 @@
 
+> <br> SeedFold: Scaling Biomolecular Structure Prediction </br>
+> <br> https://arxiv.org/abs/2512.24354 </br>
+
 > <br> A DNA language model based on multispecies alignment predicts the effects of genome-wide variants </br> 
 > <br> https://www.nature.com/articles/s41587-024-02511-w </br>
 
