@@ -1,4 +1,7 @@
 
+> <br> InternVLA-A1: Unifying Understanding, Generation, and Action for Robotic Manipulation​ </br>
+> <br> https://github.com/InternRobotics/InternVLA-A1 </br>
+
 > <br> mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs </br>
 > <br> https://arxiv.org/abs/2512.15692 </br>
 
