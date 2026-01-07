@@ -1,4 +1,7 @@
 
+> <br> CAMEL-AI </br>
+> <br> https://github.com/camel-ai </br>
+
 > <br> AgentScope: Agent-Oriented Programming for Building LLM Applications </br>
 > <br> https://github.com/agentscope-ai/agentscope </br>
 
