@@ -1,4 +1,7 @@
 
+> <br> VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation </br>
+> <br> https://github.com/MIC-DKFZ/VoxTell </br>
+
 > <br> DentalGPT: Incentivizing Multimodal Complex Reasoning in Dentistry </br>
 > <br> https://arxiv.org/abs/2512.11558 </br>
 
