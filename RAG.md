@@ -1,4 +1,7 @@
 
+> <br> MACA: A Framework for Distilling Trustworthy LLMs into Efficient Retrievers </br>
+> <br> https://arxiv.org/abs/2601.00926 </br>
+
 > <br> CLaRa: Bridging Retrieval and Generation with Continuous Latent Reasoning </br>
 > <br> https://github.com/apple/ml-clara </br>
 
