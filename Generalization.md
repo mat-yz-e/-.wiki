@@ -1,4 +1,7 @@
 
+> <br> Memorization in 3D Shape Generation: An Empirical Study </br>
+> <br> https://arxiv.org/abs/2512.23628 </br> 
+
 > <br> Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training </br>
 > <br> https://arxiv.org/abs/2505.17638 </br>
 
