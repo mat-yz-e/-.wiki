@@ -1,4 +1,7 @@
 
+> <br> Curator: Efficient Vector Search with Low-Selectivity Filters </br> 
+> <br> https://arxiv.org/abs/2601.01291 </br>
+
 > <br> OceanBase seekdb - The AI-Native Search Database </br>
 > <br> https://github.com/oceanbase/seekdb </br>
 
