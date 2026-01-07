@@ -1,4 +1,7 @@
 
+> <br> NexaSDK lets you build the smartest and fastest on-device AI with minimum energy </br> 
+> <br> https://github.com/NexaAI/nexa-sdk </br>
+
 > <br>  Light Image Video Generation Inference Framework  </br>
 > <br> https://github.com/ModelTC/LightX2V </br> 
 
