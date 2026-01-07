@@ -1,4 +1,7 @@
 
+> <br> HY-World 1.5: A Systematic Framework for Interactive World Modeling  </br>
+> <br> https://github.com/Tencent-Hunyuan/HY-WorldPlay </br>
+
 > <br> PAN: A World Model for General, Interactable, and Long-Horizon World Simulation </br>
 > <br> https://arxiv.org/abs/2511.09057 </br>
 
