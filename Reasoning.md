@@ -1,4 +1,7 @@
 
+> <br> Think Consistently, Reason Efficiently: Energy-Based Calibration for Implicit Chain-of-Thought </br>
+> <br> https://arxiv.org/abs/2511.07124 </br> 
+
 > <br> Universal Reasoning Model </br>
 > <br> https://github.com/zitian-gao/URM </br>
 
