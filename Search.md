@@ -1,4 +1,7 @@
 
+> <br> MCGI: Manifold-Consistent Graph Indexing for Billion-Scale Disk-Resident Vector Search </br>
+> <br> https://arxiv.org/abs/2601.01930v1 </br>
+
 > <br> Curator: Efficient Vector Search with Low-Selectivity Filters </br> 
 > <br> https://arxiv.org/abs/2601.01291 </br>
 
