@@ -1,4 +1,7 @@
 
+> <br> An Equivariance Toolbox for Learning Dynamics
+> <br> https://www.arxiv.org/abs/2512.21447 </br>
+
 > <br> Graph Embeddings at scale with Spark and GraphFrames </br>
 > <br> https://semyonsinchenko.github.io/ssinchenko/post/graphframes-embeddings </br>
 
