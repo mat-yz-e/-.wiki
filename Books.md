@@ -36,4 +36,4 @@
 > <br> https://arxiv.org/abs/2301.00942 </br> 
 
 > <br> Open access books in AI, computing, applied math and related areas </br>
-> <br> https://github.com/unverciftci/books </br>
+> <br> https://github.com/AI-Universeity/Books </br>
