@@ -1,4 +1,8 @@
 
+> <br> Is All Learning (Natural) Gradient Descent? </br>
+> <br> https://arxiv.org/abs/2409.16422 </br>
+> <br> https://pubmed.ncbi.nlm.nih.gov/41237386/ </br>
+
 > <br> An Equivariance Toolbox for Learning Dynamics
 > <br> https://www.arxiv.org/abs/2512.21447 </br>
 
