@@ -1,4 +1,7 @@
 
+> <br> Artificial Intelligence and Mathematics </br>
+> <br> https://siddhartha-gadgil.github.io/automating-mathematics/ </br>
+
 > <br> Long-horizon Reasoning Agent for Olympiad-Level Mathematical Problem Solving </br> 
 > <br> https://huggingface.co/papers/2512.10739 </br>
 
