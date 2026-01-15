@@ -1,4 +1,7 @@
 
+> <br> LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching </br>
+> <br> https://github.com/caicairay/LeapFactual </br>
+
 > <br> Probabilistic Modelling is Sufficient for Causal Inference </br>
 > <br> https://arxiv.org/abs/2512.23408 </br>
 
