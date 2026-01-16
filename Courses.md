@@ -1,4 +1,7 @@
 
+> <br> Numerical Optimization for Data Science and Machine Learning  </br>
+> <br> https://damek.github.io/STAT-4830/toc.html </br>
+
 > <br> AI Safety </br>
 > <br> https://boazbk.github.io/mltheoryseminar </br>
 
