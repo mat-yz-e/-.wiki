@@ -1,4 +1,7 @@
 
+> <br> AI Safety </br>
+> <br> https://boazbk.github.io/mltheoryseminar </br>
+
 > <br> Advanced Topics of Deep Generative Models </br>
 > <br> https://jiataogu.me/DeepGenerativeModels/ </br>
 
