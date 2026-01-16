@@ -1,4 +1,7 @@
 
+> <br> Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation </br>
+> <br> https://arxiv.org/abs/2508.21065 </br>
+
 > <br> SimWorld An Open-ended Realistic Simulator for Autonomous Agents in Physical and Social Worlds </br> 
 > <br> https://simworld.org </br>
 
