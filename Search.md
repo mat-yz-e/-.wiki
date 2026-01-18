@@ -1,4 +1,7 @@
 
+> <br> Hybrid Search Evaluation Tool </br>
+> <br> https://github.com/machinelearningZH/hybrid-search-eval </br>
+
 > <br> MCGI: Manifold-Consistent Graph Indexing for Billion-Scale Disk-Resident Vector Search </br>
 > <br> https://arxiv.org/abs/2601.01930v1 </br>
 
