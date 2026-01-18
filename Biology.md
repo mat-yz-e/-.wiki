@@ -1,4 +1,7 @@
 
+> <br> squidiff: Predicting cellular development and responses to perturbations using a diffusion model </br>
+> <br> https://github.com/siyuh/Squidiff </br>
+
 > <br> SeedFold: Scaling Biomolecular Structure Prediction </br>
 > <br> https://arxiv.org/abs/2512.24354 </br>
 
