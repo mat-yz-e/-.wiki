@@ -1,4 +1,7 @@
 
+> <br> Tensor Product Attention Is All You Need </br>
+> <br> https://arxiv.org/abs/2501.06425 </br>
+
 > <br> Stronger Normalization-Free Transformers </br>
 > <br> https://github.com/zlab-princeton/Derf </br>
 
