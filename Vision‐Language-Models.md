@@ -1,4 +1,7 @@
 
+> <br> BabyVision: Visual Reasoning Beyond Language </br>
+> <br> https://huggingface.co/papers/2601.06521 </br>
+
 > <br> Next-Embedding Prediction Makes Strong Vision Learners </br>
 > <br> https://arxiv.org/pdf/2512.16922 </br>
 
