@@ -1,4 +1,7 @@
 
+> <br> Challenges and Research Directions for Large Language Model Inference Hardware </br>
+> <br> https://www.arxiv.org/abs/2601.05047 </br>
+
 > <br> NexaSDK lets you build the smartest and fastest on-device AI with minimum energy </br> 
 > <br> https://github.com/NexaAI/nexa-sdk </br>
 
