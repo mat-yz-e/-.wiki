@@ -1,4 +1,7 @@
 
+> <br> Flow Equivariant World Models: Memory for Partially Observed Dynamic Environments </br>
+> <br> https://arxiv.org/abs/2601.01075 </br>
+
 > <br> HY-World 1.5: A Systematic Framework for Interactive World Modeling  </br>
 > <br> https://github.com/Tencent-Hunyuan/HY-WorldPlay </br>
 
