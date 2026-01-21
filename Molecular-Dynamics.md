@@ -1,4 +1,7 @@
 
+> <br> Generative molecular dynamics </br>
+> <br> https://www.sciencedirect.com/science/article/pii/S0959440X25002313 </br>
+
 > <br> Consistent Sampling and Simulation: Molecular Dynamics with Energy-Based Diffusion Models </br>
 > <br> https://github.com/noegroup/ScoreMD </br>
 
