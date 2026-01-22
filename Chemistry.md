@@ -1,4 +1,7 @@
 
+> <br> SlaKoNet: A Unified Slater-Koster Tight-Binding Framework Using Neural Network Infrastructure for the Periodic Table </br>
+> <br> https://github.com/atomgptlab/slakonet </br>
+
 > <br>  ChemTSv3: Generalizing Molecular Design via Flexible Search Space Control </br>
 > <br> https://chemrxiv.org/engage/chemrxiv/article-details/694351546e8e74030e1a66c4 </br>
 
