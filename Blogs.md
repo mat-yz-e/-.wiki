@@ -1,4 +1,7 @@
 
+> <br> The Need For Speed: KV Cache and memory optimization at Inference </br>
+> <br> https://vectorsandverbs.com/posts/kv-cache/ </br>
+
 > <br> Optimizing diffusion inference for production-ready speeds - I </br>
 > <br> https://a-r-r-o-w.github.io/blog/3_blossom/00001_productionizing_diffusion-1 </br>
 
