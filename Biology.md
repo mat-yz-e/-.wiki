@@ -1,4 +1,7 @@
 
+> <br> Training a discrete diffusion model on biological sequences </br>
+> <br> https://huggingface.co/spaces/InstaDeepAI/ntv3/blob/main/notebooks_tutorials/06_NTv3_generative_training.ipynb </br>
+
 > <br> squidiff: Predicting cellular development and responses to perturbations using a diffusion model </br>
 > <br> https://github.com/siyuh/Squidiff </br>
 
