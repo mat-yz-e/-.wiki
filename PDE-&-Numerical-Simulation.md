@@ -1,4 +1,7 @@
 
+> <br> MFEM is a free, lightweight, scalable C++ library for finite element methods </br>
+> <br> https://mfem.org/ </br>
+
 > <br> PI-MFM: Physics-informed multimodal foundation model for solving partial differential equations </br>
 > <br> https://arxiv.org/abs/2512.23056 </br>
 
