@@ -1,4 +1,7 @@
 
+> <br> Project Instinct </br>
+> <br> https://project-instinct.github.io/ </br>
+
 > <br> Learning on the Fly: Rapid Policy Adaptation via Differentiable Simulation </br>
 > <br> https://arxiv.org/abs/2508.21065 </br>
 
