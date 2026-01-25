@@ -1,4 +1,7 @@
 
+> <br> NuMarkdown-8B-Thinking is the first reasoning OCR VLM </br>
+> <br> https://huggingface.co/numind/NuMarkdown-8B-Thinking </br>
+
 > <br> LOTUS: LLM-Powered Data Processing Made Fast, Easy, and Robust </br>
 > <br> https://github.com/lotus-data/lotus </br>
 
