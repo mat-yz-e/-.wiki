@@ -1,4 +1,7 @@
 
+> <br> AlphaGenome Research </br>
+> https://github.com/google-deepmind/alphagenome_research </br>
+
 > <br> Training a discrete diffusion model on biological sequences </br>
 > <br> https://huggingface.co/spaces/InstaDeepAI/ntv3/blob/main/notebooks_tutorials/06_NTv3_generative_training.ipynb </br>
 
