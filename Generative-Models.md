@@ -1,4 +1,7 @@
 
+> <br>  One-step Latent-free Image Generation with Pixel Mean Flows </br>
+> <br> https://arxiv.org/abs/2601.22158 </br>
+
 > <br>  Implementation of rectified flow and some of its followup research / improvements in Pytorch </br>
 > <br> https://github.com/lucidrains/rectified-flow-pytorch </br>
 
