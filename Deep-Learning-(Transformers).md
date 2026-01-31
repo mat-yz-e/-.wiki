@@ -1,4 +1,10 @@
 
+> <br> In-Context Algebra </br>
+> <br> https://algebra.baulab.info/ </br>
+
+> <br> TensorLens: End-to-End Transformer Analysis via High-Order Attention Tensors </br>
+> <br> https://github.com/idoatad/TensorLens </br>
+
 > <br> How Do Transformers Reason About Variables In-Context? </br>
 > <br> https://algebra.baulab.info </br>
 
