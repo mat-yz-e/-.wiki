@@ -1,4 +1,7 @@
 
+> <br> Detection, Pose Estimation and Segmentation for Multiple Bodies: Closing the Virtuous Circle </br>
+> <br> https://github.com/MiraPurkrabek/BBoxMaskPose </br> 
+
 > <br>  OneVision Encoder  </br> 
 > <br> https://github.com/EvolvingLMMs-Lab/OneVision-Encoder </br> 
 
