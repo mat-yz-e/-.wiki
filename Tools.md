@@ -1,4 +1,7 @@
 
+> <br>  Introducing Daggr: Chain apps programmatically, inspect visually  </br>
+> <br> https://huggingface.co/blog/daggr </br>
+
 > <br> Data platform for context engineering </br>
 > <br> https://github.com/memodb-io/Acontext </br>
 
