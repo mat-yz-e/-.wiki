@@ -1,4 +1,7 @@
 
+> <br> Seg-MoE: Multi-Resolution Segment-wise Mixture-of-Experts for Time Series Forecasting Transformers </br>
+> <br> https://arxiv.org/abs/2601.21641 </br>
+
 > <br> Chronos: Pretrained Models for Probabilistic Time Series Forecasting  </br>
 > <br> https://github.com/amazon-science/chronos-forecasting/tree/main </br>
 > <br> https://github.com/amazon-science/chronos-forecasting/blob/main/notebooks/chronos-2-quickstart.ipynb </br>
