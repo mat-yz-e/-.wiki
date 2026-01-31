@@ -1,3 +1,7 @@
+
+> <br> How Do Transformers Reason About Variables In-Context? </br>
+> <br> https://algebra.baulab.info </br>
+
 > <br> Stronger Normalization-Free Transformers </br>
 > <br> https://github.com/zlab-princeton/Derf </br>
 
