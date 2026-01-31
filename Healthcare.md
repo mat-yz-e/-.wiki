@@ -1,4 +1,7 @@
 
+> <br> A foundation model for continuous glucose monitoring data </br>
+> <br> https://www.nature.com/articles/s41586-025-09925-9 </br>
+
 > <br> VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation </br>
 > <br> https://github.com/MIC-DKFZ/VoxTell </br>
 
