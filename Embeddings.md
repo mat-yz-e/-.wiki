@@ -1,4 +1,7 @@
 
+> <br> voyage-4-nano </br>
+> <br> https://huggingface.co/voyageai/voyage-4-nano </br>
+
 > <br> LFM2-ColBERT-350M: One Model to Embed Them All </br>
 > <br> https://huggingface.co/LiquidAI/LFM2-ColBERT-350M </br>
 
