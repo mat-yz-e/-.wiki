@@ -1,4 +1,7 @@
 
+> <br> Hallucination Stations: On Some Basic Limitations of Transformer-Based Language Models </br> 
+> < br> https://arxiv.org/abs/2507.07505 </br>
+
 > <br> Can Open-Source Guardrails Really Protect AI Agents? </br>
 > <br> https://blog.mozilla.ai/can-open-source-guardrails-really-protect-ai-agents/ </br> 
 
