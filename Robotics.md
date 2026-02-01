@@ -1,4 +1,11 @@
 
+> <br> mjlab provides lightweight, modular abstractions for RL robotics research and sim-to-real deployment </br>
+> <br> https://github.com/mujocolab/mjlab </br> 
+> <br> https://github.com/mujocolab/anymal_c_velocity </br>
+
+> <br> MimicKit - A lightweight suite of motion imitation methods for training controllers </br>
+> <br> https://github.com/xbpeng/MimicKit </br>
+
 > <br> Project Instinct </br>
 > <br> https://project-instinct.github.io/ </br>
 
