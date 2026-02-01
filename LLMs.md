@@ -1,4 +1,7 @@
 
+> <br> Fast and Lossless BitNet b1.58 Inference on CPUs </br>
+> <br> https://github.com/microsoft/BitNet </br>
+
 > <br> Recursive Language Models </br>
 > <br> https://arxiv.org/abs/2512.24601v1 </br>
 
