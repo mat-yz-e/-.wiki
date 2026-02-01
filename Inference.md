@@ -1,4 +1,7 @@
 
+> <br> Flux 2 image generation model pure C inference </br>
+> <br> https://github.com/antirez/flux2.c </br>
+
 > <br> Challenges and Research Directions for Large Language Model Inference Hardware </br>
 > <br> https://www.arxiv.org/abs/2601.05047 </br>
 
