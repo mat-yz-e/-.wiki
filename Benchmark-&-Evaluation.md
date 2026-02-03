@@ -1,4 +1,7 @@
 
+> <br> A benchmark of expert-level academic questions to assess AI capabilities </br>
+> <br> https://www.nature.com/articles/s41586-025-09962-4 </br>
+
 > <br> bloom: An Open Source Tool for Automated Behavior Evaluation of LLMs </br>
 > <br> https://github.com/safety-research/bloom </br>
 
