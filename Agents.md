@@ -1,4 +1,7 @@
 
+> <br> Essays </br>
+> <br> https://agents.zimoch.tech/essays </br>
+
 > <br> AlgoTune Can Language Models Speed Up General-Purpose Numerical Programs? </br> 
 > <br> https://algotune.io/ </br>
 
