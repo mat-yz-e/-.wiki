@@ -1,4 +1,7 @@
 
+> <br> Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective </br> 
+> <br> https://arxiv.org/abs/2410.05192 </br>
+
 > <br> In-Context Algebra </br>
 > <br> https://algebra.baulab.info/ </br>
 
