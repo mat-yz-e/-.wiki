@@ -1,4 +1,10 @@
 
+> <br> NeMo Evaluator SDK </br>
+> <br> https://github.com/NVIDIA-NeMo/Evaluator </br> 
+
+> <br> The Universal Evaluation Interface for LLM Applications </br> 
+> <br> https://github.com/grounded-ai/grounded_ai </br>
+
 > <br> A benchmark of expert-level academic questions to assess AI capabilities </br>
 > <br> https://www.nature.com/articles/s41586-025-09962-4 </br>
 
