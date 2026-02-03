@@ -1,4 +1,7 @@
 
+> <br> MegaQwen: Hitting the Architectural Ceiling of Cooperative CUDA Megakernels </br>
+> <br> https://elliotarledge.com/blog/megaqwen </br>
+
 > <br> Flux 2 image generation model pure C inference </br>
 > <br> https://github.com/antirez/flux2.c </br>
 
