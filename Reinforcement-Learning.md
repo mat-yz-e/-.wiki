@@ -1,4 +1,7 @@
 
+> <br>  Q-learning with Adjoint Matching  </br>
+> <br> https://github.com/colinqiyangli/qam </br>
+
 > <br> Variance Reduction for Long-Horizon LLM-RL </br>
 > <br> https://yingru.notion.site/The-Optimal-Token-Baseline-399211a558b782cfa936014c0d42dfb8 </br>
 
