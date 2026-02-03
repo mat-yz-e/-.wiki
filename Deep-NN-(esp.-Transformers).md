@@ -1,4 +1,7 @@
 
+> <br> A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs </br>
+> <br> https://arxiv.org/abs/2601.16979 </br>
+
 > <br> Understanding Warmup-Stable-Decay Learning Rates: A River Valley Loss Landscape Perspective </br> 
 > <br> https://arxiv.org/abs/2410.05192 </br>
 
