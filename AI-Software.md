@@ -1,4 +1,7 @@
 
+> <br> Turn any document collection into a reasoning agent without vectors </br> 
+> <br> https://www.opensourceprojects.dev/post/e64bcd99-cd39-4ab2-b926-d410bcdf9d01 </br>
+
 > <br> Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code  </br>
 > <br> https://github.com/daytonaio/daytona </br>
 
