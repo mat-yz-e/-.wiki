@@ -1,4 +1,7 @@
 
+> <br> Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders </br> 
+> <br> https://arxiv.org/abs/2601.16208 </br>
+
 > <br>  One-step Latent-free Image Generation with Pixel Mean Flows </br>
 > <br> https://arxiv.org/abs/2601.22158 </br>
 
