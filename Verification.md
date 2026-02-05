@@ -1,4 +1,7 @@
 
+> <br> Statistical Learning Theory in Lean 4: Empirical Processes from Scratch </br> 
+> <br> https://arxiv.org/abs/2602.02285 </br>
+
 > <br> From Zero to QED </br>
 > <br> https://sdiehl.github.io/zero-to-qed/01_introduction.html </br>
 
