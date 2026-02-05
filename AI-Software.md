@@ -1,4 +1,7 @@
 
+> <br>  The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra  </br>
+> <br> https://github.com/bytedance/UI-TARS-desktop </br>
+
 > <br> Turn any document collection into a reasoning agent without vectors </br> 
 > <br> https://www.opensourceprojects.dev/post/e64bcd99-cd39-4ab2-b926-d410bcdf9d01 </br>
 
