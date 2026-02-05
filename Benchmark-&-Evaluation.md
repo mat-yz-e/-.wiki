@@ -1,4 +1,7 @@
 
+> <br> HalluHard - Hallucination Benchmark Leaderboard </br>
+> <br> https://halluhard.com </br>
+
 > <br> NeMo Evaluator SDK </br>
 > <br> https://github.com/NVIDIA-NeMo/Evaluator </br> 
 
