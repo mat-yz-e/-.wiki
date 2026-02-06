@@ -1,4 +1,7 @@
 
+> <br> Claude Code for Scientists </br>
+> <br> https://www.neuroai.science/p/claude-code-for-scientists </br>
+
 > <br> Evaluating Large Language Models in Scientific Discovery </br> 
 > <br> https://arxiv.org/abs/2512.15567 </br>
 
