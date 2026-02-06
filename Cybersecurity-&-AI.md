@@ -1,4 +1,7 @@
 
+> <br> Llama-3.1-FoundationAI-SecurityLLM-8B-Reasoning </br>
+> <br> https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning </br>
+
 > <br> VulnLLM-R: Specialized Reasoning LLM for Vulnerability Detection </b> 
 > <br> https://github.com/ucsb-mlsec/VulnLLM-R </br>
 
