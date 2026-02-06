@@ -1,4 +1,7 @@
 
+> <br> PixelGen: Pixel Diffusion Beats Latent Diffusion with Perceptual Loss </br>
+> <br> https://github.com/Zehong-Ma/PixelGen </br>
+
 > <br> Generative Modeling via Drifting </br>
 > <br> https://lambertae.github.io/projects/drifting </br>
 
