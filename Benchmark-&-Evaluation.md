@@ -1,4 +1,7 @@
 
+> <br> DeepEval - The LLM Evaluation Framework </br>
+> <br> https://github.com/confident-ai/deepeval </br>
+
 > <br> HalluHard - Hallucination Benchmark Leaderboard </br>
 > <br> https://halluhard.com </br>
 
