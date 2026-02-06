@@ -1,4 +1,7 @@
 
+> <br> Efficient and Programmable Exploration of Synthesizable Chemical Space </br> 
+> <br> https://arxiv.org/abs/2512.00384 </br>
+
 > <br> SlaKoNet: A Unified Slater-Koster Tight-Binding Framework Using Neural Network Infrastructure for the Periodic Table </br>
 > <br> https://github.com/atomgptlab/slakonet </br>
 
