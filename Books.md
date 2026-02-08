@@ -1,4 +1,7 @@
 
+> <br> Building LLMs from First Principles </br>
+> <br> https://ttsugriy.github.io/llm-first-principles </br>
+
 > <br> Encyclopedia of Large Language Models and Foundation Models </br>
 > <br> https://zenodo.org/records/18261143 </br>
 
