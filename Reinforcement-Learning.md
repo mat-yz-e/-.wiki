@@ -1,4 +1,7 @@
 
+> <br> Maximum Likelihood Reinforcement Learning </br>
+> <br> https://arxiv.org/abs/2602.02710 </br>
+
 > <br>  Q-learning with Adjoint Matching  </br>
 > <br> https://github.com/colinqiyangli/qam </br>
 
