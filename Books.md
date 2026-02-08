@@ -1,4 +1,7 @@
 
+> <br> Encyclopedia of Large Language Models and Foundation Models </br>
+> <br> https://zenodo.org/records/18261143 </br>
+
 > <br> The Emerging Science of Machine Learning Benchmarks </br>
 > <br> https://mlbenchmarks.org/ </br>
 
