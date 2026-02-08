@@ -1,4 +1,7 @@
 
+> <br>  SauerkrautLM-Translator-LFM2.5-1.2B </br>
+> <br> https://huggingface.co/VAGOsolutions/SauerkrautLM-Translator-LFM2.5-1.2B </br>
+
 > <br> TranslateGemma: A new suite of open translation models </br>
 > <br> https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/ </br>
 
