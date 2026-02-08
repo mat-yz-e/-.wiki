@@ -1,4 +1,7 @@
 
+> <br>  Pseudo-Invertible Neural Networks </br>
+> <br> https://yamitehr.github.io/spnn-project-page/ </br>
+
 > <br> A Scalable Measure of Loss Landscape Curvature for Analyzing the Training Dynamics of LLMs </br>
 > <br> https://arxiv.org/abs/2601.16979 </br>
 
