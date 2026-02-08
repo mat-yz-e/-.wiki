@@ -1,4 +1,7 @@
 
+> <br> Noether Framework </br>
+> <br> https://github.com/Emmi-AI/noether </br>
+
 > <br>  Gym Electric Motor (GEM): An OpenAI Gym Environment for Electric Motors </br>
 > <br> https://github.com/upb-lea/gym-electric-motor <\br>
 
