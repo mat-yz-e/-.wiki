@@ -1,4 +1,7 @@
 
+> <br> Self-Distillation Enables Continual Learning </br>
+> <br> https://self-distillation.github.io/SDFT.html </br>
+
 > <br> End-to-End Test-Time Training for Long Context </br> 
 > <br> https://github.com/test-time-training/e2e </br>
 
