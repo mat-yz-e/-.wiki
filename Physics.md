@@ -1,4 +1,10 @@
 
+> <br> A physics-informed graph neural network conserving linear and angular momentum for dynamical systems </br>
+> <br> https://www.nature.com/articles/s41467-025-67802-5#code-availability </br>
+
+> <br> Divergence-Free Diffusion Models for Incompressible Fluid Flows </br>
+> <br> https://arxiv.org/abs/2601.19368 </br>
+
 > <br> P1: Mastering Physics Olympiads with Reinforcement Learning </br>
 > <br> https://github.com/PRIME-RL/P1 </br>
 
