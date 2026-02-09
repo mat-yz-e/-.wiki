@@ -1,6 +1,6 @@
 
 > <br> A physics-informed graph neural network conserving linear and angular momentum for dynamical systems </br>
-> <br> https://www.nature.com/articles/s41467-025-67802-5#code-availability </br>
+> <br> https://www.nature.com/articles/s41467-025-67802-5 </br>
 
 > <br> Divergence-Free Diffusion Models for Incompressible Fluid Flows </br>
 > <br> https://arxiv.org/abs/2601.19368 </br>
