@@ -1,4 +1,7 @@
 
+> <br>  Zennit is a high-level framework in Python using PyTorch for explaining/exploring neural networks </br>
+> <br> https://github.com/chr5tphr/zennit </br>
+
 > <br> Interpretability of Large Language Models </br>
 > <br> https://github.com/mega002/llm-interp-tau </br>
 
