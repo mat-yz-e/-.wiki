@@ -1,4 +1,10 @@
 
+> <br> Online Softmax Demystified: From PyTorch to FlashAttention in Triton </br>
+> <br> https://isztld.com/posts/online-softmax.html </br>
+
+> <br> How we made attention 45% faster on AWS Trainium </br>
+> <br> https://charleshong3.github.io/blog/autocomp_trainium_attention.html </br>
+
 > <br> MegaQwen: Hitting the Architectural Ceiling of Cooperative CUDA Megakernels </br>
 > <br> https://elliotarledge.com/blog/megaqwen </br>
 
