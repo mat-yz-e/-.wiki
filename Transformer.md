@@ -1,6 +1,4 @@
 
-> <br> ​Sequential Attention: Making AI models leaner and faster without sacrificing accuracy </br>
-> <br> https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/ </br>
 
 > <br> Generating Directed Graphs with Dual Attention and Asymmetric Encoding </br>
 > <br> https://arxiv.org/abs/2506.16404 </br> 
