@@ -1,4 +1,7 @@
 
+> <br> RedAmon - An AI-powered agentic red team framework </br>
+> <br> https://github.com/samugit83/redamon </br> 
+
 > <br> Llama-3.1-FoundationAI-SecurityLLM-8B-Reasoning </br>
 > <br> https://huggingface.co/fdtn-ai/Foundation-Sec-8B-Reasoning </br>
 
