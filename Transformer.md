@@ -29,6 +29,3 @@
 
 > <br> Stability of Transformers under Layer Normalization </br>
 > <br> https://arxiv.org/abs/2510.09904 </br>
-
-> <br> How Do Transformers Reason About Variables In-Context? </br>
-> <br> https://algebra.baulab.info </br>
