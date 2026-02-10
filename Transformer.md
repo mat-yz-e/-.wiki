@@ -1,9 +1,24 @@
 
+> <br> ​Sequential Attention: Making AI models leaner and faster without sacrificing accuracy </br>
+> <br> https://research.google/blog/sequential-attention-making-ai-models-leaner-and-faster-without-sacrificing-accuracy/ </br>
+
+> <br> Generating Directed Graphs with Dual Attention and Asymmetric Encoding </br>
+> <br> https://arxiv.org/abs/2506.16404 </br> 
+
+> <br> Decomposing Query-Key Feature Interactions Using Contrastive Covariances </br>
+> <br> https://arxiv.org/abs/2602.04752v1 </br>
+
+> <br> How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Interpretability </br>
+> <br> https://arxiv.org/abs/2601.19208 </br>
+
 > <br> TensorLens: End-to-End Transformer Analysis via High-Order Attention Tensors </br>
 > <br> https://arxiv.org/abs/2601.17958 </br>
 
 > <br> In-Context Algebra </br>
 > <br> https://algebra.baulab.info/ </br>
+
+> <br> On the Emergence of Induction Heads for In-Context Learning </br>
+> <br> https://arxiv.org/abs/2511.01033 </br>
 
 > <br> Stronger Normalization-Free Transformers </br>
 > <br> https://github.com/zlab-princeton/Derf </br>
