@@ -1,4 +1,7 @@
 
+> <br> Cautious Weight Decay </br>
+> <br> https://arxiv.org/abs/2510.12402 </br>
+
 > <br>  Pseudo-Invertible Neural Networks </br>
 > <br> https://yamitehr.github.io/spnn-project-page/ </br>
 
