@@ -1,4 +1,7 @@
 
+> <br> Zvec is an open-source, in-process vector database </br>
+> <br> https://github.com/alibaba/zvec </br>
+
 > <br> Hybrid Search Evaluation Tool </br>
 > <br> https://github.com/machinelearningZH/hybrid-search-eval </br>
 
