@@ -1,4 +1,7 @@
 
+> <br> VideoWorld Series: Learning World Models from Unlabeled Videos </br>
+> <br> https://github.com/ByteDance-Seed/VideoWorld </br>
+
 > <br> Flow Equivariant World Models: Memory for Partially Observed Dynamic Environments </br>
 > <br> https://arxiv.org/abs/2601.01075 </br>
 
