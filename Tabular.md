@@ -1,3 +1,5 @@
+> <br> TabICLv2: A state-of-the-art tabular foundation model </br>
+> <br> https://github.com/soda-inria/tabicl </br>
 
 > <br>  A Living Benchmark for Machine Learning on Tabular Data  </br>
 > <br> https://github.com/autogluon/tabarena </br>
