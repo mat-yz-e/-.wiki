@@ -1,4 +1,7 @@
 
+> <br>  Modalities, a PyTorch-native framework for distributed and reproducible foundation model training </br>
+> <br> https://github.com/Modalities/modalities </br>
+
 > <br> Online Softmax Demystified: From PyTorch to FlashAttention in Triton </br>
 > <br> https://isztld.com/posts/online-softmax.html </br>
 
