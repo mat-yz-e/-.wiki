@@ -1,4 +1,7 @@
 
+> <br>  Einstein Fields official implementation in JAX </br>
+> <br> https://github.com/AndreiB137/EinFields </br>
+
 > <br> From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers </br>
 > <br> https://arxiv.org/pdf/2602.06923 </br>
 
