@@ -1,4 +1,7 @@
 
+> <br> Fast summaries from URLs, files, and media </br>
+> <br> https://github.com/steipete/summarize </br>
+
 > <br> Data transformation for AI </br>
 > <br> https://github.com/cocoindex-io/cocoindex </br>
 
