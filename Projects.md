@@ -1,6 +1,5 @@
 
 > <br> Streaming Flux editor: live camera→ editing every frames at interactive FPS based on FLUX.2-Klein-4B </br>
-
 > <br> https://github.com/Owen718/flux-stream-editor </br>
 
 > <br> Bag of words — deploy an AI Analyst in minutes </br>
