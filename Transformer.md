@@ -1,4 +1,6 @@
 
+> <vr> Geometric and Dynamic Scaling in Deep Transformers </br>
+> <br> https://arxiv.org/abs/2601.01014 </br>
 
 > <br> Generating Directed Graphs with Dual Attention and Asymmetric Encoding </br>
 > <br> https://arxiv.org/abs/2506.16404 </br> 
