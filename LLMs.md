@@ -1,4 +1,7 @@
 
+> <br> LaCy: What Small Language Models Can and Should Learn is Not Just a Question of Loss </br>
+> <br> https://arxiv.org/abs/2602.12005 </br>
+ 
 > <br> MemoryLLM: Plug-n-Play Interpretable Feed-Forward Memory for Transformers </br>
 > <br> https://arxiv.org/abs/2602.00398 </br>
 
