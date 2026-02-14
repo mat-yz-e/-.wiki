@@ -1,4 +1,7 @@
 
+> <br> Walrus: A Cross-domain Foundation Model for Continuum Dynamics </br>
+> <br> https://github.com/PolymathicAI/walrus </br>
+
 > <br> Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control </br>
 > <br> https://github.com/safe-autonomous-systems/fluidgym </br>
 
