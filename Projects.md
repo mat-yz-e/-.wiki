@@ -1,5 +1,5 @@
 
-> <br> Streaming Flux editor: live camera→ editing every frames at interactive FPS based on FLUX.2-Klein-4B. Runs on a single H100 at 15+ FPS  </br>
+> <br> Streaming Flux editor: live camera→ editing every frames at interactive FPS based on FLUX.2-Klein-4B </br>
 
 > <br> https://github.com/Owen718/flux-stream-editor </br>
 
