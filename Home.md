@@ -1,6 +1,6 @@
-> A living map of Artificial Intelligence 👉
+> Biased Artificial Intelligence Research Track 👉
 
-Updated February 9, 2026
+Updated February 14, 2026
 
 
 
