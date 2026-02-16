@@ -1,4 +1,7 @@
 
+> <br> Steering Large Reasoning Models towards Concise Reasoning via Flow Matching </br>
+> <br> https://openreview.net/pdf?id=qwcJMdGerK </br>
+
 > <br> Think Consistently, Reason Efficiently: Energy-Based Calibration for Implicit Chain-of-Thought </br>
 > <br> https://arxiv.org/abs/2511.07124 </br> 
 
