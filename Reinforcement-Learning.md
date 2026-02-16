@@ -1,4 +1,7 @@
 
+> <br> SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling </br>
+> <br> https://arxiv.org/abs/2509.25756 </br>
+
 > <br> Maximum Likelihood Reinforcement Learning </br>
 > <br> https://arxiv.org/abs/2602.02710 </br>
 
