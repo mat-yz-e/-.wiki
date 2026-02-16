@@ -1,4 +1,7 @@
 
+> <br> The open source coding agent </br>
+> <br> https://github.com/anomalyco/opencode </br>
+
 > <br> Fast summaries from URLs, files, and media </br>
 > <br> https://github.com/steipete/summarize </br>
 
