@@ -1,4 +1,7 @@
 
+> <br> Lean 4 Skills for Claude </br>
+> <br> https://github.com/cameronfreer/lean4-skills </br>
+
 > <br> Statistical Learning Theory in Lean 4: Empirical Processes from Scratch </br> 
 > <br> https://arxiv.org/abs/2602.02285 </br>
 
