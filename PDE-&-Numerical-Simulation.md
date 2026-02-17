@@ -1,4 +1,10 @@
 
+> <br> Learning, Solving and Optimizing PDEs with TensorGalerkin </br>
+> <br> https://camlab-ethz.github.io/TensorGalerkin/ </br>
+
+> <br> BEACONS: Bounded-Error, Algebraically-Composable Neural Solvers for Partial Differential Equations </br>
+> <br> https://arxiv.org/abs/2602.14853 </br>
+
 > <br> MFEM is a free, lightweight, scalable C++ library for finite element methods </br>
 > <br> https://mfem.org/ </br>
 
