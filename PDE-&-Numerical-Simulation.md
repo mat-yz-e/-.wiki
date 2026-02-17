@@ -1,4 +1,7 @@
 
+> <br> Ultra Fast PDE Solving via Physics Guided Few-step Diffusion </br>
+> <br> https://arxiv.org/abs/2602.03627 </br>
+
 > <br> Learning, Solving and Optimizing PDEs with TensorGalerkin </br>
 > <br> https://camlab-ethz.github.io/TensorGalerkin/ </br>
 
