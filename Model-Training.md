@@ -1,4 +1,7 @@
 
+> <br>  Fully automatic censorship removal for language models  </br> 
+> <br> https://github.com/p-e-w/heretic </br>
+
 > <br> Self-Distillation Enables Continual Learning </br>
 > <br> https://self-distillation.github.io/SDFT.html </br>
 
