@@ -1,4 +1,7 @@
 
+> <br> The open-source voice synthesis studio powered by Qwen3-TTS </br>
+> <br> https://github.com/jamiepine/voicebox </br>
+
 > <br>  Soprano: Instant, Ultra-Realistic Text-to-Speech  </br>
 > <br> https://github.com/ekwek1/soprano </br>
 
