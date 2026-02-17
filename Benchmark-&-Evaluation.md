@@ -1,4 +1,7 @@
 
+> <br> Theory of Space: Can foundation models construct spatial beliefs through active perception? </br>
+> <br> https://github.com/mll-lab-nu/Theory-of-Space </br>
+
 > <br> BabyVision: Visual Reasoning Beyond Language </br>
 > <br> https://xbench.org/agi/babyVision </br>
 
