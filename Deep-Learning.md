@@ -1,4 +1,7 @@
 
+> <br> Revisiting Residual Connections: Orthogonal Updates for Stable and Efficient Deep Networks </br>
+> <br> https://arxiv.org/abs/2505.11881 </br>
+
 > <br> Cautious Weight Decay </br>
 > <br> https://arxiv.org/abs/2510.12402 </br>
 
