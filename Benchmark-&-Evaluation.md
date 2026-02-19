@@ -1,4 +1,7 @@
 
+> <br> Hallucination Benchmark Leaderboard </br>
+> <br> https://halluhard.com/ </br>
+
 > <br> Theory of Space: Can foundation models construct spatial beliefs through active perception? </br>
 > <br> https://github.com/mll-lab-nu/Theory-of-Space </br>
 
