@@ -1,4 +1,7 @@
 
+> <br>  An agentic skills framework & software development methodology that works </br> 
+> <br> https://github.com/obra/superpowers </br>
+
 > <br> The open source coding agent </br>
 > <br> https://github.com/anomalyco/opencode </br>
 
