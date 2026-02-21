@@ -1,4 +1,7 @@
 
+> <br>  Temporal Embeddings of Surface Spectra for Earth Representation and Analysis </br>
+> <br> https://github.com/ucam-eo/tessera </br>
+
 > <br>  Wan: Open and Advanced Large-Scale Video Generative Models  </br>
 > <br> https://github.com/Wan-Video/Wan2.2 </br>
 
