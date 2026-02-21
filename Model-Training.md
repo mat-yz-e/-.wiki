@@ -1,4 +1,7 @@
 
+> <br> frontier model training methodologies </br>
+> <br> https://djdumpling.github.io/2026/01/31/frontier_training.html </br>
+
 > <br>  Fully automatic censorship removal for language models  </br> 
 > <br> https://github.com/p-e-w/heretic </br>
 
