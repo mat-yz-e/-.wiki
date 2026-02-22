@@ -1,4 +1,7 @@
 
+> <br> One-step Language Modeling via Continuous Denoising </br>
+> <br> https://arxiv.org/abs/2602.16813 </br> 
+
 > <br> LaCy: What Small Language Models Can and Should Learn is Not Just a Question of Loss </br>
 > <br> https://arxiv.org/abs/2602.12005 </br>
  
