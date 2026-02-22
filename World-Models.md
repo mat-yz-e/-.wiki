@@ -1,4 +1,7 @@
 
+> <br> DreamDojo - A Generalist Robot World Model from Large-Scale Human Videos </br>
+> <br> https://dreamdojo-world.github.io </br>
+
 > <br> VideoWorld Series: Learning World Models from Unlabeled Videos </br>
 > <br> https://github.com/ByteDance-Seed/VideoWorld </br>
 
