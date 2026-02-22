@@ -1,4 +1,7 @@
 
+> <br>  Scan MCP servers for potential threats & security findings </br> 
+> <br> https://github.com/cisco-ai-defense/mcp-scanner </br>
+
 > <br> RedAmon - An AI-powered agentic red team framework </br>
 > <br> https://github.com/samugit83/redamon </br> 
 
