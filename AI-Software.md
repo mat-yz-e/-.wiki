@@ -1,4 +1,7 @@
 
+> <br> Open source LLM engineering platform </br>
+> <br> https://github.com/langfuse/langfuse </br>
+
 > <br>  An agentic skills framework & software development methodology that works </br> 
 > <br> https://github.com/obra/superpowers </br>
 
