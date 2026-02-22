@@ -1,4 +1,7 @@
 
+> <br> Distilled models ready for local deployment </br>
+> <br> https://teichai.com/models </br>
+
 > <br> One-step Language Modeling via Continuous Denoising </br>
 > <br> https://arxiv.org/abs/2602.16813 </br> 
 
