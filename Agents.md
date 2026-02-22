@@ -1,5 +1,5 @@
 
-> <br> NulClaww - Fastest, smallest, and fully autonomous AI assistant infrastructure </br>
+> <br> NullClaw - Fastest, smallest, and fully autonomous AI assistant infrastructure </br>
 > <br> https://github.com/nullclaw/nullclaw </br>
 
 > <br> Essays </br>
