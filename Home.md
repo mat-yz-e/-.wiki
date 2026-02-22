@@ -1,6 +1,6 @@
-> Biased Artificial Intelligence Research Track 👉
+> Biased AI Research Track 👉
 
-Updated February 14, 2026
+
 
 
 
