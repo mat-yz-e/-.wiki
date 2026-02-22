@@ -1,4 +1,7 @@
 
+> <br>  Building a Gemini-Powered Robotics Simulator in the Browser with MuJoCo WASM  </br> 
+> <br> https://dev.to/googleai/building-a-gemini-powered-robotics-simulator-in-the-browser-with-mujoco-wasm-hjj </br>
+
 > <br> Streaming Flux editor: live camera→ editing every frames at interactive FPS based on FLUX.2-Klein-4B </br>
 > <br> https://github.com/Owen718/flux-stream-editor </br>
 
