@@ -1,4 +1,7 @@
 
+> <br> EB-JEPA - Energy-Based Joint-Embedding Predictive Architectures </br>
+> <br> https://github.com/facebookresearch/eb_jepa </br>
+
 > <br> PixelGen: Pixel Diffusion Beats Latent Diffusion with Perceptual Loss </br>
 > <br> https://github.com/Zehong-Ma/PixelGen </br>
 
