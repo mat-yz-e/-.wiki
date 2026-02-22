@@ -1,4 +1,7 @@
 
+> <br> Reverso - Efficient time-series foundation models for zero-shot forecasting </br>
+> <br> https://github.com/shinfxh/reverso </br>
+
 > <br> Seg-MoE: Multi-Resolution Segment-wise Mixture-of-Experts for Time Series Forecasting Transformers </br>
 > <br> https://arxiv.org/abs/2601.21641 </br>
 
