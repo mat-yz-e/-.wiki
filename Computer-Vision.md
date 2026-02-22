@@ -1,4 +1,7 @@
 
+> <br> Free Motion Capture for Everyone </br> 
+> <br> https://github.com/freemocap/freemocap </br>
+
 > <br> Reconstruct Anything Model </br>
 > <br> https://github.com/matthieutrs/ram </br>
 
