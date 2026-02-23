@@ -1,4 +1,7 @@
 
+> <br> Bridging the Attention Gap: Complete Replacement Models for Complete Circuit Tracing </br>
+> <br> https://interp.open-moss.com/posts/complete-replacement </br>
+
 > <br>  Zennit is a high-level framework in Python using PyTorch for explaining/exploring neural networks </br>
 > <br> https://github.com/chr5tphr/zennit </br>
 
