@@ -1,4 +1,7 @@
 
+> <br> Chess OCR: From Data to Deployment </br> 
+> <br> https://sbondaryev.dev/articles/chess-ocr </br>
+
 > <br> World Monitor </br>
 > <br> https://github.com/koala73/worldmonitor </br> 
 
