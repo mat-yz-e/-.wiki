@@ -1,4 +1,7 @@
 
+> <br> MultiShotMaster: A Controllable Multi-Shot Video Generation Framework </br>
+> <br> https://github.com/KlingAIResearch/MultiShotMaster </br>
+
 > <br>  Temporal Embeddings of Surface Spectra for Earth Representation and Analysis </br>
 > <br> https://github.com/ucam-eo/tessera </br>
 
