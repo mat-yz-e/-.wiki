@@ -1,4 +1,8 @@
 
+
+> <br>  Forecast evaluation library  </br>
+> <br> https://github.com/autogluon/fev </br>
+
 > <br> Reverso - Efficient time-series foundation models for zero-shot forecasting </br>
 > <br> https://github.com/shinfxh/reverso </br>
 
