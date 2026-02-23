@@ -1,4 +1,7 @@
 
+> <br> Docling Graph </br>
+> <br> https://github.com/docling-project/docling-graph </br>
+
 > <br> AdapTive and OptiMized Dynamic Temporal Knowledge Graph Construction Using LLMs </br>
 > <br> https://github.com/AuvaLab/itext2kg </br>
 
