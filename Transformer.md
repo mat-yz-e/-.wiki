@@ -1,4 +1,10 @@
 
+> <br> Krause Synchronization Transformers </br>
+> <br> https://arxiv.org/abs/2602.11534 </br>
+
+> <br> LUCID: Attention with Preconditioned Representations </br>
+> <br> https://arxiv.org/abs/2602.10410 </br> 
+
 > <vr> Geometric and Dynamic Scaling in Deep Transformers </br>
 > <br> https://arxiv.org/abs/2601.01014 </br>
 
