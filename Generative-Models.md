@@ -1,4 +1,7 @@
 
+> <br> Learning on the Manifold: Unlocking Standard Diffusion Transformers with Representation Encoders </br>
+> <br> https://arxiv.org/abs/2602.10099 </br>
+
 > <br> EB-JEPA - Energy-Based Joint-Embedding Predictive Architectures </br>
 > <br> https://github.com/facebookresearch/eb_jepa </br>
 
