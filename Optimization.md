@@ -1,0 +1,7 @@
+
+
+> <br> Adam Improves Muon: Adaptive Moment Estimation with Orthogonalized Momentum </br>
+> <br> https://arxiv.org/abs/2602.17080 </br>
+
+> <br> Preconditioned inexact stochastic ADMM for deep models </br>
+> <br> https://www.nature.com/articles/s42256-026-01182-3 </br>
