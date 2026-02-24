@@ -1,4 +1,7 @@
 
+> <br> The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning </br>
+> <br> https://arxiv.org/abs/2602.18428 </br>
+
 > <br> Learning on the Manifold: Unlocking Standard Diffusion Transformers with Representation Encoders </br>
 > <br> https://arxiv.org/abs/2602.10099 </br>
 
