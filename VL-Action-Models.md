@@ -1,4 +1,7 @@
 
+> <br> Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment </br>
+> <br> https://cover-vla.github.io/ </br>
+
 > <br> InternVLA-A1: Unifying Understanding, Generation, and Action for Robotic Manipulation​ </br>
 > <br> https://github.com/InternRobotics/InternVLA-A1 </br>
 
