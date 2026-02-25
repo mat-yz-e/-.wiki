@@ -1,4 +1,7 @@
 
+> <br> Spectral Bellman Method: Unifying Representation and Exploration in RL </br>
+> <br> https://arxiv.org/abs/2507.13181 </br>
+
 > <br> SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling </br>
 > <br> https://arxiv.org/abs/2509.25756 </br>
 
