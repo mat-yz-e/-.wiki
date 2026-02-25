@@ -1,5 +1,6 @@
 
-
+> <br> The Spacetime of Diffusion Models: An Information Geometry Perspective </br>
+> <br> https://arxiv.org/abs/2505.17517 </br>
 
 > <br> An end-to-end attention-based approach for learning on graphs </br>
 > <br> https://www.nature.com/articles/s41467-025-60252-z </br>
