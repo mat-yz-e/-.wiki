@@ -1,4 +1,7 @@
 
+> <br> Gradient Regularization for RLHF/RLVR in TRL </br>
+> <br> https://github.com/JohannesAck/gradientregularization_trl </br<
+
 > <br> Spectral Bellman Method: Unifying Representation and Exploration in RL </br>
 > <br> https://arxiv.org/abs/2507.13181 </br>
 
