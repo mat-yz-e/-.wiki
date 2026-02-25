@@ -1,4 +1,7 @@
 
+> <br> stable-worldmodel - World model research made simple. From data collection to training and evaluation </br>
+> <br> https://github.com/galilai-group/stable-worldmodel </br>
+
 > <br> DreamDojo - A Generalist Robot World Model from Large-Scale Human Videos </br>
 > <br> https://dreamdojo-world.github.io </br>
 
