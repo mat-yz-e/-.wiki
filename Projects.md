@@ -1,4 +1,7 @@
 
+> <br> End-to-end runbook to start a working setup with Qwen3-Coder-Next-NVFP4 on Jetson Thor </br>
+> <br> https://github.com/pastoriomarco/thor_llm </br>
+
 > <br> Chess OCR: From Data to Deployment </br> 
 > <br> https://sbondaryev.dev/articles/chess-ocr </br>
 
