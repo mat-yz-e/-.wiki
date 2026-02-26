@@ -1,4 +1,7 @@
 
+> <br> CALM: Continuous Autoregressive Language Models </br>
+> <br> https://github.com/shaochenze/calm </br>
+
 > <br> Distilled models ready for local deployment </br>
 > <br> https://teichai.com/models </br>
 
