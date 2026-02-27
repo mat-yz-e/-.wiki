@@ -1,4 +1,7 @@
 
+> <br> Revisiting Text Ranking in Deep Research </br>
+> <br> https://github.com/ChuanMeng/text-ranking-in-deep-research </br>
+
 > <br> Zvec is an open-source, in-process vector database </br>
 > <br> https://github.com/alibaba/zvec </br>
 
