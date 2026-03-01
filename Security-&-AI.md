@@ -1,4 +1,7 @@
 
+> <br> The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search </br> 
+> <br> https://cka-agent.github.io/ </br>
+
 > <br>  Scan MCP servers for potential threats & security findings </br> 
 > <br> https://github.com/cisco-ai-defense/mcp-scanner </br>
 
