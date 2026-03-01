@@ -1,4 +1,7 @@
 
+> <br> Pinneaple - Unified Physical Data, Geometry, Models and Training for Physics AI </br>
+> <br> https://github.com/barrosyan/PINNeAPPle </br>
+
 > <br> Ultra Fast PDE Solving via Physics Guided Few-step Diffusion </br>
 > <br> https://arxiv.org/abs/2602.03627 </br>
 
