@@ -1,4 +1,7 @@
 
+> <br>  Morphology-adaptive muscle-driven locomotion via attention mechanisms  </br>
+> <br> https://github.com/juniorrojas/morphology-adaptive </br>
+
 > <br> NanoGPT Slowrun </br>
 > <br> https://github.com/qlabs-eng/slowrun </br> 
 
