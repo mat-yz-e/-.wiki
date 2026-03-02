@@ -1,4 +1,7 @@
 
+> <br> Reversing Large Language Models for Efficient Training and Fine-Tuning </br>
+> <br> https://arxiv.org/abs/2512.02056 </br>
+
 > <br> CALM: Continuous Autoregressive Language Models </br>
 > <br> https://github.com/shaochenze/calm </br>
 
