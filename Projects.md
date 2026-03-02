@@ -1,4 +1,7 @@
 
+> <br> NanoGPT Slowrun </br>
+> <br> https://github.com/qlabs-eng/slowrun </br> 
+
 > <br> End-to-end runbook to start a working setup with Qwen3-Coder-Next-NVFP4 on Jetson Thor </br>
 > <br> https://github.com/pastoriomarco/thor_llm </br>
 
