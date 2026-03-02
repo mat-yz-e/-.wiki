@@ -1,4 +1,7 @@
 
+> <br> Natten - Fast Multi-dimensional Sparse Attention </br>
+> <br> https://github.com/SHI-Labs/NATTEN </br>
+
 > <br> Krause Synchronization Transformers </br>
 > <br> https://arxiv.org/abs/2602.11534 </br>
 
