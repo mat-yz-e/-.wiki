@@ -1,4 +1,7 @@
 
+> <br> Protein Diffusion Models as Statistical Potentials </br>
+> <br> https://github.com/AI-Universeity/AI-Track </br>
+
 > <br> AlphaGenome Research </br>
 > <br> https://github.com/google-deepmind/alphagenome_research </br>
 
