@@ -1,4 +1,7 @@
 
+> <br> LLM Visualization: A 3D Interactive Walkthrough of GPT-Style Transformers </br>
+> <br> https://www.webgpu.com/showcase/3d-interactive-llm-visualization-gpt-style-transformers/ </br>
+
 > <br>  Morphology-adaptive muscle-driven locomotion via attention mechanisms  </br>
 > <br> https://github.com/juniorrojas/morphology-adaptive </br>
 
