@@ -1,4 +1,7 @@
 
+> <br> Generalization of Diffusion Models Arises with a Balanced Representation Space </br>
+> <br> https://arxiv.org/abs/2512.20963 </br>
+
 > <br> Memorization in 3D Shape Generation: An Empirical Study </br>
 > <br> https://arxiv.org/abs/2512.23628 </br> 
 
