@@ -1,6 +1,8 @@
 
+> <br> Ionic liquids slow perovskite degradation </br>
+> <br> https://techxplore.com/news/2025-12-ionic-liquids-perovskite-degradation-solar.html </br>
 
- > <br> Truly independent web browser </br>
+> <br> Truly independent web browser </br>
 > <br> https://github.com/LadybirdBrowser/ladybird </br>
 
 > <br> Backend from first principles </br>
