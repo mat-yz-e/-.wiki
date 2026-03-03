@@ -1,4 +1,7 @@
 
+> <br>  A periodic table for machine learning  </br>
+> <br> https://www.microsoft.com/en-us/research/articles/a-periodic-table-for-machine-learning/  </br>
+
 > <br> Hands-On Machine Learning with Scikit-Learn and PyTorch </br>
 > <br> https://github.com/ageron/handson-mlp </br>
 
