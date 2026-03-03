@@ -1,4 +1,7 @@
 
+> <br> On neural scaling and the quanta hypothesis </br>
+> <br> https://ericjmichaud.com/quanta/ </br>
+
 > <br>  Interpret and manipulate the internals of deep learning models </br>
 > <br> https://github.com/ndif-team/nnsight </br>
 
