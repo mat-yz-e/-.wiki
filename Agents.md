@@ -1,4 +1,7 @@
 
+> <br> IronClaw is OpenClaw inspired implementation in Rust focused on privacy and security </br>
+> <br> https://github.com/nearai/ironclaw </br>
+
 > <br> NullClaw - Fastest, smallest, and fully autonomous AI assistant infrastructure </br>
 > <br> https://github.com/nullclaw/nullclaw </br>
 
