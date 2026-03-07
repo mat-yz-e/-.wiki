@@ -1,4 +1,7 @@
 
+> <br> Olmo Hybrid and future LLM architectures </br>
+> <br> https://www.interconnects.ai/p/olmo-hybrid-and-future-llm-architectures </br>
+
 > <br> Reversing Large Language Models for Efficient Training and Fine-Tuning </br>
 > <br> https://arxiv.org/abs/2512.02056 </br>
 
