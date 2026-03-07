@@ -1,4 +1,7 @@
 
+> <br>  MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines </br>
+> <br> https://ryanpo.com/multigen/ </br>
+
 > <br> NitroGen: A Foundation Model for Generalist Gaming Agents </br>
 > <br> https://nitrogen.minedojo.org </br>
 
