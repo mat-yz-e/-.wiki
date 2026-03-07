@@ -1,4 +1,7 @@
 
+> <br> Learning Smooth Time-Varying Linear Policies with an Action Jacobian Penalty </br>
+> <br> https://arxiv.org/abs/2602.18312v1 </br>
+
 > <br> Gradient Regularization for RLHF/RLVR in TRL </br>
 > <br> https://github.com/JohannesAck/gradientregularization_trl </br<
 
