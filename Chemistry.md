@@ -1,4 +1,7 @@
 
+> <br>  Zatom-1, the first end-to-end, fully open-source foundation model for 3D chemistry </br>
+> <br> https://github.com/Zatom-AI/zatom </br>
+
 > <br> Efficient and Programmable Exploration of Synthesizable Chemical Space </br> 
 > <br> https://arxiv.org/abs/2512.00384 </br>
 
