@@ -1,4 +1,7 @@
 
+> <br> Phi-4-Reasoning-Vision-15B is a compact open-weight multimodal reasoning model </br>
+> <br> https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B </br>
+
 > <br> Steering Large Reasoning Models towards Concise Reasoning via Flow Matching </br>
 > <br> https://openreview.net/pdf?id=qwcJMdGerK </br>
 
