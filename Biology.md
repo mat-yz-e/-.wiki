@@ -1,4 +1,7 @@
 
+> <br> BAGEL: Protein Engineering via Exploration of an Energy Landscape </br>
+> <br> https://github.com/softnanolab/bagel </br>
+
 > <br> Protein Diffusion Models as Statistical Potentials </br>
 > <br> https://github.com/AI-Universeity/AI-Track </br>
 
