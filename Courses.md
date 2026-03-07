@@ -1,4 +1,7 @@
 
+> <br> Machine Learning for Algorithm Design </br>
+> <br> https://home.ttic.edu/~avrim/MLforAD25/ </br>
+
 > <br> Numerical Optimization for Data Science and Machine Learning  </br>
 > <br> https://damek.github.io/STAT-4830/toc.html </br>
 
