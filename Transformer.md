@@ -1,4 +1,7 @@
 
+> <br> The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks </br>
+> <br> https://arxiv.org/abs/2603.05498 </br>
+
 > <br> Natten - Fast Multi-dimensional Sparse Attention </br>
 > <br> https://github.com/SHI-Labs/NATTEN </br>
 
