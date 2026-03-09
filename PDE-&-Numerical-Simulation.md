@@ -1,4 +1,7 @@
 
+> <br> Fourier Neural Operators Explained: A Practical Perspective </br>
+> <br> https://arxiv.org/abs/2512.01421 </br>
+
 > <br> Pinneaple - Unified Physical Data, Geometry, Models and Training for Physics AI </br>
 > <br> https://github.com/barrosyan/PINNeAPPle </br>
 
