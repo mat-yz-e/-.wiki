@@ -1,4 +1,7 @@
 
+> </br> DiffiT: Diffusion Vision Transformers for Image Generation </br>
+> <br> https://github.com/NVlabs/DiffiT </br>
+
 > <br> The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning </br>
 > <br> https://arxiv.org/abs/2602.18428 </br>
 
