@@ -1,4 +1,7 @@
 
+> <br>  Ziming Liu's Blog </br>
+> <br> https://kindxiaoming.github.io/blog/ </br>
+
 > <br> The DNA of a Transformer </br>
 > <br> https://vizuaraai.github.io/dna-of-a-transformer/ </br>
 
