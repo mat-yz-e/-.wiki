@@ -1,4 +1,7 @@
 
+> <br> RAGFlowis a leading open-source Retrieval-Augmented Generation </br>
+> <br> https://github.com/infiniflow/ragflow </br>
+
 > <br> MACA: A Framework for Distilling Trustworthy LLMs into Efficient Retrievers </br>
 > <br> https://arxiv.org/abs/2601.00926 </br>
 
