@@ -1,4 +1,7 @@
 
+> <br> When AI Writes the World’s Software, Who Verifies It? </br>
+> <br> https://leodemoura.github.io/blog/2026/02/28/when-ai-writes-the-worlds-software.html </br>
+
 > <br> Lean 4 Skills for Claude </br>
 > <br> https://github.com/cameronfreer/lean4-skills </br>
 
