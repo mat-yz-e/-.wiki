@@ -1,4 +1,7 @@
 
+> <br> SearXNG is a free internet metasearch engine </br>
+> <br> https://github.com/searxng/searxng </br> 
+
 > <br> Ionic liquids slow perovskite degradation </br>
 > <br> https://techxplore.com/news/2025-12-ionic-liquids-perovskite-degradation-solar.html </br>
 
