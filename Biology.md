@@ -1,4 +1,7 @@
 
+> <br> LabClaw – Skill Operating Layer for Stanford LabOS & Next-Gen AI Co-Scientists </br>
+> <br> https://github.com/wu-yc/LabClaw </br>
+
 > <br> BAGEL: Protein Engineering via Exploration of an Energy Landscape </br>
 > <br> https://github.com/softnanolab/bagel </br>
 
