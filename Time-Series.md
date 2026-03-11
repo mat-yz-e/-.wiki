@@ -1,4 +1,6 @@
 
+> <br> TimeCopilot is an open-source forecasting agent </br>
+> <br> https://github.com/TimeCopilot/timecopilot </br>
 
 > <br>  Forecast evaluation library  </br>
 > <br> https://github.com/autogluon/fev </br>
