@@ -1,4 +1,7 @@
 
+> <br> EchoJEPA - A Latent Predictive Foundation Model for Echocardiography </br>
+> <br> https://github.com/bowang-lab/EchoJEPA </br>
+
 > <br> A foundation model for continuous glucose monitoring data </br>
 > <br> https://www.nature.com/articles/s41586-025-09925-9 </br>
 
