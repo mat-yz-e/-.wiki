@@ -1,4 +1,7 @@
 
+> <br> TADA: A Generative Framework for Speech Modeling via Text-Acoustic Dual Alignment </br>
+> <br> https://huggingface.co/HumeAI/tada-3b-ml </br>
+
 > <br> The open-source voice synthesis studio powered by Qwen3-TTS </br>
 > <br> https://github.com/jamiepine/voicebox </br>
 
