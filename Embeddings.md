@@ -1,4 +1,7 @@
 
+> <br> LLM2VEC-GEN: Generative Embeddings from Large Language Models </br>
+> <br> https://github.com/McGill-NLP/llm2vec-gen </br>
+
 > <br> voyage-4-nano </br>
 > <br> https://huggingface.co/voyageai/voyage-4-nano </br>
 
