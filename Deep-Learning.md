@@ -1,4 +1,7 @@
 
+> <br> Dense Neural Networks are not Universal Approximators </br>
+> <br> https://arxiv.org/abs/2602.07618 </br>
+
 > <br> On neural scaling and the quanta hypothesis </br>
 > <br> https://ericjmichaud.com/quanta/ </br>
 
