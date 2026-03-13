@@ -1,4 +1,7 @@
 
+> <br> A neutral cyclic aluminium (I) trimer </br>
+> <br> https://www.nature.com/articles/s41467-026-68432-1 </br>
+
 > <br> SearXNG is a free internet metasearch engine </br>
 > <br> https://github.com/searxng/searxng </br> 
 
