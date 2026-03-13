@@ -1,4 +1,7 @@
 
+> <br> Geometric kernels on manifolds, meshes and graphs </br>
+> <br> https://github.com/geometric-kernels/GeometricKernels </br>
+
 > <br> The Spacetime of Diffusion Models: An Information Geometry Perspective </br>
 > <br> https://arxiv.org/abs/2505.17517 </br>
 
