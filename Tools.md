@@ -1,4 +1,7 @@
 
+> <br> Lightpanda: the headless browser designed for AI and automation </br>
+> <br> https://github.com/lightpanda-io/browser </br>
+
 > <br>  Pointcloud compression library </br>
 > <br> https://github.com/facontidavide/cloudini </br>
 
