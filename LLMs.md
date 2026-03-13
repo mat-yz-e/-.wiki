@@ -1,4 +1,8 @@
 
+> <br> Training Language Models
+via Neural Cellular Automata </br>
+> <br> https://hanseungwook.github.io/blog/nca-pre-pre-training/ </br>
+
 > <br> Olmo Hybrid and future LLM architectures </br>
 > <br> https://www.interconnects.ai/p/olmo-hybrid-and-future-llm-architectures </br>
 
