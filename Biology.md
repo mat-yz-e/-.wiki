@@ -1,4 +1,7 @@
 
+> <br> Hematopoiesis Manifold Viewer </br>
+> <br> https://biodyn-ai.github.io/hema-manifold/ </br>
+
 > <br> LabClaw – Skill Operating Layer for Stanford LabOS & Next-Gen AI Co-Scientists </br>
 > <br> https://github.com/wu-yc/LabClaw </br>
 
