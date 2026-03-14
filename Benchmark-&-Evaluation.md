@@ -1,4 +1,7 @@
 
+> <br> Promptfoo: LLM evals & red teaming </br>
+> <br> https://github.com/promptfoo/promptfoo </br>
+
 > <br> Compare AI Generations </br>
 > <br> https://voxelbench.ai/ </br>
 
