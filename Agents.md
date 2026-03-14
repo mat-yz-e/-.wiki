@@ -1,4 +1,7 @@
 
+> <br> OpenJarvis - Personal AI, On Personal Devices </br>
+> <br> https://github.com/open-jarvis/OpenJarvis </br>
+
 > <br> IronClaw is OpenClaw inspired implementation in Rust focused on privacy and security </br>
 > <br> https://github.com/nearai/ironclaw </br>
 
