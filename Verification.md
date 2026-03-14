@@ -1,4 +1,7 @@
 
+> <br> Engineering Secure and Dependable Software Systems </br>
+> <br> https://sites.google.com/view/marktoberdorf2026/home </br>
+
 > <br> When AI Writes the World’s Software, Who Verifies It? </br>
 > <br> https://leodemoura.github.io/blog/2026/02/28/when-ai-writes-the-worlds-software.html </br>
 
