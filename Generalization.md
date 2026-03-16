@@ -1,4 +1,7 @@
 
+> <br> Locality in Image Diffusion Models Emerges from Data Statistics </br>
+> <br> https://locality.lukoianov.com/ </br>
+
 > <br> Generalization of Diffusion Models Arises with a Balanced Representation Space </br>
 > <br> https://arxiv.org/abs/2512.20963 </br>
 
