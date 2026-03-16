@@ -1,4 +1,7 @@
 
+> <br> Statistical Inference via Generative Models: Flow Matching and Causal Inference </br>
+> <br> https://arxiv.org/abs/2603.09009 </br> 
+
 > <br> LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching </br>
 > <br> https://github.com/caicairay/LeapFactual </br>
 
