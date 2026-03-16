@@ -1,4 +1,7 @@
 
+> <br>  A fast file search for your AI and neovim, with memory built-in </br>
+> <br> https://github.com/dmtrKovalenko/fff.nvim </br>
+
 > <br> Revisiting Text Ranking in Deep Research </br>
 > <br> https://github.com/ChuanMeng/text-ranking-in-deep-research </br>
 
