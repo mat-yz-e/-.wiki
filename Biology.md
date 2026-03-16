@@ -1,4 +1,7 @@
 
+> <br> ProteinEBM </br>
+> <br> https://github.com/jproney/ProteinEBM </br>
+
 > <br> Rigidity-Aware Geometric Pretraining for Protein Design and Conformational Ensembles </br>
 > <br> https://www.biorxiv.org/content/10.64898/2026.03.02.708991v2 </br>
 
