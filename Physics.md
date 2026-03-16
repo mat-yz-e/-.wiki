@@ -1,4 +1,7 @@
 
+> <br> Get Physics Done </br>
+> <br> https://github.com/psi-oss/get-physics-done </br>
+
 > <br> Dimensional - The Agentive Operating System for Physical Space </br>
 > <br> https://github.com/dimensionalOS/dimos </br>
 
