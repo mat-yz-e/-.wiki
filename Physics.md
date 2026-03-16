@@ -1,4 +1,7 @@
 
+> <br> Dimensional - The Agentive Operating System for Physical Space </br>
+> <br> https://github.com/dimensionalOS/dimos </br>
+
 > <br>  Einstein Fields official implementation in JAX </br>
 > <br> https://github.com/AndreiB137/EinFields </br>
 
