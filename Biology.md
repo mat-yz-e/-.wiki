@@ -1,4 +1,7 @@
 
+> <br> Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute </br>
+> <br> https://github.com/NVIDIA-Digital-Bio/Proteina-Complexa </br>
+
 > <br> ProteinEBM </br>
 > <br> https://github.com/jproney/ProteinEBM </br>
 
