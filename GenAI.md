@@ -1,4 +1,7 @@
 
+> <br> Edit Banana: A framework for converting statistical formats into editable </br>
+> <br> https://github.com/BIT-DataLab/Edit-Banana </br>
+
 > <br> MultiShotMaster: A Controllable Multi-Shot Video Generation Framework </br>
 > <br> https://github.com/KlingAIResearch/MultiShotMaster </br>
 
