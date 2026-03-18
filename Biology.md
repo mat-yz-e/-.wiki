@@ -1,4 +1,7 @@
 
+> <br> CellVoyager </br>
+> <br> https://github.com/zou-group/CellVoyager </br>
+
 > <br> Scaling Atomistic Protein Binder Design with Generative Pretraining and Test-Time Compute </br>
 > <br> https://github.com/NVIDIA-Digital-Bio/Proteina-Complexa </br>
 
