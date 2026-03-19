@@ -1,4 +1,7 @@
 
+> <br> OpenMAIC - Open Multi-Agent Interactive Classroom </br>
+> <br> https://github.com/THU-MAIC/OpenMAIC </br>
+
 > <br> Context Hub gives agents curated, versioned docs, plus the ability to get smarter with every task </br>
 > <br> https://github.com/andrewyng/context-hub </br>
 
