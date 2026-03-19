@@ -1,4 +1,7 @@
 
+> <br> Shortest-Path Flow Matching with Mixture-Conditioned Bases for OOD Generalization to Unseen Conditions </br>
+> <br> https://arxiv.org/abs/2601.11827v2 </br>
+
 > <br> Locality in Image Diffusion Models Emerges from Data Statistics </br>
 > <br> https://locality.lukoianov.com/ </br>
 
