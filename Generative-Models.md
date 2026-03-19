@@ -1,4 +1,7 @@
 
+> <br> Self-Flow: Self-Supervised Flow Matching for Scalable Multi-Modal Synthesis </br>
+> <br> https://github.com/black-forest-labs/Self-Flow </br>
+
 > </br> DiffiT: Diffusion Vision Transformers for Image Generation </br>
 > <br> https://github.com/NVlabs/DiffiT </br>
 
