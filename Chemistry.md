@@ -1,4 +1,7 @@
 
+> <br> ALCHEMI Toolkit-Ops is a collection of optimized batch kernels to accelerate computational chemistry and material science workflows </br>
+> <br> https://github.com/NVIDIA/nvalchemi-toolkit-ops </br>
+
 > <br>  Zatom-1, the first end-to-end, fully open-source foundation model for 3D chemistry </br>
 > <br> https://github.com/Zatom-AI/zatom </br>
 
