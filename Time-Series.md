@@ -1,4 +1,7 @@
 
+> <br> FlowState is the first time-scale adjustable Time Series Foundation Model </br>
+> <br> https://huggingface.co/ibm-research/flowstate </br>
+
 > <br> TimeCopilot is an open-source forecasting agent </br>
 > <br> https://github.com/TimeCopilot/timecopilot </br>
 
