@@ -1,4 +1,7 @@
 
+> <br> Speed by Simplicity: A Single-Stream Architecture for Fast Audio-Video Generative Foundation Model </br>
+> <br> https://github.com/GAIR-NLP/daVinci-MagiHuman </br>
+
 > <br> Edit Banana: A framework for converting statistical formats into editable </br>
 > <br> https://github.com/BIT-DataLab/Edit-Banana </br>
 
