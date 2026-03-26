@@ -1,4 +1,7 @@
 
+> <br> Topology and Geometry of the Learning Space of ReLU Networks: Connectivity and Singularities </br>
+> <br> https://arxiv.org/abs/2602.00693 </br>
+
 > <br> Dense Neural Networks are not Universal Approximators </br>
 > <br> https://arxiv.org/abs/2602.07618 </br>
 
