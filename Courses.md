@@ -1,4 +1,8 @@
 
+
+> <br> Scalable AI </br>
+> <br> https://scalable-ai.eecs.berkeley.edu </br>
+
 > <br> Machine Learning for Algorithm Design </br>
 > <br> https://home.ttic.edu/~avrim/MLforAD25/ </br>
 
