@@ -1,4 +1,7 @@
 
+> <br> JAX-LM: Language Modelling and Distributed Training in JAX </br>
+> <br> https://www.chuyishang.com/blog/2026/jax-lm/ </br> 
+
 > <br>  Ziming Liu's Blog </br>
 > <br> https://kindxiaoming.github.io/blog/ </br>
 
