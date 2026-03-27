@@ -1,4 +1,7 @@
 
+> <br> Onyx - Open Source AI Platform </br>
+> <br> https://github.com/onyx-dot-app/onyx </br> 
+
 > <br> OpenMAIC - Open Multi-Agent Interactive Classroom </br>
 > <br> https://github.com/THU-MAIC/OpenMAIC </br>
 
