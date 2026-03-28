@@ -1,4 +1,8 @@
 
+
+> <br> Cohere Transcribe  </br>
+> <br> https://huggingface.co/CohereLabs/cohere-transcribe-03-2026 </br>
+
 > <br> TADA: A Generative Framework for Speech Modeling via Text-Acoustic Dual Alignment </br>
 > <br> https://huggingface.co/HumeAI/tada-3b-ml </br>
 
