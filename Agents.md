@@ -1,4 +1,7 @@
 
+> <br> Hyperagents </br>
+> <br> https://arxiv.org/abs/2603.19461 </br>
+
 > <br> Hermes Agent </br>
 > <br> https://github.com/NousResearch/hermes-agent </br>
 
