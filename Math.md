@@ -1,4 +1,7 @@
 
+> <br> Compression is all you need: Modeling Mathematics </br>
+> <br> https://arxiv.org/abs/2603.20396 </br>
+
 > <br> Artificial Intelligence and Mathematics </br>
 > <br> https://siddhartha-gadgil.github.io/automating-mathematics/ </br>
 
