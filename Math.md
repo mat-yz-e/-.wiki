@@ -1,4 +1,7 @@
 
+> <br> Axiom Prover </br>
+> <br> https://github.com/AxiomMath/axplorer <br>
+
 > <br> Compression is all you need: Modeling Mathematics </br>
 > <br> https://arxiv.org/abs/2603.20396 </br>
 
