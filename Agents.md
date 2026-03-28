@@ -1,4 +1,7 @@
 
+> <br> Hermes Agent </br>
+> <br> https://github.com/NousResearch/hermes-agent </br>
+
 > <br> OpenJarvis - Personal AI, On Personal Devices </br>
 > <br> https://github.com/open-jarvis/OpenJarvis </br>
 
