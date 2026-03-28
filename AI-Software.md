@@ -1,4 +1,7 @@
 
+> <br> Druids is a batteries-included library to coordinate and deploy coding agents across machines </br>
+> <br> https://github.com/fulcrumresearch/druids </br>
+
 > <br> Onyx - Open Source AI Platform </br>
 > <br> https://github.com/onyx-dot-app/onyx </br> 
 
