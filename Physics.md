@@ -1,4 +1,7 @@
 
+> <br> ChatGPT Spits Out Surprising Insight in Particle Physics </br>
+> <br> https://www.ias.edu/news/chatgpt-spits-out-surprising-insight-particle-physics </br>
+
 > <br> Get Physics Done </br>
 > <br> https://github.com/psi-oss/get-physics-done </br>
 
