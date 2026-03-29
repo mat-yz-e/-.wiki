@@ -1,4 +1,7 @@
 
+> <br> HorizonMath: Measuring AI Progress Toward Mathematical Discovery with Automatic Verification </br>
+> <br> https://arxiv.org/abs/2603.15617 </br>
+
 > <br> Axiom Prover </br>
 > <br> https://github.com/AxiomMath/axplorer <br>
 
