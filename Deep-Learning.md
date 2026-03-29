@@ -1,4 +1,7 @@
 
+> <br> Local learning for stable backpropagation-free neural network training towards physical learning </br>
+> <br> https://arxiv.org/abs/2603.24790 </br>
+
 > <br> Topology and Geometry of the Learning Space of ReLU Networks: Connectivity and Singularities </br>
 > <br> https://arxiv.org/abs/2602.00693 </br>
 
