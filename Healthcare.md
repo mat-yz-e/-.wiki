@@ -1,4 +1,7 @@
 
+> <br> Multimodal Autonomous Reasoning and Chat for Ultrasound and Signals </br>
+> <br> https://github.com/AshleyLab/MARCUS </br>
+
 > <br> EchoJEPA - A Latent Predictive Foundation Model for Echocardiography </br>
 > <br> https://github.com/bowang-lab/EchoJEPA </br>
 
