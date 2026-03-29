@@ -1,4 +1,7 @@
 
+> <br> MIRAGE: The Illusion of Visual Understanding </br>
+> <br> https://arxiv.org/abs/2603.21687 </br>
+
 > <br> Promptfoo: LLM evals & red teaming </br>
 > <br> https://github.com/promptfoo/promptfoo </br>
 
