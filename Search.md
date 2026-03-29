@@ -1,4 +1,7 @@
 
+> <br>  Super fast clustering for high-dimensional vectors </br>
+> <br> https://github.com/cwida/SuperKMeans </br>
+
 > <br>  A fast file search for your AI and neovim, with memory built-in </br>
 > <br> https://github.com/dmtrKovalenko/fff.nvim </br>
 
