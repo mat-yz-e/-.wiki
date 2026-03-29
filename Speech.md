@@ -29,6 +29,7 @@
 
 > <br> VibeVoice: A Frontier Open-Source Text-to-Speech Model </br>
 > <br> https://huggingface.co/microsoft/VibeVoice-1.5B </br>
+> <br> https://github.com/microsoft/VibeVoice </br>
 
 > <br> nvidia/diar_sortformer_4spk-v1 </br> 
 > <br> https://huggingface.co/nvidia/diar_sortformer_4spk-v1 </br>
