@@ -1,4 +1,10 @@
 
+> <br> Agents of Chaos </br>
+> <br> https://agentsofchaos.baulab.info/ </br>
+
+> <br> Report: CLTR finds a 5x increase in scheming-related AI incidents </br>
+> <br> https://www.longtermresilience.org/reports/v5-scheming-in-the-wild_-detecting-real-world-ai-scheming-incidents-through-open-source-intelligence-pdf/ </br>
+
 > <br> The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search </br> 
 > <br> https://cka-agent.github.io/ </br>
 
