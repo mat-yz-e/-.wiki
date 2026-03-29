@@ -1,4 +1,7 @@
 
+> <br> Kimodo: Scaling Controllable Human Motion Generation </br>
+> <br> https://github.com/nv-tlabs/kimodo </br>
+
 > <br> MolmoB0T: Large-Scale Simulation Enables Zero-Shot Manipulation </br>
 > <br> https://allenai.github.io/MolmoBot/ </br>
 
