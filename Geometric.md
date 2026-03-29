@@ -1,4 +1,7 @@
 
+> <br> Pytorch Volumetric </br>
+> <br> https://github.com/UM-ARM-Lab/pytorch_volumetric </br>
+
 > <br> Geometric kernels on manifolds, meshes and graphs </br>
 > <br> https://github.com/geometric-kernels/GeometricKernels </br>
 
