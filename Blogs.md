@@ -1,4 +1,7 @@
 
+> <br> Optimizers and ODEs </br>
+> <br> https://jiha-kim.github.io/posts/optimizers-and-odes/ </br>
+
 > <br> JAX-LM: Language Modelling and Distributed Training in JAX </br>
 > <br> https://www.chuyishang.com/blog/2026/jax-lm/ </br> 
 
