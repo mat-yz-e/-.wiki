@@ -1,4 +1,7 @@
 
+> <br> Strands Agents  </br>
+> <br> https://github.com/strands-agents/sdk-python </br>
+
 > <br>  Neuro AI System of Agent Networks  </br>
 > <br> https://github.com/cognizant-ai-lab/neuro-san </br>
 
