@@ -1,4 +1,7 @@
 
+> <br> Toolkit to help you get started with Spec-Driven Development </br>
+> <br> https://github.com/github/spec-kit </br>
+
 > <br> Atomic Chat - TurboQuant </br>
 > <br> https://github.com/AtomicBot-ai/Atomic-Chat </br>
 
