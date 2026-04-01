@@ -1,4 +1,6 @@
 
+> <br>  CS909 Machine Learning Algorithms and Practice </br>
+> <br> https://warwick.ac.uk/fac/sci/dcs/teaching/material/cs909/ </br>
 
 > <br> Scalable AI </br>
 > <br> https://scalable-ai.eecs.berkeley.edu </br>
