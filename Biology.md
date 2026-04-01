@@ -1,4 +1,7 @@
 
+> <br> AI protein design for everyone </br>
+> <br> https://evedesign.bio/ </br>
+
 > <br> CellVoyager </br>
 > <br> https://github.com/zou-group/CellVoyager </br>
 
