@@ -1,4 +1,7 @@
 
+> <br> LongCat-Next, a native multimodal model that processes text, vision, and audio under a single autoregressive objective  </br>
+> <br> https://github.com/meituan-longcat/LongCat-Next </br>
+
 > <br> A Foundation Model of Vision, Audition, and Language for In-Silico Neuroscience </br>
 > <br> https://github.com/facebookresearch/tribev2 </br>
 
