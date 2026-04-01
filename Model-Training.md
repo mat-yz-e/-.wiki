@@ -1,4 +1,7 @@
 
+> <br> Simple & Scalable Pretraining for Neural Architecture Research </br>
+> <br> https://github.com/microsoft/ArchScale </br>
+
 > <br> frontier model training methodologies </br>
 > <br> https://djdumpling.github.io/2026/01/31/frontier_training.html </br>
 
