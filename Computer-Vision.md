@@ -1,4 +1,7 @@
 
+> <br> Efficient Universal Perception Encoder </br>
+> <br> https://github.com/facebookresearch/eupe </br>
+
 > <br> InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields </br>
 > <br> https://github.com/zju3dv/InfiniDepth </br>
 
