@@ -1,4 +1,7 @@
 
+> <br> harrier-oss-v1 is a family of multilingual text embedding models developed by Microsoft </br>
+> <br> https://huggingface.co/microsoft/harrier-oss-v1-0.6b </br>
+
 > <br> LLM2VEC-GEN: Generative Embeddings from Large Language Models </br>
 > <br> https://github.com/McGill-NLP/llm2vec-gen </br>
 
