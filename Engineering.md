@@ -1,4 +1,7 @@
 
+> <br> AI for Industry Challenge Toolkit </br>
+> <br> https://github.com/intrinsic-dev/aic </br>
+
 > <br> Electromagnetic FDTD Simulations in JAX </br>
 > <br> https://github.com/ymahlau/fdtdx </br>
 
