@@ -1,4 +1,7 @@
 
+> <br> Supermemory - State-of-the-art memory and context engine for AI </br>
+> <br> https://github.com/supermemoryai/supermemory </br>
+
 > <br> Toolkit to help you get started with Spec-Driven Development </br>
 > <br> https://github.com/github/spec-kit </br>
 
