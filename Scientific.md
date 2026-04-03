@@ -1,4 +1,7 @@
 
+> <br> Trilinos: Enabling Scientific Computing Across Diverse Hardware Architectures at Scale </br>
+> <br> https://dl.acm.org/doi/10.1145/3802822 </br>
+
 > <br> Claude Code for Scientists </br>
 > <br> https://www.neuroai.science/p/claude-code-for-scientists </br>
 
