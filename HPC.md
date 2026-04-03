@@ -1,4 +1,7 @@
 
+> <br> cuLA — CUDA Linear Attention </br>
+> <br> https://github.com/InclusionAI/cuLA </br>
+
 > <br> Tile Language </br>
 > <br> https://github.com/tile-ai/tilelang </br>
 
