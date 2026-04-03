@@ -1,4 +1,7 @@
 
+> <br> goose - a local, extensible, open source AI agent that automates engineering tasks </br>
+> <br> https://github.com/block/goose </br>
+
 > <br> II Agent </br>
 > <br> https://github.com/Intelligent-Internet/ii-agent </br>
 
