@@ -1,4 +1,7 @@
 
+> <br> k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS </br>
+> <br> https://openreview.net/forum?id=4Y5kxbH2fI#discussion </br>
+
 > <br> Pytorch Volumetric </br>
 > <br> https://github.com/UM-ARM-Lab/pytorch_volumetric </br>
 
