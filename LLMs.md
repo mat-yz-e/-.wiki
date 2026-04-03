@@ -1,4 +1,7 @@
 
+> <br> 1-bit Bonsai: The First Commercially Viable 1-bit LLMs </br>
+> <br> https://prismml.com/news/bonsai-8b </br>
+
 > <br> Training Language Models
 via Neural Cellular Automata </br>
 > <br> https://hanseungwook.github.io/blog/nca-pre-pre-training/ </br>
