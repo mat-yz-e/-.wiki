@@ -1,4 +1,6 @@
 
+> <br> OmniVoice - High-Quality Voice Cloning TTS for 600+ Languages  </br>
+> <br> https://github.com/k2-fsa/OmniVoice?tab=readme-ov-file </br>
 
 > <br> Cohere Transcribe  </br>
 > <br> https://huggingface.co/CohereLabs/cohere-transcribe-03-2026 </br>
