@@ -1,4 +1,7 @@
 
+> <br>  MathCode: A Frontier Mathematical Coding Agent  </br>
+> <br> https://github.com/math-ai-org/mathcode </br>
+
 > <br> HorizonMath: Measuring AI Progress Toward Mathematical Discovery with Automatic Verification </br>
 > <br> https://arxiv.org/abs/2603.15617 </br>
 
