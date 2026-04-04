@@ -1,4 +1,7 @@
 
+> <br> Fabro - The open source dark software factory for expert engineers </br>
+> <br> https://github.com/fabro-sh/fabro </br>
+
 > <br> Supermemory - State-of-the-art memory and context engine for AI </br>
 > <br> https://github.com/supermemoryai/supermemory </br>
 
