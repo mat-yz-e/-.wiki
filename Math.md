@@ -1,4 +1,7 @@
 
+> <br> Discovering mathematical concepts through a multi-agent system </br>
+> <br> https://arxiv.org/abs/2603.04528 </br>
+
 > <br>  MathCode: A Frontier Mathematical Coding Agent  </br>
 > <br> https://github.com/math-ai-org/mathcode </br>
 
