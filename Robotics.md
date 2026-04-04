@@ -1,4 +1,7 @@
 
+> <br> CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation </br>
+> <br> https://github.com/capgym/cap-x </br>
+
 > <br> Kimodo: Scaling Controllable Human Motion Generation </br>
 > <br> https://github.com/nv-tlabs/kimodo </br>
 
