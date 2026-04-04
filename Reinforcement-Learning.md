@@ -1,4 +1,7 @@
 
+> <br> KL-Regularized Reinforcement Learning is Designed to Mode Collapse </br>
+> <br> https://arxiv.org/abs/2510.20817 </br>
+
 > <br> What Does Flow Matching Bring To TD Learning? </br>
 > <br> https://arxiv.org/abs/2603.04333 </br>
 
