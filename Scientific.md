@@ -1,4 +1,7 @@
 
+> <br> LabClaw – Operating Layer for LabOS </br>
+> <br> https://github.com/wu-yc/LabClaw </br>
+
 > <br> Trilinos: Enabling Scientific Computing Across Diverse Hardware Architectures at Scale </br>
 > <br> https://dl.acm.org/doi/10.1145/3802822 </br>
 
