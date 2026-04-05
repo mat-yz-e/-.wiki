@@ -1,4 +1,7 @@
 
+> <br> AmberTorchPB: A Unified Framework for Poisson–Boltzmann-Based Reaction Field Energy Calculation via Tensor Computation </br>
+> <br> https://pubs.acs.org/doi/full/10.1021/acs.jctc.6c00085 </br>
+
 > <br> ALCHEMI Toolkit-Ops is a collection of optimized batch kernels to accelerate computational chemistry and material science workflows </br>
 > <br> https://github.com/NVIDIA/nvalchemi-toolkit-ops </br>
 
