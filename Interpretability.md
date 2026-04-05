@@ -1,4 +1,7 @@
 
+> <br> NNSight - Interpret and manipulate the internals of deep learning models </br>
+> <br> https://github.com/ndif-team/nnsight </br>
+
 > <br> Bridging the Attention Gap: Complete Replacement Models for Complete Circuit Tracing </br>
 > <br> https://interp.open-moss.com/posts/complete-replacement </br>
 
