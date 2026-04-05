@@ -1,4 +1,7 @@
 
+> <br> OpenHarness: Open Agent Harness </br>
+> <br> https://github.com/HKUDS/OpenHarness </br>
+
 > <br> goose - a local, extensible, open source AI agent that automates engineering tasks </br>
 > <br> https://github.com/block/goose </br>
 
