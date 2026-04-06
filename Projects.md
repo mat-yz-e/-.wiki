@@ -1,4 +1,7 @@
 
+> <br>  Free Motion Capture for Everyone </br>
+> <br> https://github.com/freemocap/freemocap </br>
+
 > <br> Deep-Live-Cam 2.1 </br>
 > <br> https://github.com/hacksider/Deep-Live-Cam </br>
 
