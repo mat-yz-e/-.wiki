@@ -1,4 +1,7 @@
 
+> <br> nvidia/Gemma-4-31B-IT-NVFP4 </br>
+> <br> https://huggingface.co/nvidia/Gemma-4-31B-IT-NVFP4 </br>
+
 > <br> 1-bit Bonsai: The First Commercially Viable 1-bit LLMs </br>
 > <br> https://prismml.com/news/bonsai-8b </br>
 
