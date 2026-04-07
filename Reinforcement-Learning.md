@@ -1,4 +1,7 @@
 
+> <br> Understanding and Improving Hyperbolic Deep Reinforcement Learning </br>
+> <br> https://github.com/Probabilistic-and-Interactive-ML/hyper-rl </br>
+
 > <br> FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control </br>
 > <br> https://github.com/Holiday-Robot/FlashSAC </br>
 
