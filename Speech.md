@@ -1,4 +1,7 @@
 
+> <br> VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning </br>
+> <br> https://github.com/OpenBMB/VoxCPM/ </br>
+
 > <br> OmniVoice - High-Quality Voice Cloning TTS for 600+ Languages  </br>
 > <br> https://github.com/k2-fsa/OmniVoice?tab=readme-ov-file </br>
 
