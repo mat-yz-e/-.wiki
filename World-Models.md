@@ -1,4 +1,7 @@
 
+> <br>  Unified Codebase for Advanced World Models </br>
+> <br> https://github.com/OpenDCAI/OpenWorldLib </br>
+
 > <br> stable-worldmodel - World model research made simple. From data collection to training and evaluation </br>
 > <br> https://github.com/galilai-group/stable-worldmodel </br>
 
