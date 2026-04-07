@@ -1,4 +1,7 @@
 
+> <br> Study of 1,700 languages reveals surprising hidden patterns </br>
+> <br> https://www.sciencedaily.com/releases/2026/04/260405003943.htm </br>
+
 > <br> Simulating Time With Square-Root Space </br>
 > <br> https://people.csail.mit.edu/rrw/time-vs-space.pdf </br>
 
