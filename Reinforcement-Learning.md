@@ -1,4 +1,7 @@
 
+> <br> FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control </br>
+> <br> https://github.com/Holiday-Robot/FlashSAC </br>
+
 > <br> KL-Regularized Reinforcement Learning is Designed to Mode Collapse </br>
 > <br> https://arxiv.org/abs/2510.20817 </br>
 
