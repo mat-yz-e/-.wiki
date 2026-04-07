@@ -1,4 +1,7 @@
 
+> <br> AgentOS - A portable open-source operating system for agents </br>
+> <br> https://github.com/rivet-dev/agent-os </br>
+
 > <br> Fabro - The open source dark software factory for expert engineers </br>
 > <br> https://github.com/fabro-sh/fabro </br>
 
