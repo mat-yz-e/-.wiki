@@ -1,4 +1,7 @@
 
+> <br> Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers </br>
+> <br> https://github.com/proroklab/agile-mapf </br>
+
 > <br> CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation </br>
 > <br> https://github.com/capgym/cap-x </br>
 
