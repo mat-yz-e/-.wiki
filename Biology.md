@@ -1,4 +1,7 @@
 
+> <br>  Feynman-Kac steering for controllable protein diffusion  </br>
+> <br> https://github.com/ErikHartman/FK-RFdiffusion </br>
+
 > <br> Co-designing sequence and structure of functional de novo
 enzymes with EnzyGen2 </br> 
 > <br> https://www.biorxiv.org/content/10.64898/2026.03.02.709205v2.full.pdf </br>
