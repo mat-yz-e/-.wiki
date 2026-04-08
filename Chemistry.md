@@ -1,4 +1,7 @@
 
+> <br> A New Paradigm for Computational Chemistry </br>
+> <br> https://arxiv.org/abs/2604.01360v1 </br>
+
 > <br> AmberTorchPB: A Unified Framework for Poisson–Boltzmann-Based Reaction Field Energy Calculation via Tensor Computation </br>
 > <br> https://pubs.acs.org/doi/full/10.1021/acs.jctc.6c00085 </br>
 
