@@ -1,4 +1,7 @@
 
+> <br> Fetnman - The open source AI research agent </br>
+> <br> https://github.com/getcompanion-ai/feynman </br>
+
 > <br> OpenHarness: Open Agent Harness </br>
 > <br> https://github.com/HKUDS/OpenHarness </br>
 
