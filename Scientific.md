@@ -1,4 +1,7 @@
 
+> <br> Claw4Science - The OpenClaw Ecosystem for Scientific Research </br>
+> <br> https://claw4science.org/ </br>
+
 > <br> LabClaw – Operating Layer for LabOS </br>
 > <br> https://github.com/wu-yc/LabClaw </br>
 
