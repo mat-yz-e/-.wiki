@@ -1,4 +1,7 @@
 
+> <br> Open-source AI coworker, with memory </br> 
+> <br> https://github.com/rowboatlabs/rowboat </br>
+
 > <br> AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs </br>
 > <br> https://brendanhogan.github.io/alphalab-paper/ </br>
 
