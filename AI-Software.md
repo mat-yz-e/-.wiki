@@ -1,4 +1,7 @@
 
+> <br> MemPalace - The highest-scoring AI memory system </br>
+> <br> https://github.com/milla-jovovich/mempalace </br>
+
 > <br> AgentOS - A portable open-source operating system for agents </br>
 > <br> https://github.com/rivet-dev/agent-os </br>
 
