@@ -1,4 +1,7 @@
 
+> <br> VOID: Video Object and Interaction Deletion </br>
+> <br> https://github.com/Netflix/void-model </br>
+
 > <br> Speed by Simplicity: A Single-Stream Architecture for Fast Audio-Video Generative Foundation Model </br>
 > <br> https://github.com/GAIR-NLP/daVinci-MagiHuman </br>
 
