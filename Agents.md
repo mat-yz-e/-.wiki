@@ -1,5 +1,8 @@
 
-> <br> Fetnman - The open source AI research agent </br>
+> <br> AlphaLab: Autonomous Multi-Agent Research Across Optimization Domains with Frontier LLMs </br>
+> <br> https://brendanhogan.github.io/alphalab-paper/ </br>
+
+> <br> Feynman - The open source AI research agent </br>
 > <br> https://github.com/getcompanion-ai/feynman </br>
 
 > <br> OpenHarness: Open Agent Harness </br>
