@@ -1,4 +1,7 @@
 
+> <br> OpenCap Monocular </br>
+> <br> https://github.com/utahmobl/opencap-monocular </br>
+
 > <br> Efficient Universal Perception Encoder </br>
 > <br> https://github.com/facebookresearch/eupe </br>
 
