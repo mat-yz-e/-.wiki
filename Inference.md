@@ -1,4 +1,7 @@
 
+> <br> TriAttention: Efficient Long Reasoning with Trigonometric KV Compression </br>
+> <br> https://weianmao.github.io/tri-attention-project-page/ </br>
+
 > <br>  Modalities, a PyTorch-native framework for distributed and reproducible foundation model training </br>
 > <br> https://github.com/Modalities/modalities </br>
 
