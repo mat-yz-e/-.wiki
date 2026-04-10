@@ -1,4 +1,7 @@
 
+> <br> FastVideo is a unified post-training and real-time inference framework for accelerated video generation </br>
+> <br> https://github.com/hao-ai-lab/FastVideo </br>
+
 > <br> VOID: Video Object and Interaction Deletion </br>
 > <br> https://github.com/Netflix/void-model </br>
 
