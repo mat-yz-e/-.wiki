@@ -1,4 +1,7 @@
 
+> <br> Reinforcement Learning from Human Feedback </br>
+> <br> https://arxiv.org/abs/2504.12501 </br>
+
 > <br> Optimizers and ODEs </br>
 > <br> https://jiha-kim.github.io/posts/optimizers-and-odes/ </br>
 
