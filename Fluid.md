@@ -1,4 +1,7 @@
 
+> <br> VIVALDy: A Hybrid Generative Reduced-Order Model for Turbulent Flows, Applied to Vortex-Induced Vibrations </br>
+> <br> https://arxiv.org/abs/2509.24965 </br>
+
 > <br> Walrus: A Cross-domain Foundation Model for Continuum Dynamics </br>
 > <br> https://github.com/PolymathicAI/walrus </br>
 
