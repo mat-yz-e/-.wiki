@@ -1,4 +1,7 @@
 
+> <br> The Illusion of Stochasticity in LLMs </br>
+> <br> https://arxiv.org/abs/2604.06543 </br>
+
 > <br> nvidia/Gemma-4-31B-IT-NVFP4 </br>
 > <br> https://huggingface.co/nvidia/Gemma-4-31B-IT-NVFP4 </br>
 
