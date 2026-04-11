@@ -1,4 +1,7 @@
 
+> <br>  Multimodal Embedding & Reranker Models with Sentence Transformers  </br>
+> <br> https://huggingface.co/blog/multimodal-sentence-transformers </br>
+
 > <br> LongCat-Next, a native multimodal model that processes text, vision, and audio under a single autoregressive objective  </br>
 > <br> https://github.com/meituan-longcat/LongCat-Next </br>
 
