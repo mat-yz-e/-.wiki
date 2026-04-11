@@ -1,4 +1,7 @@
 
+> <br> How Does Machine Learning Manage Complexity? </br>
+> <br> https://arxiv.org/abs/2604.07233 </br>
+
 > <br>  A periodic table for machine learning  </br>
 > <br> https://www.microsoft.com/en-us/research/articles/a-periodic-table-for-machine-learning/  </br>
 
