@@ -1,4 +1,7 @@
 
+> <br> The Information Geometry of Softmax: Probing and Steering </br>
+> <br> https://arxiv.org/abs/2602.15293 </br>
+
 > <br> k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS </br>
 > <br> https://openreview.net/forum?id=4Y5kxbH2fI#discussion </br>
 
