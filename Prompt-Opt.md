@@ -1,4 +1,6 @@
 
+> <br> caveman - why use many token when few do trick </br>
+> <br> https://github.com/JuliusBrussee/caveman </br>
 
 > <br> Prompting best practices - Claude </br>
 > <br> https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-4-best-practices#long-horizon-reasoning-and-state-tracking </br> 
