@@ -1,4 +1,7 @@
 
+> <br> dots.ocr - Multilingual Document Layout Parsing in a Single Vision-Language Model  </br>
+> <br> https://github.com/rednote-hilab/dots.ocr </br>
+
 > <br> NuMarkdown-8B-Thinking is the first reasoning OCR VLM </br>
 > <br> https://huggingface.co/numind/NuMarkdown-8B-Thinking </br>
 
