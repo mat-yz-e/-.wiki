@@ -1,4 +1,7 @@
 
+> <br> Stereochemistry-Aware Generation of Molecular Transition States  </br>
+> <br> https://github.com/isayevlab/RitS </br>
+
 > <br> A New Paradigm for Computational Chemistry </br>
 > <br> https://arxiv.org/abs/2604.01360v1 </br>
 
