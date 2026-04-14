@@ -1,4 +1,7 @@
 
+> <br> Refine high-quality datasets and visual AI models </br>
+> <br> https://github.com/voxel51/fiftyone </br>
+
 > <br> OpenCap Monocular </br>
 > <br> https://github.com/utahmobl/opencap-monocular </br>
 
