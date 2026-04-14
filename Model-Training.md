@@ -1,4 +1,7 @@
 
+> <br> Fine-Tuning Liquid's LFM2.5: Accurate Tool Calling at 350M Parameters  </br>
+> <br> https://www.distillabs.ai/blog/fine-tuning-liquids-lfm25-accurate-tool-calling-at-350m-parameters/ </br>
+
 > <br> Simple & Scalable Pretraining for Neural Architecture Research </br>
 > <br> https://github.com/microsoft/ArchScale </br>
 
