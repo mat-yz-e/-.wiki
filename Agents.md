@@ -1,4 +1,7 @@
 
+> <br> Open Multi-Agent Interactive Classroom </br>
+> <br> https://github.com/THU-MAIC/OpenMAIC </br>
+
 > <br> Open-source AI coworker, with memory </br> 
 > <br> https://github.com/rowboatlabs/rowboat </br>
 
