@@ -1,4 +1,7 @@
 
+> <br> SWE-bench </br>
+> <br> https://www.vals.ai/benchmarks/swebench </br>
+
 > <br> MIRAGE: The Illusion of Visual Understanding </br>
 > <br> https://arxiv.org/abs/2603.21687 </br>
 
