@@ -1,4 +1,7 @@
 
+> <br> A Mechanistic Analysis of Looped Reasoning Language Models </br>
+> <br> https://arxiv.org/abs/2604.11791 </br>
+
 > <br> The Spike, the Sparse and the Sink: Anatomy of Massive Activations and Attention Sinks </br>
 > <br> https://arxiv.org/abs/2603.05498 </br>
 
