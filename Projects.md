@@ -1,4 +1,7 @@
 
+> <br> Parking Vehicle Trajectory Planning with Physics-Informed Neural Networks </br>
+> <br> https://github.com/huyuu/parkingByPINN </br>
+
 > <br>  Free Motion Capture for Everyone </br>
 > <br> https://github.com/freemocap/freemocap </br>
 
