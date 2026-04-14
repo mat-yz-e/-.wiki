@@ -1,4 +1,7 @@
 
+> <br> Hierarchical Planning with Latent World Models </br>
+> <br> https://arxiv.org/abs/2604.03208 </br>
+
 > <br>  Unified Codebase for Advanced World Models </br>
 > <br> https://github.com/OpenDCAI/OpenWorldLib </br>
 
