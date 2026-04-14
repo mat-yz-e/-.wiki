@@ -1,4 +1,7 @@
 
+> <br> The fastest and the most accurate file search toolkit for AI agents </br>
+> <br> https://github.com/dmtrKovalenko/fff.nvim </br>
+
 > <br>  Super fast clustering for high-dimensional vectors </br>
 > <br> https://github.com/cwida/SuperKMeans </br>
 
