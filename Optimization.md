@@ -1,3 +1,7 @@
+
+> <br> Nonconvex, Nonsmooth Optimizer </br>
+> <br> https://frankecurtis.github.io/NonOpt/ </br>
+
 > <br>  Evolution Strategies at the Hyperscale  </br>
 > <br> https://eshyperscale.github.io/ </br>
 
