@@ -1,4 +1,7 @@
 
+> <br>  FlashInfer: Kernel Library for LLM Serving  </br>
+> <br>  https://github.com/flashinfer-ai/flashinfer </br>
+
 > <br> TriAttention: Efficient Long Reasoning with Trigonometric KV Compression </br>
 > <br> https://weianmao.github.io/tri-attention-project-page/ </br>
 
