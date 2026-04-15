@@ -1,4 +1,8 @@
 
+> <br> https://arxiv.org/abs/2510.06122 </br>
+> <br> PolyGraph Discrepancy: a classifier-based metric for graph generation </br>
+
+
 > <br> J-NLR is a Python library for non-linear reconciliation, learning, and geometric analysis on constraint manifolds </br> 
 > <br> https://github.com/supsi-dacd-isaac/JNLR </br>
 
