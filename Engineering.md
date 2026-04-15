@@ -1,4 +1,7 @@
 
+> <br> InCoder-32B: Industrial Code Foundation Model </br>
+> <br> https://github.com/CSJianYang/Industrial-Coder </br>
+
 > <br> AI for Industry Challenge Toolkit </br>
 > <br> https://github.com/intrinsic-dev/aic </br>
 
