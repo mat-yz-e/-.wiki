@@ -1,4 +1,7 @@
 
+> <br> Geometric Neural Operators </br>
+> <br> https://github.com/atzberg/geo_neural_op </br>
+
 > <br> Fourier Neural Operators Explained: A Practical Perspective </br>
 > <br> https://arxiv.org/abs/2512.01421 </br>
 
