@@ -1,4 +1,7 @@
 
+> <br>  Generate code from the terminal!  </br>
+> <br> https://github.com/CodebuffAI/codebuff </br>
+
 > <br> Agent Reach - Give your AI Agent one-click access to the entire internet </br>
 > <br> https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md </br>
 
