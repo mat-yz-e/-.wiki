@@ -1,5 +1,6 @@
 
-
+> <br> A Unified Definition of Hallucination, Or: It's the World Model, Stupid </br>
+> <br> https://arxiv.org/abs/2512.21577v1 </br>
 
 > <br>  AI Security Scanner - Test your AI systems for prompt injection and extraction vulnerabilities 
 > <br> https://github.com/ZeroLeaks/zeroleaks </br>
