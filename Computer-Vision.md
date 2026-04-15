@@ -1,4 +1,7 @@
 
+> <br> Information-Driven Design of Imaging Systems </br>
+> <br> https://bair.berkeley.edu/blog/2026/01/10/information-driven-imaging/ </br>
+
 > <br> Refine high-quality datasets and visual AI models </br>
 > <br> https://github.com/voxel51/fiftyone </br>
 
