@@ -1,4 +1,7 @@
 
+> <br> Omnilingual MT: Machine Translation for 1,600 Languages </br>
+> <br> https://ai.meta.com/research/publications/omnilingual-mt-machine-translation-for-1600-languages/ </br>
+
 > <br>  SauerkrautLM-Translator-LFM2.5-1.2B </br>
 > <br> https://huggingface.co/VAGOsolutions/SauerkrautLM-Translator-LFM2.5-1.2B </br>
 
