@@ -1,4 +1,7 @@
 
+> <br> On the Ability of Transformers to Verify Plans </br>
+> <br> https://arxiv.org/abs/2603.19954 </br>
+
 > <br> A Mechanistic Analysis of Looped Reasoning Language Models </br>
 > <br> https://arxiv.org/abs/2604.11791 </br>
 
