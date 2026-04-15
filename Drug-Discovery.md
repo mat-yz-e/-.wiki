@@ -1,3 +1,6 @@
 
+> <br> Learning the Shape of Evolutionary Landscapes: Geometric Deep Learning Reveals Hidden Structure in Phenotype-to-Fitness Maps </br>
+> <br> https://journals.aps.org/prxlife/abstract/10.1103/zyj4-qt72 </br>
+
 > <br> An open-source screening platform accelerates discovery of drug combinations </br>
 > <br> https://www.nature.com/articles/s41467-025-66223-8 </br>
