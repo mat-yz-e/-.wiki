@@ -1,4 +1,7 @@
 
+> <br> Interleaved Head Attention </br>
+> <br> https://arxiv.org/abs/2602.21371 </br>
+
 > <br> On the Ability of Transformers to Verify Plans </br>
 > <br> https://arxiv.org/abs/2603.19954 </br>
 
