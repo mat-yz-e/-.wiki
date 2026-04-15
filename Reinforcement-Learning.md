@@ -1,4 +1,7 @@
 
+> <br> Stable Deep Reinforcement Learning via Isotropic Gaussian Representations </br>
+> <br> https://arxiv.org/abs/2602.19373 </br>
+
 > <br> Understanding and Improving Hyperbolic Deep Reinforcement Learning </br>
 > <br> https://github.com/Probabilistic-and-Interactive-ML/hyper-rl </br>
 
