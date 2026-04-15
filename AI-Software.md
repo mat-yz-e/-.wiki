@@ -1,4 +1,7 @@
 
+> <br>  AI-first knowledge base and startup OS  </br>
+> <br> https://github.com/hilash/cabinet </br>
+
 > <br>  Generate code from the terminal!  </br>
 > <br> https://github.com/CodebuffAI/codebuff </br>
 
