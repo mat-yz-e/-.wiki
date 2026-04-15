@@ -1,4 +1,7 @@
 
+> <br> DRIFT-Net: A Spectral--Coupled Neural Operator for PDEs Learning </br>
+> <br> https://github.com/cruiseresearchgroup/DRIFT-Net </br>
+
 > <br> Geometric Neural Operators </br>
 > <br> https://github.com/atzberg/geo_neural_op </br>
 
