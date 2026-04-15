@@ -1,4 +1,7 @@
 
+> <br> WebGPU-accelerated Mixture of Experts </br>
+> <br> https://huggingface.co/spaces/LiquidAI/LFM2-MoE-WebGPU </br>
+
 > <br>  How to Run Transformer Models Without Python (encoderfile Demo)  </br>
 > <br> https://www.youtube.com/watch?v=3rzr4zWsk0I </br>
 
