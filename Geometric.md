@@ -1,4 +1,7 @@
 
+> <br> J-NLR is a Python library for non-linear reconciliation, learning, and geometric analysis on constraint manifolds </br> 
+> <br> https://github.com/supsi-dacd-isaac/JNLR </br>
+
 > <br> The Information Geometry of Softmax: Probing and Steering </br>
 > <br> https://arxiv.org/abs/2602.15293 </br>
 
