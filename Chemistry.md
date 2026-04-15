@@ -1,4 +1,7 @@
 
+> <br> Scikit-learn compatible library for molecular fingerprints and chemoinformatics  </br>
+> <br> https://github.com/MLCIL/scikit-fingerprints </br>
+
 > <br> Stereochemistry-Aware Generation of Molecular Transition States  </br>
 > <br> https://github.com/isayevlab/RitS </br>
 
