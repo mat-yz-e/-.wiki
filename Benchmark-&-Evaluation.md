@@ -1,4 +1,7 @@
 
+> <br> Can Models Begin to Participate in the Loops That Drive Scientific and Engineering Progress? </br>
+> <br> https://autolab.moe/blog#case-study-autolab-in-action </br>
+
 > <br> SWE-bench </br>
 > <br> https://www.vals.ai/benchmarks/swebench </br>
 
