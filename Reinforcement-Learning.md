@@ -1,4 +1,10 @@
 
+> <br> FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control  </br>
+> <br> https://github.com/Holiday-Robot/FlashSAC </br>
+
+> <br> Delightful Policy Gradient  </br>
+> <br> https://arxiv.org/abs/2603.14608v1 </br>
+
 > <br> Learning Smooth Time-Varying Linear Policies with an Action Jacobian Penalty </br>
 > <br> https://arxiv.org/abs/2602.18312 </br>
 
