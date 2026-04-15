@@ -1,4 +1,7 @@
 
+> <br> Automating Molecular Dynamics </br>
+> <br> https://github.com/seonghyun26/amd </br>
+
 > <br> Generative molecular dynamics </br>
 > <br> https://www.sciencedirect.com/science/article/pii/S0959440X25002313 </br>
 
