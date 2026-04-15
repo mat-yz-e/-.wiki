@@ -1,4 +1,7 @@
 
+> <br>  BioReason-Pro: Advancing Protein Function Prediction with Multimodal Biological Reasoning  </br>
+> <br> https://github.com/bowang-lab/BioReason-Pro </br>
+
 > <br>  Feynman-Kac steering for controllable protein diffusion  </br>
 > <br> https://github.com/ErikHartman/FK-RFdiffusion </br>
 
