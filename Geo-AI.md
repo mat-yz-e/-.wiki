@@ -1,4 +1,7 @@
 
+> <br> Mapping the modern world: How S2Vec learns the language of our cities </br>
+> <br> https://research.google/blog/mapping-the-modern-world-how-s2vec-learns-the-language-of-our-cities/ </br>
+
 > <br> segment-geospatial </br>
 > <br> https://github.com/opengeos/segment-geospatial </br>
 
