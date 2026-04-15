@@ -1,4 +1,7 @@
 
+> <br> Suiren-1.0 Technical Report: A Family of Molecular Foundation Models </br>
+> <br> https://arxiv.org/abs/2603.21942 </br>
+
 > <br> Scikit-learn compatible library for molecular fingerprints and chemoinformatics  </br>
 > <br> https://github.com/MLCIL/scikit-fingerprints </br>
 
