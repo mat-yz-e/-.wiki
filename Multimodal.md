@@ -1,4 +1,7 @@
 
+> <br> MIRAGE: The Illusion of Visual Understanding </br>
+> <br> https://arxiv.org/abs/2603.21687 </br>
+
 > <br>  Multimodal Embedding & Reranker Models with Sentence Transformers  </br>
 > <br> https://huggingface.co/blog/multimodal-sentence-transformers </br>
 
