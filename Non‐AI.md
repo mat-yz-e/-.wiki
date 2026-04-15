@@ -1,4 +1,7 @@
 
+> <br> OpenTelemetry Demo </br>
+> <br> https://github.com/open-telemetry/opentelemetry-demo </br> 
+
 > <br> Parameter Estimation for a Li-ion Battery Cell </br>
 > <br> https://pinetreelabs.github.io/archimedes/blog/2026/battery_sysid/battery_sysid.html </br>
 
