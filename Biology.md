@@ -1,4 +1,7 @@
 
+> <br> Teaching AI to Invent Enzymes Nature Never Imagined </br>
+> <br> https://disco-design.github.io/ </br>
+
 > <br>  BioReason-Pro: Advancing Protein Function Prediction with Multimodal Biological Reasoning  </br>
 > <br> https://github.com/bowang-lab/BioReason-Pro </br>
 
