@@ -1,4 +1,7 @@
 
+> <br> Parameter Estimation for a Li-ion Battery Cell </br>
+> <br> https://pinetreelabs.github.io/archimedes/blog/2026/battery_sysid/battery_sysid.html </br>
+
 > <br> Browser-based visual editor for building WebGL, WebGPU, WebXR apps  </br>
 > <br> https://github.com/playcanvas/editor </br>
 
