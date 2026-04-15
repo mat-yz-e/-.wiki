@@ -1,4 +1,8 @@
 
+
+> <br>  Fully autonomous AI Agents system capable of performing complex penetration testing tasks  </br>
+> <br> https://github.com/vxcontrol/pentagi </br>
+
 > <br> Agents of Chaos </br>
 > <br> https://agentsofchaos.baulab.info/ </br>
 
