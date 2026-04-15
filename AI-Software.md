@@ -1,4 +1,7 @@
 
+> <br> The open-source managed agents platform </br>
+> <br> https://github.com/multica-ai/multica </br>
+
 > <br>  AI-first knowledge base and startup OS  </br>
 > <br> https://github.com/hilash/cabinet </br>
 
