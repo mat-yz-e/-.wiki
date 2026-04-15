@@ -1,4 +1,7 @@
 
+> <br> Learning Smooth Time-Varying Linear Policies with an Action Jacobian Penalty </br>
+> <br> https://arxiv.org/abs/2602.18312 </br>
+
 > <br> Stable Deep Reinforcement Learning via Isotropic Gaussian Representations </br>
 > <br> https://arxiv.org/abs/2602.19373 </br>
 
