@@ -1,4 +1,7 @@
 
+> <br> Curvature-Aware Optimization for High-Accuracy Physics-Informed Neural Networks </br>
+> <br> https://arxiv.org/abs/2604.05230v1 </br>
+
 > <br> ChatGPT Spits Out Surprising Insight in Particle Physics </br>
 > <br> https://www.ias.edu/news/chatgpt-spits-out-surprising-insight-particle-physics </br>
 
