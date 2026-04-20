@@ -1,4 +1,7 @@
 
+> <br> AI-powered job search system </br>
+> <br> https://github.com/santifer/career-ops </br>
+
 > <br> The fastest and the most accurate file search toolkit for AI agents </br>
 > <br> https://github.com/dmtrKovalenko/fff.nvim </br>
 
