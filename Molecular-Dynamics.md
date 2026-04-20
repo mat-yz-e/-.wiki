@@ -1,4 +1,7 @@
 
+> <br> Transferable generative models bridge femtosecond to nanosecond time-step molecular dynamics </br>
+> <br> https://www.science.org/doi/full/10.1126/sciadv.aed2333 </br>
+
 > <br> Automating Molecular Dynamics </br>
 > <br> https://github.com/seonghyun26/amd </br>
 
