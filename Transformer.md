@@ -1,4 +1,7 @@
 
+> <br> NRGPT: An Energy-based Alternative for GPT </br>
+> <br> https://arxiv.org/abs/2512.16762 </br>
+
 > <br> Interleaved Head Attention </br>
 > <br> https://arxiv.org/abs/2602.21371 </br>
 
