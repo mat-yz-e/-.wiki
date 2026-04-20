@@ -1,4 +1,7 @@
 
+> <br> Robotic World Model Lite </br>
+> <br> https://github.com/leggedrobotics/robotic_world_model_lite </br>
+
 > <br> Hierarchical Planning with Latent World Models </br>
 > <br> https://arxiv.org/abs/2604.03208 </br>
 
