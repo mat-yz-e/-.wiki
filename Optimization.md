@@ -1,4 +1,7 @@
 
+> <br> Differentiating through optimization with the IFT </br>
+> <br> https://justintchiu.com/blog/ift/ </br>
+
 > <br> Nonconvex, Nonsmooth Optimizer </br>
 > <br> https://frankecurtis.github.io/NonOpt/ </br>
 
