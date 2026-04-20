@@ -1,4 +1,7 @@
 
+> <br> Active Statistical Inference </br>
+> <br> https://arxiv.org/pdf/2403.03208 </br>
+
 > <br> How Does Machine Learning Manage Complexity? </br>
 > <br> https://arxiv.org/abs/2604.07233 </br>
 
