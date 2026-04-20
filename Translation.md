@@ -1,4 +1,7 @@
 
+> <br> Advanced real-time screen translator for games </br>
+> <br> https://github.com/ramjke/Translumo </br>
+
 > <br> Omnilingual MT: Machine Translation for 1,600 Languages </br>
 > <br> https://ai.meta.com/research/publications/omnilingual-mt-machine-translation-for-1600-languages/ </br>
 
