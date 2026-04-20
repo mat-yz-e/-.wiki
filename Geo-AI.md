@@ -1,4 +1,8 @@
 
+> <br> Compressing Earth Embeddings, pt. 2 – TerraBit </br>
+
+> <br> https://geospatialml.com/posts/terrabit/ </br>
+
 > <br>  AI-powered urban intelligence — talk to global geospatial data  </br>
 > <br> https://github.com/walkthru-earth/ai </br>
 
