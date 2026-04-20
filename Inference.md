@@ -1,4 +1,7 @@
 
+> <br> HiSparse: Turbocharging Sparse Attention with Hierarchical Memory </br>
+> <br> https://www.lmsys.org/blog/2026-04-10-sglang-hisparse/ </br>
+
 > <br> DFlash: Block Diffusion for Flash Speculative Decoding </br> 
 > <br> https://github.com/z-lab/dflash </br>
 
