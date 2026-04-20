@@ -1,7 +1,10 @@
 
-> <br> https://arxiv.org/abs/2510.06122 </br>
-> <br> PolyGraph Discrepancy: a classifier-based metric for graph generation </br>
+> <br> Euclidean Fast Attention -- Machine Learning Global Atomic Representations at Linear Cost </br>
+> <br> https://arxiv.org/abs/2412.08541 </br>
 
+
+> <br> PolyGraph Discrepancy: a classifier-based metric for graph generation </br>
+> <br> https://arxiv.org/abs/2510.06122 </br>
 
 > <br> J-NLR is a Python library for non-linear reconciliation, learning, and geometric analysis on constraint manifolds </br> 
 > <br> https://github.com/supsi-dacd-isaac/JNLR </br>
