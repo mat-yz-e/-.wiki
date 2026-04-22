@@ -1,4 +1,7 @@
 
+> <br> Pay Attention to Attention Distribution: A New Local Lipschitz Bound for Transformers </br>
+> <br> https://arxiv.org/abs/2507.07814 </br>
+
 > <br> NRGPT: An Energy-based Alternative for GPT </br>
 > <br> https://arxiv.org/abs/2512.16762 </br>
 
