@@ -1,4 +1,7 @@
 
+> <br> An Intuitive Introduction to Flow-Based Language Generation </br>
+> <br> https://flow-based-llms.github.io/ </br>
+
 > <br> Reinforcement Learning from Human Feedback </br>
 > <br> https://arxiv.org/abs/2504.12501 </br>
 
