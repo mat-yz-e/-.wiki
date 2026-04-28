@@ -1,4 +1,7 @@
 
+> <br> The Recurrent Transformer: Greater Effective Depth and Efficient Decoding </br> 
+> <br> https://arxiv.org/abs/2604.21215 </br>
+
 > <br> Pay Attention to Attention Distribution: A New Local Lipschitz Bound for Transformers </br>
 > <br> https://arxiv.org/abs/2507.07814 </br>
 
