@@ -1,4 +1,7 @@
 
+> <br> Hugging Science </br>
+> <br> https://huggingscience.co </br>
+
 > <br> Claw4Science - The OpenClaw Ecosystem for Scientific Research </br>
 > <br> https://claw4science.org/ </br>
 
