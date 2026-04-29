@@ -1,4 +1,7 @@
 
+> <br> Pi Monorepo </br>
+> <br> https://github.com/badlogic/pi-mono </br>
+
 > <br> Open Multi-Agent Interactive Classroom </br>
 > <br> https://github.com/THU-MAIC/OpenMAIC </br>
 
