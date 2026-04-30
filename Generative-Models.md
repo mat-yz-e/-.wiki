@@ -1,4 +1,7 @@
 
+> <br> TUNA-2: Pixel Embeddings Beat Vision Encoders for Unified Understanding and Generation </br>
+> <br> https://github.com/facebookresearch/tuna-2 </br>
+
 > <br> Self-Flow: Self-Supervised Flow Matching for Scalable Multi-Modal Synthesis </br>
 > <br> https://github.com/black-forest-labs/Self-Flow </br>
 
