@@ -34,6 +34,7 @@
 
 > <br> Atomic Chat - TurboQuant </br>
 > <br> https://github.com/AtomicBot-ai/Atomic-Chat </br>
+> <br> Dependencies:  Tauri, Scalar </br>
 
 > <br> Druids is a batteries-included library to coordinate and deploy coding agents across machines </br>
 > <br> https://github.com/fulcrumresearch/druids </br>
