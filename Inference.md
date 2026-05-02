@@ -1,4 +1,7 @@
 
+> <br> Lucebox optimization hub: hand-tuned LLM inference, built for specific consumer hardware </br>
+> <br> https://github.com/Luce-Org/lucebox-hub </br>
+
 > <br> HiSparse: Turbocharging Sparse Attention with Hierarchical Memory </br>
 > <br> https://www.lmsys.org/blog/2026-04-10-sglang-hisparse/ </br>
 
