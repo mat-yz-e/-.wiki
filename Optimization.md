@@ -1,4 +1,7 @@
 
+> <br> Understanding Optimization in Deep Learning with Central Flows </br>
+> <br> https://arxiv.org/abs/2410.24206 </br>
+
 > <br> Differentiating through optimization with the IFT </br>
 > <br> https://justintchiu.com/blog/ift/ </br>
 
