@@ -1,4 +1,7 @@
 
+> <br> Trillion-atom molecular dynamics simulations with ab initio accuracy </br>
+> <br> https://arxiv.org/pdf/2604.24816 </br>
+
 > <br> Transferable generative models bridge femtosecond to nanosecond time-step molecular dynamics </br>
 > <br> https://www.science.org/doi/full/10.1126/sciadv.aed2333 </br>
 
