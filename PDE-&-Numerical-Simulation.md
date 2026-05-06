@@ -1,4 +1,7 @@
 
+> <br> Mollifier Layers: Enabling Efficient High-Order Derivatives in Inverse PDE Learning </br>
+> <br> https://arxiv.org/abs/2505.11682 </br>
+
 > <br> DRIFT-Net: A Spectral--Coupled Neural Operator for PDEs Learning </br>
 > <br> https://github.com/cruiseresearchgroup/DRIFT-Net </br>
 
