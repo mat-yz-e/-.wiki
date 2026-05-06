@@ -1,4 +1,7 @@
 
+> <br> Language Model Evaluation Harness </br>
+> <br> https://github.com/EleutherAI/lm-evaluation-harness </br>
+
 > <br> Can Models Begin to Participate in the Loops That Drive Scientific and Engineering Progress? </br>
 > <br> https://autolab.moe/blog#case-study-autolab-in-action </br>
 
