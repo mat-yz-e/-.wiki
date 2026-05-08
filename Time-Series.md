@@ -1,4 +1,7 @@
 
+> <br> SDFlow: Similarity-Driven Flow Matching for Time Series Generation </br>
+> <br> https://arxiv.org/abs/2605.05736 </br>
+
 > <br> FlowState is the first time-scale adjustable Time Series Foundation Model </br>
 > <br> https://huggingface.co/ibm-research/flowstate </br>
 
