@@ -1,4 +1,7 @@
 
+> <br> Hy-MT1.5-1.8B-1.25bit </br>
+> <br> https://huggingface.co/AngelSlim/Hy-MT1.5-1.8B-1.25bit </br>
+
 > <br> Advanced real-time screen translator for games </br>
 > <br> https://github.com/ramjke/Translumo </br>
 
