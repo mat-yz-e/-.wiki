@@ -1,4 +1,7 @@
 
+> <br> Representational Curvature Modulates Behavioral Uncertainty in Large Language Models </br>
+> <br> https://arxiv.org/abs/2604.23985v1 </br>
+
 > <br> Euclidean Fast Attention -- Machine Learning Global Atomic Representations at Linear Cost </br>
 > <br> https://arxiv.org/abs/2412.08541 </br>
 
