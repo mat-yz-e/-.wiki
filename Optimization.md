@@ -1,4 +1,7 @@
 
+> <br> Zeroth-Order Optimization at the Edge of Stability </br>
+> <br> https://arxiv.org/abs/2604.14669 </br>
+
 > <br> Understanding Optimization in Deep Learning with Central Flows </br>
 > <br> https://arxiv.org/abs/2410.24206 </br>
 
