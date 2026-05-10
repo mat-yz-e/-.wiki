@@ -1,4 +1,7 @@
 
+> <br> The Neural Geometry Series </br>
+> <br> https://www.goodfire.ai/research/neural-geometry# </br>
+
 > <br> Neuronpedia is an opensource interpretability platform </br>
 > <br> https://www.neuronpedia.org/ </br>
 
