@@ -1,4 +1,7 @@
 
+> <br> Transformers, LLMs, and the MechInterp Toolbox </br>
+> <br> https://github.com/ari-holtzman/llms-and-mechinterp </br>
+
 > <br> The Neural Geometry Series </br>
 > <br> https://www.goodfire.ai/research/neural-geometry# </br>
 
