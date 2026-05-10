@@ -1,4 +1,7 @@
 
+> <br> Neuronpedia is an opensource interpretability platform </br>
+> <br> https://www.neuronpedia.org/ </br>
+
 > <br> NNSight - Interpret and manipulate the internals of deep learning models </br>
 > <br> https://github.com/ndif-team/nnsight </br>
 
