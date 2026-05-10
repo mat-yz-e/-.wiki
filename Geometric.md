@@ -1,4 +1,7 @@
 
+> <br> The Origins of Representation Manifolds in Large Language Models </br>
+> <br> https://arxiv.org/abs/2505.18235 </br>
+
 > <br> Representational Curvature Modulates Behavioral Uncertainty in Large Language Models </br>
 > <br> https://arxiv.org/abs/2604.23985v1 </br>
 
