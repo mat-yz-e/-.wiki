@@ -1,4 +1,7 @@
 
+> <br> Generative Modeling with Flux Matching </br>
+> <br> https://arxiv.org/abs/2605.07319v1 </br>
+
 > <br> TUNA-2: Pixel Embeddings Beat Vision Encoders for Unified Understanding and Generation </br>
 > <br> https://github.com/facebookresearch/tuna-2 </br>
 
