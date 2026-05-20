@@ -1,4 +1,7 @@
 
+> <br> Always Learning, Always Mixing: Efficient and Simple Data Mixing All The Time </br>
+> <br> https://arxiv.org/abs/2605.15220 </br>
+
 > <br> Chroma Context-1 Data Generation </br>
 > <br> https://github.com/chroma-core/context-1-data-gen </br>
 
