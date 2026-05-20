@@ -1,4 +1,7 @@
 
+> <br> Marlin: a tiny VLM to extract structured information from videos </br>
+> <br> https://huggingface.co/NemoStation/Marlin-2B </br>
+
 > <br> BabyVision: Visual Reasoning Beyond Language </br>
 > <br> https://huggingface.co/papers/2601.06521 </br>
 
