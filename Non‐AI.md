@@ -1,4 +1,7 @@
 
+> <br> Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases </br>
+> <br> https://github.com/iamgio/quarkdown </br>
+
 > <br> https://darsihmad.org/our-projects/ </br>
 
 > <br> OpenTelemetry Demo </br>
