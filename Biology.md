@@ -1,4 +1,7 @@
 
+> <br> The fastest open-source foundation model for DNA </br>
+> <br> https://huggingface.co/spaces/HuggingFaceBio/carbon-demo </br>
+
 > <br>  Mechanisms of AI Protein Folding in ESMFold  </br>
 > <br> https://folding.baulab.info/ </br>
 
