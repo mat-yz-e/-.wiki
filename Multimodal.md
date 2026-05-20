@@ -1,4 +1,7 @@
 
+> <br> A 3B-active-parameter native unified multimodal model for image and video understanding, generation, and editing </br>
+> <br> https://github.com/bytedance/Lance </br>
+
 > <br> MEG-XL is a pre-trained model for non-invasive electrophysiological brain signals </br>
 > <br> https://github.com/neural-processing-lab/MEG-XL </br>
 
