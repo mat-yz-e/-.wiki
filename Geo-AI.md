@@ -1,6 +1,8 @@
 
-> <br> Compressing Earth Embeddings, pt. 2 – TerraBit </br>
+> <br> OlmoEarth models are a flexible, multi-modal, spatio-temporal family of foundation models for Earth Observations </br>
+> <br> https://github.com/allenai/olmoearth_pretrain </br>
 
+> <br> Compressing Earth Embeddings, pt. 2 – TerraBit </br>
 > <br> https://geospatialml.com/posts/terrabit/ </br>
 
 > <br>  AI-powered urban intelligence — talk to global geospatial data  </br>
