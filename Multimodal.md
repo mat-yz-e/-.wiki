@@ -1,4 +1,7 @@
 
+> <br> MEG-XL is a pre-trained model for non-invasive electrophysiological brain signals </br>
+> <br> https://github.com/neural-processing-lab/MEG-XL </br>
+
 > <br> MIRAGE: The Illusion of Visual Understanding </br>
 > <br> https://arxiv.org/abs/2603.21687 </br>
 
