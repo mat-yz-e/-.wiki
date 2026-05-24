@@ -1,4 +1,8 @@
 
+
+> <br> Structured Wikipedia  </br>
+> <br> https://huggingface.co/datasets/wikimedia/structured-wikipedia </br>
+
 > <br> Always Learning, Always Mixing: Efficient and Simple Data Mixing All The Time </br>
 > <br> https://arxiv.org/abs/2605.15220 </br>
 
