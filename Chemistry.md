@@ -1,4 +1,7 @@
 
+> <br> A knowledge graph framework for digital twins of chemical processes </br>
+> <br> https://www.nature.com/articles/s44286-026-00392-1 </br>
+
 > <br> Suiren-1.0 Technical Report: A Family of Molecular Foundation Models </br>
 > <br> https://arxiv.org/abs/2603.21942 </br>
 
