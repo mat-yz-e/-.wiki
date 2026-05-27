@@ -1,4 +1,7 @@
 
+> <br> Nexus : An Agentic Framework for Time Series Forecasting </br>
+> <br> https://arxiv.org/abs/2605.14389 </br>
+
 > <br> SDFlow: Similarity-Driven Flow Matching for Time Series Generation </br>
 > <br> https://arxiv.org/abs/2605.05736 </br>
 
