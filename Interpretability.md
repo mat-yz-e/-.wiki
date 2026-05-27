@@ -1,4 +1,7 @@
 
+> <br>  Parameter Decomposition  </br>
+> <br> https://github.com/goodfire-ai/param-decomp </br>
+
 > <br> Transformers, LLMs, and the MechInterp Toolbox </br>
 > <br> https://github.com/ari-holtzman/llms-and-mechinterp </br>
 
