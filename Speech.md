@@ -1,4 +1,7 @@
 
+> <br> WavFlow: Audio Generation in Waveform Space </br>
+> <br> https://github.com/facebookresearch/wavflow </br>
+
 > <br> VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning </br>
 > <br> https://github.com/OpenBMB/VoxCPM/ </br>
 
