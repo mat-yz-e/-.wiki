@@ -1,4 +1,7 @@
 
+> <br> Hands-On Modern Reinforcement Learning </br>
+> <br> https://github.com/walkinglabs/hands-on-modern-rl </br>
+
 > <br> FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control  </br>
 > <br> https://github.com/Holiday-Robot/FlashSAC </br>
 
