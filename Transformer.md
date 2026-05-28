@@ -1,4 +1,7 @@
 
+> <br> LT2: Linear-Time Looped Transformers </br>
+> <br> https://charlesdddd.github.io/lt2/ </br>
+
 > <br> The Recurrent Transformer: Greater Effective Depth and Efficient Decoding </br> 
 > <br> https://arxiv.org/abs/2604.21215 </br>
 
