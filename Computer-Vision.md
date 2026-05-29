@@ -1,4 +1,7 @@
 
+> <br> LocateAnything </br>
+> <br> https://research.nvidia.com/labs/lpr/locate-anything/ </br>
+
 > <br> Information-Driven Design of Imaging Systems </br>
 > <br> https://bair.berkeley.edu/blog/2026/01/10/information-driven-imaging/ </br>
 
