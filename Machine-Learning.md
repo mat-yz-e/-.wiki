@@ -1,4 +1,7 @@
 
+> <br>  Fast and memory-efficient classical machine learning operators  </br>
+> <br> https://github.com/FlashML-org/flashlib </br>
+
 > <br> Active Statistical Inference </br>
 > <br> https://arxiv.org/pdf/2403.03208 </br>
 
