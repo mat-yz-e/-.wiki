@@ -1,4 +1,7 @@
 
+> <br> Skills for Real Engineers </br>
+> <br> https://github.com/mattpocock/skills </br>
+
 > <br> Lightpanda: the headless browser designed for AI and automation </br>
 > <br> https://github.com/lightpanda-io/browser </br>
 
