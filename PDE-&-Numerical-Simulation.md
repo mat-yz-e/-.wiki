@@ -1,4 +1,7 @@
 
+> <br> TensorMesh is a finite element method (FEM) library built on PyTorch </br>
+> <br> https://docs.tensor-mesh.com/ </br>
+
 > <br> Mollifier Layers: Enabling Efficient High-Order Derivatives in Inverse PDE Learning </br>
 > <br> https://arxiv.org/abs/2505.11682 </br>
 
