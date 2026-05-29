@@ -1,4 +1,7 @@
 
+> <br> physics-intern: an autonomous agentic framework for physics research </br>
+> <br> https://huggingface.co/spaces/huggingface/physics-intern </br>
+
 > <br> Curvature-Aware Optimization for High-Accuracy Physics-Informed Neural Networks </br>
 > <br> https://arxiv.org/abs/2604.05230v1 </br>
 
