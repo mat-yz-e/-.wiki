@@ -1,4 +1,7 @@
 
+> <br> Inside the Transformer: The Life of a Token </br>
+> <br> https://www.aleksagordic.com/blog/transformer </br>
+
 > <br> An Intuitive Introduction to Flow-Based Language Generation </br>
 > <br> https://flow-based-llms.github.io/ </br>
 
