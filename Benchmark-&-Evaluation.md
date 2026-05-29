@@ -1,4 +1,7 @@
 
+> <br> José Hernández-Orallo </br>
+> <br> https://scholar.google.com/citations?hl=en&user=n9AWbcAAAAAJ&view_op=list_works&sortby=pubdate </br>
+
 > <br> ProgramBench: Can Language Models Rebuild Programs From Scratch? </br>
 > <br> https://arxiv.org/abs/2605.03546 </br>
 
