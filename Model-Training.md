@@ -1,4 +1,7 @@
 
+> <br> HRM-Text: Efficient Pretraining Beyond Scaling </br>
+> <br> https://github.com/sapientinc/HRM-Text </br>
+
 > <br> Fine-Tuning Liquid's LFM2.5: Accurate Tool Calling at 350M Parameters  </br>
 > <br> https://www.distillabs.ai/blog/fine-tuning-liquids-lfm25-accurate-tool-calling-at-350m-parameters/ </br>
 
