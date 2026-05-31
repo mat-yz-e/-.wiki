@@ -1,4 +1,7 @@
 
+> <br>  Model Predictive Control in JAX  </br> 
+> <br> https://github.com/iit-DLSLab/mpx </br>
+
 > <br> GTSAM in 5 minutes: pose-graph SLAM from scratch </br>
 > <br> https://limhyungtae.github.io/Easy_GTSAM_Tutorial/#top </br>
 
