@@ -1,4 +1,7 @@
 
+> <br>  A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models  </br>
+> <br> https://github.com/shengshu-ai/minWM </br>
+
 > <br> Robotic World Model Lite </br>
 > <br> https://github.com/leggedrobotics/robotic_world_model_lite </br>
 
