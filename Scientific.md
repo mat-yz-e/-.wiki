@@ -1,4 +1,7 @@
 
+> <br> Science Skills </br>
+> <br> https://github.com/google-deepmind/science-skills </br>
+
 > <br> Hugging Science </br>
 > <br> https://huggingscience.co </br>
 
