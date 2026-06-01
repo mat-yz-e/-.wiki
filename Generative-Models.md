@@ -1,4 +1,7 @@
 
+> Flowing with Confidence </br>
+> <br> https://arxiv.org/abs/2605.18472 </br>
+
 > <br> Generative Modeling with Flux Matching </br>
 > <br> https://arxiv.org/abs/2605.07319v1 </br>
 
