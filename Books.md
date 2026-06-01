@@ -1,4 +1,7 @@
 
+> <br> The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer </br>
+> <br> https://arxiv.org/abs/2605.29713 </br>   
+
 > <br> Building LLMs from First Principles </br>
 > <br> https://ttsugriy.github.io/llm-first-principles </br>
 
