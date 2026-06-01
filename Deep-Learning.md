@@ -1,4 +1,7 @@
 
+> <br> Unified Neural Scaling Laws </br>
+> <br> https://arxiv.org/abs/2605.26248 </br>
+
 > <br> Local learning for stable backpropagation-free neural network training towards physical learning </br>
 > <br> https://arxiv.org/abs/2603.24790 </br>
 
