@@ -1,4 +1,7 @@
 
+> <br> DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation </br>
+> <br> https://arxiv.org/abs/2506.14202 </br>
+
 > <br> Unified Neural Scaling Laws </br>
 > <br> https://arxiv.org/abs/2605.26248 </br>
 
