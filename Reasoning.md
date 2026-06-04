@@ -1,4 +1,7 @@
 
+> <br> Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning </br>
+> <br> https://arxiv.org/pdf/2605.21488v1 </br>
+
 > <br> Phi-4-Reasoning-Vision-15B is a compact open-weight multimodal reasoning model </br>
 > <br> https://huggingface.co/microsoft/Phi-4-reasoning-vision-15B </br>
 
