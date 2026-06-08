@@ -1,4 +1,7 @@
 
+> <br>  A Hitchhiker’s Guide to ML Training Infrastructure  </br>
+> <br> https://www.sei.cmu.edu/blog/a-hitchhikers-guide-to-ml-training-infrastructure/ </br>
+
 > <br> Inside the Transformer: The Life of a Token </br>
 > <br> https://www.aleksagordic.com/blog/transformer </br>
 
