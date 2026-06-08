@@ -1,4 +1,7 @@
 
+> <br> goose - your native open source AI agent </br>
+> <br> https://github.com/aaif-goose/goose </br>
+
 > <br>  Agentic RL on Any Harness at Scale  </br>
 > <br> https://github.com/NVIDIA-NeMo/ProRL-Agent-Server </br>
 
