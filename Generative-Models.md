@@ -1,4 +1,7 @@
 
+> <br> Rex: Algebraically reversible solvers for diffusion models </br>
+> <br> https://rex-solver.github.io/ </br>
+
 > Flowing with Confidence </br>
 > <br> https://arxiv.org/abs/2605.18472 </br>
 
