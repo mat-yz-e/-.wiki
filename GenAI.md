@@ -1,4 +1,7 @@
 
+> <br>  Ideogram 4: Open image model at the forefront of design  </br>
+> <br> https://github.com/ideogram-oss/ideogram4 </br>
+
 > <br> FastVideo is a unified post-training and real-time inference framework for accelerated video generation </br>
 > <br> https://github.com/hao-ai-lab/FastVideo </br>
 
