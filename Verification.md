@@ -1,4 +1,7 @@
 
+> <br> The Foundation of Code Verification: The Lax Equivalence Theorem </br>
+> <br> https://bill-rider.com/2026/05/31/the-foundation-of-code-verification-the-lax-equivalence-theorem/ </br>
+
 > <br> Formalizing Neural Networks in Lean </br>
 > <br> https://leandojo.org/torchlean.html </br>
 
