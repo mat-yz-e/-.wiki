@@ -1,4 +1,7 @@
 
+> <br> Programmatic video for coding agents </br>
+> <br> https://github.com/nexu-io/html-video </br>
+
 > <br> Skills for Real Engineers </br>
 > <br> https://github.com/mattpocock/skills </br>
 
