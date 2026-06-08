@@ -1,4 +1,7 @@
 
+> <br> Claude code best practice </br>
+> <br> https://github.com/shanraisshan/claude-code-best-practice </br>
+
 > <br> LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling </br>
 > <br> https://github.com/zhengkid/AutoTTS </br>
 
