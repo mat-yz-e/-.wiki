@@ -1,4 +1,7 @@
 
+> <br>  WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling  </br>
+> <br> https://github.com/cwx-worst-one/WavTTS </br>
+
 > <br> WavFlow: Audio Generation in Waveform Space </br>
 > <br> https://github.com/facebookresearch/wavflow </br>
 
