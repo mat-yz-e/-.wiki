@@ -1,4 +1,7 @@
 
+> <br> Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses </br>
+> <br> https://arxiv.org/abs/2606.02373 </br>
+
 > <br> AI-powered job search system </br>
 > <br> https://github.com/santifer/career-ops </br>
 
