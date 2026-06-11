@@ -1,4 +1,7 @@
 
+> <br> MolmoAct2: Action Reasoning Models for Real-world Deployment </br>
+> <br> https://github.com/allenai/molmoact2 </br>
+
 > <br> ActionPlan: Future-Aware Streaming Motion Synthesis via Frame-Level Action Planning </br> 
 > <br> https://coral79.github.io/ActionPlan/ </br>
 
