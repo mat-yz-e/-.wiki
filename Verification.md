@@ -1,4 +1,7 @@
 
+> <br> LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks </br>
+> <br> https://github.com/google-deepmind/superhuman/tree/main/leap </br>
+
 > <br> The Foundation of Code Verification: The Lax Equivalence Theorem </br>
 > <br> https://bill-rider.com/2026/05/31/the-foundation-of-code-verification-the-lax-equivalence-theorem/ </br>
 
