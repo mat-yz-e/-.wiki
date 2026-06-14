@@ -1,4 +1,7 @@
 
+> <br> Supertonic is a lightning-fast, on-device multilingual text-to-speech system </br>
+> <br> https://github.com/supertone-inc/supertonic </br>
+
 > <br>  WavTTS: Towards High-Quality Zero-Shot TTS via Direct Raw Waveform Modeling  </br>
 > <br> https://github.com/cwx-worst-one/WavTTS </br>
 
