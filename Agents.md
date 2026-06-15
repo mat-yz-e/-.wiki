@@ -1,4 +1,7 @@
 
+> <br> Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions </br>
+> <br> https://github.com/zhentingqi/EoM </br>
+
 > <br> goose - your native open source AI agent </br>
 > <br> https://github.com/aaif-goose/goose </br>
 
