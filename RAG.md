@@ -1,6 +1,6 @@
 
 > <br> [PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation </br>
-> <br> https://github.com/StarTrail-org/PixelRAG/blob/main/assets/pixelrag-paper.pdf </br>
+> <br> https://github.com/StarTrail-org/PixelRAG </br>
 
 > <br> RAGFlowis a leading open-source Retrieval-Augmented Generation </br>
 > <br> https://github.com/infiniflow/ragflow </br>
