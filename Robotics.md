@@ -1,4 +1,8 @@
 
+
+> <br>  Fast Robot Kinematics and Dynamics in JAX  </br>
+> <br> https://github.com/StanfordASL/frax </br>
+
 > <br> Implicit Maximum Likelihood Estimation for Real-time Generative Model Predictive Control </br>
 > <br> https://arxiv.org/pdf/2603.13733 </br>
 
