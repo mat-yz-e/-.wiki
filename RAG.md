@@ -1,5 +1,5 @@
 
-> <br> [PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation </br>
+> <br> PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation </br>
 > <br> https://github.com/StarTrail-org/PixelRAG </br>
 
 > <br> RAGFlowis a leading open-source Retrieval-Augmented Generation </br>
