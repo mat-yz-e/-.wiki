@@ -1,4 +1,7 @@
 
+> <br> nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4 </br>
+> <br> https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4 </br>
+
 > <br> The Illusion of Stochasticity in LLMs </br>
 > <br> https://arxiv.org/abs/2604.06543 </br>
 
