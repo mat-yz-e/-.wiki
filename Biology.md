@@ -1,4 +1,7 @@
 
+> <br> Few-step Cofolding with All-Atom Flow Maps </br>
+> <br> https://arxiv.org/abs/2606.08375 </br>
+
 > <br> The fastest open-source foundation model for DNA </br>
 > <br> https://huggingface.co/spaces/HuggingFaceBio/carbon-demo </br>
 
