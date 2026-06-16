@@ -1,4 +1,10 @@
 
+> <br> Quantization from the ground up </br>
+> <br> https://ngrok.com/blog/quantization </br>
+
+> <br> KV Cache Compression and Its Infra Problems </br>
+> <br> https://research.nvidia.com/labs/eai/blogs/kv-cache-compression-and-its-infra-problems/ </br>
+
 > <br>  A Hitchhiker’s Guide to ML Training Infrastructure  </br>
 > <br> https://www.sei.cmu.edu/blog/a-hitchhikers-guide-to-ml-training-infrastructure/ </br>
 
