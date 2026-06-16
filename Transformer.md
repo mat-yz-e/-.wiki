@@ -1,4 +1,7 @@
 
+> <br>  Sparser, Faster, Lighter Transformer Language Models </br>
+> <br> https://github.com/SakanaAI/sparser-faster-llms </br>
+
 > <br> LT2: Linear-Time Looped Transformers </br>
 > <br> https://charlesdddd.github.io/lt2/ </br>
 
