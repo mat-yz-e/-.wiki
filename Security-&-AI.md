@@ -1,4 +1,6 @@
 
+> <br> Can Language Models Solve Long-Horizon Software Security Tasks? </br>
+> <br> https://arxiv.org/pdf/2605.26548 </br>
 
 > <br>  Fully autonomous AI Agents system capable of performing complex penetration testing tasks  </br>
 > <br> https://github.com/vxcontrol/pentagi </br>
