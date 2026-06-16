@@ -1,4 +1,7 @@
 
+> <br> A tiny, fully-reproducible Joint-Embedding Predictive Architecture world model  </br>
+> <br> https://github.com/mandarwagh9/dvd-jepa </br>
+
 > <br>  A Minimal and Elegant Framework & Tutorial for Real-Time Interactive World Models  </br>
 > <br> https://github.com/shengshu-ai/minWM </br>
 
