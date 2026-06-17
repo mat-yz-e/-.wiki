@@ -1,4 +1,7 @@
 
+> <br> LibreTranslate </br>
+> <br> https://github.com/LibreTranslate/LibreTranslate </br>
+
 > <br> Hy-MT1.5-1.8B-1.25bit </br>
 > <br> https://huggingface.co/AngelSlim/Hy-MT1.5-1.8B-1.25bit </br>
 
