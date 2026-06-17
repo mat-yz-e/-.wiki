@@ -1,4 +1,6 @@
 
+> <br> NanoGPT Slowrun: 10x Data Efficiency with Infinite Compute </br>
+> <br> https://qlabs.sh/10x </br>
 
 > <br> Structured Wikipedia  </br>
 > <br> https://huggingface.co/datasets/wikimedia/structured-wikipedia </br>
