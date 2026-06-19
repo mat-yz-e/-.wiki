@@ -1,4 +1,7 @@
 
+> <br> Functional Attention: From Pairwise Affinities to Functional Correspondences </br>
+> <br> https://arxiv.org/abs/2605.31559 </br>
+
 > <br> TorchFSM Fourier Spectral Method with PyTorch </br>
 > <br> https://qiauil.github.io/torchfsm/ </br> 
 
