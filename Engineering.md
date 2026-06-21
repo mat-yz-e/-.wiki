@@ -1,4 +1,7 @@
 
+> <br> NeuralGCM is a hybrid ML + physics global circulation model that pairs a differentiable spectral dynamical core with learned physics to forecast weather and run climate-scale simulations </br>
+> <br> https://dsip-fbk.github.io/neuralgcm-torch/intro.html# </br>
+
 > <br> Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control </br>
 > <br> https://safe-autonomous-systems.github.io/fluidgym/ </br>
 
