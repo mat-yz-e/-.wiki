@@ -1,4 +1,7 @@
 
+> <br> Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers </br>
+> <br> https://arxiv.org/abs/2606.18206 </br>
+
 > <br> Equilibrium Reasoners: Learning Attractors Enables Scalable Reasoning </br>
 > <br> https://arxiv.org/pdf/2605.21488v1 </br>
 
