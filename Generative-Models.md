@@ -1,4 +1,7 @@
 
+> <br> Breaking the Curse of Dimensionality: Diffusion Models Efficiently Learn Low-Dimensional Distributions </br>
+> <br> https://arxiv.org/abs/2409.02426 </br>
+
 > <br> Rex: Algebraically reversible solvers for diffusion models </br>
 > <br> https://rex-solver.github.io/ </br>
 
