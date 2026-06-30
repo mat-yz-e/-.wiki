@@ -1,4 +1,7 @@
 
+> <br> Unified Zero-Shot Time Series Forecasting: A Darts Foundation </br>
+> <br> https://arxiv.org/abs/2606.27438 </br>
+
 > <br> Nexus : An Agentic Framework for Time Series Forecasting </br>
 > <br> https://arxiv.org/abs/2605.14389 </br>
 
