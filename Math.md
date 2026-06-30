@@ -1,4 +1,7 @@
 
+> <br> Search 18 million+ mathematical dependencies </br> 
+> <br> https://www.theoremsearch.com/theorem-graph </br>
+
 > <br> Discovering mathematical concepts through a multi-agent system </br>
 > <br> https://arxiv.org/abs/2603.04528 </br>
 
