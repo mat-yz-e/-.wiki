@@ -1,4 +1,7 @@
 
+> <br> Finding the Time to Think in Real-Time RL </br>
+> <br> https://aneeshers.github.io/realtime-rl/ </br>
+
 > <br> Hands-On Modern Reinforcement Learning </br>
 > <br> https://github.com/walkinglabs/hands-on-modern-rl </br>
 
