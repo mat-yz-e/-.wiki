@@ -1,4 +1,7 @@
 
+> <br> TabFM: A zero-shot foundation model for tabular data </br>
+> <br> https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/ </br>
+
 > <br> TabICLv2: A state-of-the-art tabular foundation model </br>
 > <br> https://github.com/soda-inria/tabicl </br>
 
