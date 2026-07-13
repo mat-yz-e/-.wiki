@@ -1,4 +1,7 @@
 
+> <br> Endee.io – A high-performance vector database </br>
+> <br> https://github.com/endee-io/endee </br>
+
 > <br> Harness-1: Reinforcement Learning for Search Agents with State-Externalizing Harnesses </br>
 > <br> https://arxiv.org/abs/2606.02373 </br>
 
