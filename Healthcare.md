@@ -1,4 +1,7 @@
 
+> <br> Repurposing cardiovascular disease prediction models for cancer </br> 
+> <br> https://www.sciencedirect.com/science/article/pii/S0959804926006295 </br>
+
 > <br> PyHealth </br>
 > <br> https://pyhealth.dev/ </br>
 
