@@ -1,4 +1,7 @@
 
+> <br> Hierarchical agent loops with recursive self-organization </br> 
+> <br> https://github.com/plasma-ai/fractal  </br> 
+
 > <br> Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions </br>
 > <br> https://github.com/zhentingqi/EoM </br>
 
