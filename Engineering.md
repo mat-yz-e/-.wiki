@@ -1,4 +1,7 @@
 
+> <br> Scaling Nonlinear Optimization: Many Problems One GPU </br>
+> <br> https://arxiv.org/abs/2606.26341 </br>
+
 > <br> NeuralGCM is a hybrid ML + physics global circulation model that pairs a differentiable spectral dynamical core with learned physics to forecast weather and run climate-scale simulations </br>
 > <br> https://dsip-fbk.github.io/neuralgcm-torch/intro.html# </br>
 
