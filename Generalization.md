@@ -1,4 +1,7 @@
 
+> <br> Towards demystifying the creativity of diffusion models </br>
+> <br> https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/ </br>
+
 > <br> Shortest-Path Flow Matching with Mixture-Conditioned Bases for OOD Generalization to Unseen Conditions </br>
 > <br> https://arxiv.org/abs/2601.11827v2 </br>
 
