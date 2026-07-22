@@ -1,4 +1,7 @@
 
+> <br> MPC in JAX </br>
+> <br> https://github.com/iit-DLSLab/mpx </br>
+
 > <br> Control as Generative Modeling </br>
 > <br> https://hackmd.io/@clopenloop/H1bsjJfN-g </br>
 
