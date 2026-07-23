@@ -1,4 +1,7 @@
 
+> <br> Open Gauss </br>
+> <br> https://github.com/math-inc/OpenGauss </br>
+
 > <br> LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks </br>
 > <br> https://github.com/google-deepmind/superhuman/tree/main/leap </br>
 
