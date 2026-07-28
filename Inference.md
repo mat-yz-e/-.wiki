@@ -1,4 +1,7 @@
 
+> <br> The simplest way to serve AI/ML models in production </br>
+> <br> https://github.com/basetenlabs/truss </br>
+
 > <br> Lucebox optimization hub: hand-tuned LLM inference, built for specific consumer hardware </br>
 > <br> https://github.com/Luce-Org/lucebox-hub </br>
 
