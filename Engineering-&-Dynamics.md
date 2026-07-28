@@ -1,4 +1,7 @@
 
+> <br> Learning Hamiltonian Dynamics at Scale: A Differential-Geometric Approach </br>
+> <br> https://arxiv.org/pdf/2509.24627 </br>
+
 > <br> Scaling Nonlinear Optimization: Many Problems One GPU </br>
 > <br> https://arxiv.org/abs/2606.26341 </br>
 
