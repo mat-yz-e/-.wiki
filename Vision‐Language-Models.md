@@ -1,4 +1,7 @@
 
+> <br> Mage-VL — codec-native streaming multimodal model </br>
+> <br> https://huggingface.co/spaces/hugging-apps/mage-vl-demo </br>
+
 > <br> Marlin: a tiny VLM to extract structured information from videos </br>
 > <br> https://huggingface.co/NemoStation/Marlin-2B </br>
 
