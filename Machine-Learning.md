@@ -1,4 +1,7 @@
 
+> <br> Provable cluster-preserving visualizations with curvature-based stochastic neighbor embeddings </br>
+> <br> https://www.pnas.org/doi/10.1073/pnas.2509171123 </br>
+
 > <br>  Fast and memory-efficient classical machine learning operators  </br>
 > <br> https://github.com/FlashML-org/flashlib </br>
 
