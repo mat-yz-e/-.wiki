@@ -1,4 +1,7 @@
 
+> <br> PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning </br>
+> <br> https://arxiv.org/abs/2607.20064 </br>
+
 > <br> Hierarchical agent loops with recursive self-organization </br> 
 > <br> https://github.com/plasma-ai/fractal  </br> 
 
