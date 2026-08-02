@@ -1,4 +1,7 @@
 
+> <br> Open-source, OpenAI-compatible LLM gateway you run yourself </br>
+> <br> https://github.com/mozilla-ai/otari </br>
+
 > <br> Claude code best practice </br>
 > <br> https://github.com/shanraisshan/claude-code-best-practice </br>
 
