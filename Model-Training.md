@@ -1,4 +1,7 @@
 
+> <br> Train LLM From Scratch </br>
+> <br> https://github.com/FareedKhan-dev/train-llm-from-scratch </br>
+
 > <br> HRM-Text: Efficient Pretraining Beyond Scaling </br>
 > <br> https://github.com/sapientinc/HRM-Text </br>
 
