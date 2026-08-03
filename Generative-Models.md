@@ -1,4 +1,7 @@
 
+> <br> Explorative Modeling </br>
+> <br> https://explorative-modeling.github.io/ </br>
+
 > <br> Breaking the Curse of Dimensionality: Diffusion Models Efficiently Learn Low-Dimensional Distributions </br>
 > <br> https://arxiv.org/abs/2409.02426 </br>
 
