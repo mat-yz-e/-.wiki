@@ -1,4 +1,6 @@
 
+> <br> https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131 </br<
+
 > <br> https://www.groasis.com/en </br>
 
 > <br> Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases </br>
