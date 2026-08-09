@@ -1,4 +1,7 @@
 
+> <br>  Prime Agent: A Self-Improving RLM Agent  </br>
+> <br>  https://github.com/PrimeIntellect-ai/prime-agent </br>
+
 > <br> Hierarchical agent loops with recursive self-organization </br>
 > <br> https://github.com/plasma-ai/fractal </br>
 
