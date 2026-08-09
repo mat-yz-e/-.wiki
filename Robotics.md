@@ -1,4 +1,6 @@
 
+> <br> MIGHTY: Hermite spline-based real-time trajectory planner for single- and multi-agent UAVs and ground robots </br>
+> <br> https://github.com/mit-acl/mighty </br>
 
 > <br>  Fast Robot Kinematics and Dynamics in JAX  </br>
 > <br> https://github.com/StanfordASL/frax </br>
