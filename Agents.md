@@ -1,4 +1,7 @@
 
+> <br> Hierarchical agent loops with recursive self-organization </br>
+> <br> https://github.com/plasma-ai/fractal </br>
+
 > <br> AgentENV (AENV) is a distributed platform for running agent environments at scale. </br>
 > <br> https://github.com/kvcache-ai/AgentEnv </br>
 
