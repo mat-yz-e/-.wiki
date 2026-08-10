@@ -1,4 +1,10 @@
 
+> <br> Mathematical Foundations of Deep Learning </br>
+> <br> https://arxiv.org/abs/2603.18387 </br>
+
+> <br> Mathematical Pathways to Machine Learning </br> 
+> <br> https://xxl12.github.io/from_math_to_ml/ </br>
+
 > <br> The Hitchhiker's Guide to Agentic AI: From Foundations to Systems </br>
 > <br> https://paperswithcode.co/paper/2606.24937 </br>
 
