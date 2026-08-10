@@ -1,4 +1,7 @@
 
+> <br> From High Dimensions to One </br>
+> <br> https://zenodo.org/records/21721503 </br>
+
 > <br> Zeroth-Order Optimization at the Edge of Stability </br>
 > <br> https://arxiv.org/abs/2604.14669 </br>
 
