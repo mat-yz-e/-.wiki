@@ -1,4 +1,7 @@
 
+> <br> Graph Energy Matching: Transport-Aligned Energy-Based Modeling for Graph Generation </br>
+> <br> https://arxiv.org/abs/2603.23398 </br>
+
 > <br> The Origins of Representation Manifolds in Large Language Models </br>
 > <br> https://arxiv.org/abs/2505.18235 </br>
 
