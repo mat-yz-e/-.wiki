@@ -1,4 +1,7 @@
 
+> <br> Open-source Dreamer world-model implementation in JAX </br>
+> <br> https://github.com/next-state/open-dreamer </br>
+
 > <br> Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation </br>
 > <br> https://github.com/CLeARoboticsLab/simdist </br>
 
