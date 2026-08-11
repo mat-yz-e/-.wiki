@@ -1,4 +1,7 @@
 
+> <br> Signal or Noise? </br>
+> <br> https://yang-ai-lab.github.io/sensor-gen/ </br>
+
 > <br> Learning Hamiltonian Dynamics at Scale: A Differential-Geometric Approach </br>
 > <br> https://arxiv.org/pdf/2509.24627 </br>
 
