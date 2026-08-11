@@ -1,5 +1,13 @@
 
-> <br> https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131 </br<
+> <br> https://www.nature.com/articles/d41586-026-02046-x </br>
+
+> <br> https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors </br>
+
+> <br> https://www.sozcu.com.tr/otoyolu-baska-bir-renge-boyadilar-sicaklik-10-derece-birden-cakildi-p340694 </br>
+
+> <br> https://www.sozcu.com.tr/denize-biraktiklari-70-milyon-tohum-imkansizi-basardi-p343005 </br>
+
+> <br> https://www.sozcu.com.tr/kaldirim-taslari-tarihe-karisiyor-betonun-yerine-gelistirildi-p342131 </br>
 
 > <br> https://www.groasis.com/en </br>
 
