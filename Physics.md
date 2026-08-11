@@ -1,4 +1,7 @@
 
+> <br> FunDiff: diffusion models over function spaces for physics-informed generative modeling </br>
+> <br> https://www.nature.com/articles/s41467-026-72292-0#code-availability </br>
+
 > <br> physics-intern: an autonomous agentic framework for physics research </br>
 > <br> https://huggingface.co/spaces/huggingface/physics-intern </br>
 
