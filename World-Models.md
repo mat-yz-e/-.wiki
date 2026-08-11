@@ -1,4 +1,7 @@
 
+> <br> Simulation Distillation: Pretraining World Models in Simulation for Rapid Real-World Adaptation </br>
+> <br> https://github.com/CLeARoboticsLab/simdist </br>
+
 > <br> A tiny, fully-reproducible Joint-Embedding Predictive Architecture world model  </br>
 > <br> https://github.com/mandarwagh9/dvd-jepa </br>
 
