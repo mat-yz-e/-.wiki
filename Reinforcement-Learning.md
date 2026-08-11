@@ -1,4 +1,7 @@
 
+> Modern Reinforcement Learning in Practice — From Code to Theory </br>
+> <br> https://walkinglabs.github.io/hands-on-modern-rl/en/ </br>
+
 > <br> Finding the Time to Think in Real-Time RL </br>
 > <br> https://aneeshers.github.io/realtime-rl/ </br>
 
