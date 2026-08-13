@@ -1,4 +1,7 @@
 
+> <br> Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents </br>
+> <br> https://github.com/vercel-labs/deepsec/ </br>
+
 > <br> Can Language Models Solve Long-Horizon Software Security Tasks? </br>
 > <br> https://arxiv.org/pdf/2605.26548 </br>
 
