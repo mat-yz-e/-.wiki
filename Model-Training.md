@@ -1,4 +1,7 @@
 
+> <br> slime is an LLM post-training framework for RL Scaling </br>
+> <br> https://github.com/THUDM/slime </br>
+
 > <br> Train LLM From Scratch </br>
 > <br> https://github.com/FareedKhan-dev/train-llm-from-scratch </br>
 
