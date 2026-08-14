@@ -1,4 +1,7 @@
 
+> <br> OPTIMIZATION - A Bootcamp for Machine Learning, Inverse Problems, and Control </br>
+> <br> https://faculty.washington.edu/sbrunton/OptimizationBootcamp.pdf </br>
+
 > <br> Mathematical Foundations of Deep Learning </br>
 > <br> https://arxiv.org/abs/2603.18387 </br>
 
