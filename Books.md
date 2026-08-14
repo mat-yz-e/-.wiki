@@ -1,4 +1,7 @@
 
+> <br> The Elements of Differentiable Programming </br>
+> <br> https://arxiv.org/pdf/2403.14606 </br>
+
 > <br> OPTIMIZATION - A Bootcamp for Machine Learning, Inverse Problems, and Control </br>
 > <br> https://faculty.washington.edu/sbrunton/OptimizationBootcamp.pdf </br>
 
