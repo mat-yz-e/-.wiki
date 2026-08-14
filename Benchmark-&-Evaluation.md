@@ -1,4 +1,7 @@
 
+> <br> Soft-Prompt Tuning for Fair and Efficient LLM Benchmark Evaluation </br>
+> <br> https://arxiv.org/abs/2606.12117 </br>
+
 > <br> José Hernández-Orallo </br>
 > <br> https://scholar.google.com/citations?hl=en&user=n9AWbcAAAAAJ&view_op=list_works&sortby=pubdate </br>
 
