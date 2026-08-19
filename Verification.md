@@ -1,4 +1,7 @@
 
+> <br> Formalization that keeps the mathematician in the loop </br>
+> <br> https://vida-nyu.github.io/Lea/ </br>
+
 > <br> Open Gauss </br>
 > <br> https://github.com/math-inc/OpenGauss </br>
 
