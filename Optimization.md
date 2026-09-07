@@ -1,4 +1,7 @@
 
+> <br> Fantastic Pretraining Optimizers and Where to Find Them II: Hyperball Optimization </br>
+> <br> https://arxiv.org/abs/2606.16899 </br>
+
 > <br> From High Dimensions to One </br>
 > <br> https://zenodo.org/records/21721503 </br>
 
