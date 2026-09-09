@@ -1,3 +1,5 @@
+> <br> the runtime your coding agents live on </br>
+> <br> https://github.com/herdrdev/herdr </br>
 
 > <br> Give agents an operating system as a library. Runs in your existing backend – no sandboxes, VMs, or SaaS. Powered by WebAssembly & V8 isolates. </br>
 > <br> https://github.com/rivet-dev/agentos </br>
