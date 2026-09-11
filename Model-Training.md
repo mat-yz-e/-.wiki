@@ -1,4 +1,7 @@
 
+> <br> Marin Speerdrun </br>
+> <br>https://marin.community/speedrun/?track=scaling&xAxis=model_flops&yAxis=absolute </br>
+
 > <br> slime is an LLM post-training framework for RL Scaling </br>
 > <br> https://github.com/THUDM/slime </br>
 
