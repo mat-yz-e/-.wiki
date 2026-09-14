@@ -1,4 +1,7 @@
 
+> <br> Mathematics of Data Science </br>
+> <br> https://arxiv.org/abs/2607.11938 </br>
+
 > <br> The Elements of Differentiable Programming </br>
 > <br> https://arxiv.org/pdf/2403.14606 </br>
 
