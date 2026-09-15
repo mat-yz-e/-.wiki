@@ -1,4 +1,7 @@
 
+> <br> Autonomous Exploration for Recursive Self-improvement in New Environments </br>
+> <br> https://github.com/AetherLabsAI/RSIAgent </br>
+
 > <br>  Prime Agent: A Self-Improving RLM Agent  </br>
 > <br>  https://github.com/PrimeIntellect-ai/prime-agent </br>
 
