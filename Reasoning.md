@@ -1,4 +1,7 @@
 
+> <br> Flow Reasoning Models: Turning Flows Into Efficient Recurrent Reasoners </br>
+> <br> https://arxiv.org/abs/2606.29150 </br>
+
 > <br> Recurrent Looped Transformer </br>
 > <br> https://yifanzhang-pro.github.io/recurrent-looped-tranformer/ </br>
 
