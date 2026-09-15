@@ -1,4 +1,7 @@
 
+> <br> Recurrent Looped Transformer </br>
+> <br> https://yifanzhang-pro.github.io/recurrent-looped-tranformer/ </br>
+
 > <br> Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers </br>
 > <br> https://arxiv.org/abs/2606.18206 </br>
 
