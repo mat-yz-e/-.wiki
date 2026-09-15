@@ -1,4 +1,7 @@
 
+> <br> Isaac Lab-Arena </br>
+> <br> https://github.com/isaac-sim/IsaacLab-Arena </br>
+
 > <br> MIGHTY: Hermite spline-based real-time trajectory planner for single- and multi-agent UAVs and ground robots </br>
 > <br> https://github.com/mit-acl/mighty </br>
 
