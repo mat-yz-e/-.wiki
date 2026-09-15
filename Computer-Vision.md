@@ -1,4 +1,7 @@
 
+> <br> Marigold V2 Revisiting Diffusion Transformers for Monocular Depth Estimation </br>
+> <br> https://huggingface.co/spaces/huawei-bayerlab/marigold-v2-web </br>
+
 > <br> LocateAnything </br>
 > <br> https://research.nvidia.com/labs/lpr/locate-anything/ </br>
 
