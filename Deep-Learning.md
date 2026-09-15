@@ -1,4 +1,7 @@
 
+> <br> Augmented Lagrangian Predictive Coding </br>
+> <br> https://pub.sakana.ai/pc-alm/ </br>
+
 > <br> DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation </br>
 > <br> https://arxiv.org/abs/2506.14202 </br>
 
