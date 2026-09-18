@@ -1,4 +1,7 @@
 
+> <br> Scaling Verification of Cryptographic Software with Aeneas, Rust, and Lean </br>
+> <br> https://arxiv.org/abs/2609.15648v1 </br>
+
 > <br> Formalization that keeps the mathematician in the loop </br>
 > <br> https://vida-nyu.github.io/Lea/ </br>
 
