@@ -1,4 +1,10 @@
 
+> <br> Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial </br>
+> <br> https://arxiv.org/abs/2609.13295 </br>
+
+> <br> CrazyFlow Simulation </br>
+> <br> https://github.com/learnsyslab/crazyflow </br>
+
 > <br> Isaac Lab-Arena </br>
 > <br> https://github.com/isaac-sim/IsaacLab-Arena </br>
 
