@@ -1,4 +1,7 @@
 
+> <br> Discrete Generative Models </br>
+> <br> https://cis6270.github.io/ </br>
+
 > <br>  CS909 Machine Learning Algorithms and Practice </br>
 > <br> https://warwick.ac.uk/fac/sci/dcs/teaching/material/cs909/ </br>
 
