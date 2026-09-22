@@ -1,4 +1,7 @@
 
+> <br> Gen-COMPAS </br>
+> <br> https://github.com/Tangcyu/Gen-COMPAS </br>
+
 > <br> Few-step Cofolding with All-Atom Flow Maps </br>
 > <br> https://arxiv.org/abs/2606.08375 </br>
 
