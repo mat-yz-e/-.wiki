@@ -1,4 +1,7 @@
 
+> <br> Model-Optimizer </br>
+> <br> https://github.com/NVIDIA/Model-Optimizer) </br>
+
 > <br> Marin Speerdrun </br>
 > <br>https://marin.community/speedrun/?track=scaling&xAxis=model_flops&yAxis=absolute </br>
 
