@@ -1,4 +1,7 @@
 
+> <br> Contrastive Language Models </br> 
+> <br> https://contrastive-lm.notion.site/ </br>
+
 > <br> nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4 </br>
 > <br> https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4 </br>
 
