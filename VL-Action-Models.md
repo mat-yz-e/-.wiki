@@ -1,4 +1,7 @@
 
+> <br>  FLUX 3 Action Base  </br>
+> <br> https://huggingface.co/black-forest-labs/flux-3-action-base </br>
+
 > <br> MolmoAct2: Action Reasoning Models for Real-world Deployment </br>
 > <br> https://github.com/allenai/molmoact2 </br>
 
