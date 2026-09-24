@@ -1,4 +1,18 @@
 
+> <br> https://www.sozcu.com.tr/bakteri-dolu-nehri-tarima-kazandirmanin-yolunu-buldular-p347117 </br>
+
+> <br> https://www.sozcu.com.tr/160-bin-evin-bataryasini-birlestirip-dev-santral-kuracaklar-p347114 </br>
+
+> <br> https://www.sozcu.com.tr/klimayi-cope-attiracak-icat-sadece-tuz-yetiyor-p350073 </br>
+
+> <br> https://www.dunya.com/foto-galeri/ekonomi/susuz-yaylada-basladi-10-bin-agaca-ulasti-17-yasindaki-ogrencinin-projesine-dunya-capinda-odul-galeri-836526?p=2 </br> 
+
+> <br> https://www.dunya.com/foto-galeri/ekonomi/ne-lityum-ne-kobalt-60-bin-kez-sarj-edilebilen-pil-gelistirildi-galeri-836650 </br>
+
+> <br> https://www.sozcu.com.tr/tarlalara-25-bin-koli-yumurta-kabugu-serpmeye-basladilar-p357582 </br> 
+
+> <br> https://www.sozcu.com.tr/portakaldan-60-kat-fazla-c-vitamini-bulunuyor-bahcesine-eken-zengin-oluyor-p358834 </br> 
+
 > <br> https://www.nature.com/articles/d41586-026-02046-x </br>
 
 > <br> https://www.bbc.com/future/article/20230922-how-medellin-is-beating-the-heat-with-green-corridors </br>
