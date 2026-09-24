@@ -1,4 +1,7 @@
 
+> </br> GTSAM 4.3 </br>
+> <br> https://gtsam.org/ </br>
+
 > <br> Fantastic Pretraining Optimizers and Where to Find Them II: Hyperball Optimization </br>
 > <br> https://arxiv.org/abs/2606.16899 </br>
 
