@@ -1,4 +1,7 @@
 
+> <br> Diffusion will be everywhere </br>
+> <br> https://varunneal.github.io/essays/diffusion </br>
+
 > <br> The Transformers </br>
 > <br> https://www.vizuaranewsletter.com/p/the-transformers </br>
 
