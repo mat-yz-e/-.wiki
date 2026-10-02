@@ -1,4 +1,7 @@
 
+> <br> VisualPDE: Interactive Spatiotemporal Modeling via Web Browsers on Any Device </br> 
+> <br> https://www.siam.org/publications/siam-news/articles/visualpde-interactive-spatiotemporal-modeling-via-web-browsers-on-any-device/ </br>
+
 > <br> Functional Attention: From Pairwise Affinities to Functional Correspondences </br>
 > <br> https://arxiv.org/abs/2605.31559 </br>
 
