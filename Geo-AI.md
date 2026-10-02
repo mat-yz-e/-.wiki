@@ -1,4 +1,7 @@
 
+> <br> MIND the Gap - A Geographic Implicit Neural Representation with Adjustable Spatial Scale </br>
+> <br> https://research.taylorgeospatial.org/mind/ </br>
+
 > <br> Python framework for integrating geospatial data, 3D city modeling, and urban simulation. </br>
 > <br> https://github.com/kunifujiwara/VoxCity </br>
 
