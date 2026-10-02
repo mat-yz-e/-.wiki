@@ -1,4 +1,7 @@
 
+> <br> A Theoretical Analysis of Generalization Dynamics in Neural Networks under Gradient Descent with Weight Decay </brZ> 
+> <br> https://arxiv.org/abs/2609.07755 </br>
+
 > <br> Towards demystifying the creativity of diffusion models </br>
 > <br> https://research.google/blog/towards-demystifying-the-creativity-of-diffusion-models/ </br>
 
