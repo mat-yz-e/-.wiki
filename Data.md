@@ -1,4 +1,7 @@
 
+> <br> ReScraper: Unified Scraping and Cleaning of Web Data for Effective LLM Pretraining </br>
+> <br> https://github.com/cxcscmu/ReScraper </br>
+
 > <br> NanoGPT Slowrun: 10x Data Efficiency with Infinite Compute </br>
 > <br> https://qlabs.sh/10x </br>
 
