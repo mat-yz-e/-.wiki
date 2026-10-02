@@ -1,4 +1,7 @@
 
+> <br> Discovering Symmetries in Neural Network Parameter Spaces </br>
+> <br> https://arxiv.org/abs/2609.33527 </br>
+
 > <br> Augmented Lagrangian Predictive Coding </br>
 > <br> https://pub.sakana.ai/pc-alm/ </br>
 
