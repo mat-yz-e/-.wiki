@@ -1,4 +1,7 @@
 
+> <br> Robust generative transition-state models for unseen chemistry </br>
+> <br> https://www.nature.com/articles/s43588-026-01034-5 </br>
+
 > <br> A modular PyTorch framework for developing physics-informed neural network surrogate models for chemical process modeling </br>
 > <br> https://github.com/hverma99/pinnse </br>
 
