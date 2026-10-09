@@ -1,4 +1,7 @@
 
+> <br> Exploy: EXport and dePLOY Reinforcement Learning policies </br>
+> <br> https://github.com/rai-opensource/exploy </br>
+
 > Modern Reinforcement Learning in Practice — From Code to Theory </br>
 > <br> https://walkinglabs.github.io/hands-on-modern-rl/en/ </br>
 
