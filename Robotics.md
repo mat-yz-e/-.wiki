@@ -1,4 +1,7 @@
 
+> <br> SANDO: Safe Autonomous Trajectory Planning for Dynamic Unknown Environments </br>
+> <br> https://github.com/mit-acl/sando </br>
+
 > <br> Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial </br>
 > <br> https://arxiv.org/abs/2609.13295 </br>
 
