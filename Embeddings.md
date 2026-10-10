@@ -1,4 +1,7 @@
 
+> <br> pplx-embed-v2 </br>
+> <br> https://huggingface.co/collections/perplexity-ai/pplx-embed-v2 </br>
+
 > <br> harrier-oss-v1 is a family of multilingual text embedding models developed by Microsoft </br>
 > <br> https://huggingface.co/microsoft/harrier-oss-v1-0.6b </br>
 
