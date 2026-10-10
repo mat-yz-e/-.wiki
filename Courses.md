@@ -1,4 +1,7 @@
 
+> <br> CS2680 Modern AI Systems: Agents and System Optimizations </br>
+> <br> https://cs2680.seas.harvard.edu/ </br>
+
 > <br> Discrete Generative Models </br>
 > <br> https://cis6270.github.io/ </br>
 
