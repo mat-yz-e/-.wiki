@@ -1,4 +1,7 @@
 
+> <br> Valdrada is a city-scale digital twin of New York City </br>
+> <br> https://mehmetkeremturkcan.com/valdrada/ </br>
+
 > <br> MIND the Gap - A Geographic Implicit Neural Representation with Adjustable Spatial Scale </br>
 > <br> https://research.taylorgeospatial.org/mind/ </br>
 
