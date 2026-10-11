@@ -1,4 +1,7 @@
 
+> <br> NOEM: efficient and scalable finite element method enabled by reusable neural operators </br>
+> <br> https://www.nature.com/articles/s43588-026-00974-2 </br>
+
 > <br> VisualPDE: Interactive Spatiotemporal Modeling via Web Browsers on Any Device </br> 
 > <br> https://www.siam.org/publications/siam-news/articles/visualpde-interactive-spatiotemporal-modeling-via-web-browsers-on-any-device/ </br>
 
