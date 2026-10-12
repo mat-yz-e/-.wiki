@@ -1,4 +1,7 @@
 
+> <br> Scientific Machine Learning for PDEs </br>
+> <br> https://www.scimba.org/ </br>
+
 > <br> NOEM: efficient and scalable finite element method enabled by reusable neural operators </br>
 > <br> https://www.nature.com/articles/s43588-026-00974-2 </br>
 
