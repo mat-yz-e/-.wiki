@@ -1,4 +1,7 @@
 
+> <br> Dynamics-informed machine learning for recovering extensive missing systems dynamics </br>
+> <br> https://www.nature.com/articles/s41467-026-77922-1 </br>
+
 > <br> Unified Zero-Shot Time Series Forecasting: A Darts Foundation </br>
 > <br> https://arxiv.org/abs/2606.27438 </br>
 
