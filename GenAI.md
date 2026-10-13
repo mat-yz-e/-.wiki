@@ -1,4 +1,7 @@
 
+> <br> MiniMax H3 </br>
+> <br> https://github.com/MiniMax-AI/MiniMax-H3 </br>
+
 > <br>  Ideogram 4: Open image model at the forefront of design  </br>
 > <br> https://github.com/ideogram-oss/ideogram4 </br>
 
