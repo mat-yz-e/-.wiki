@@ -1,4 +1,7 @@
 
+> <br> Symplectic Neural Flows for Modeling and Discovery </br>
+> <br> https://arxiv.org/abs/2412.16787 </br>
+
 > <br> Signal or Noise? </br>
 > <br> https://yang-ai-lab.github.io/sensor-gen/ </br>
 
