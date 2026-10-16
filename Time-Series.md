@@ -1,4 +1,7 @@
 
+> <br> Timestral </br>
+> <br> https://github.com/mistralai/timestral </br>
+
 > <br> Dynamics-informed machine learning for recovering extensive missing systems dynamics </br>
 > <br> https://www.nature.com/articles/s41467-026-77922-1 </br>
 
