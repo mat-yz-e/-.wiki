@@ -1,4 +1,7 @@
 
+> <br> Applied Agentic Software Engineering </br>
+> <br> https://eecs498-aase.github.io/index.html </br>
+
 > <br> CS2680 Modern AI Systems: Agents and System Optimizations </br>
 > <br> https://cs2680.seas.harvard.edu/ </br>
 
