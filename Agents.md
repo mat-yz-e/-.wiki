@@ -1,4 +1,7 @@
 
+> <br> DeepSeek Harness </br>
+> <br> https://github.com/deepseek-ai/deepseek-harness </br>
+
 > <br> Autonomous Exploration for Recursive Self-improvement in New Environments </br>
 > <br> https://github.com/AetherLabsAI/RSIAgent </br>
 
