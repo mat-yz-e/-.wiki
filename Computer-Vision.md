@@ -1,4 +1,7 @@
 
+> <br> A 4B grounding foundation model for physical intelligence </br>
+> <br> https://github.com/groundingpi/GroundingPI </br>
+
 > <br> Marigold V2 Revisiting Diffusion Transformers for Monocular Depth Estimation </br>
 > <br> https://huggingface.co/spaces/huawei-bayerlab/marigold-v2-web </br>
 
