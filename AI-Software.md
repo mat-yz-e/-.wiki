@@ -1,3 +1,7 @@
+
+> <br> UniiChat is an AI agent with one chat that never ends </br>
+> <br> https://github.com/VictorTaelin/UniiChat </br>
+
 > <br> the runtime your coding agents live on </br>
 > <br> https://github.com/herdrdev/herdr </br>
 
