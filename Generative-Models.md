@@ -1,4 +1,7 @@
 
+> <br> Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps </br>
+> <br> https://tonyauyeung.github.io/scallop/ </br>
+
 > <br> Explorative Modeling </br>
 > <br> https://explorative-modeling.github.io/ </br>
 
