@@ -1,4 +1,7 @@
 
+> <br> PDMD: Projected Distribution Matching Distillation for Video Diffusion Models </br>
+> <br> https://arxiv.org/abs/2609.35768 </br>
+
 > <br> MiniMax H3 </br>
 > <br> https://github.com/MiniMax-AI/MiniMax-H3 </br>
 
