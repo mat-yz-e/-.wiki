@@ -1,4 +1,7 @@
 
+> <br> Improving Neural Network Training by Decoupling the Magnitude and Direction of Weight Vectors </br>
+> <br> https://arxiv.org/abs/2606.25971 </br>
+
 > <br> Discovering Symmetries in Neural Network Parameter Spaces </br>
 > <br> https://arxiv.org/abs/2609.33527 </br>
 
