@@ -1,4 +1,7 @@
 
+> <br> You could have invented transformers from memory </br>
+> <br> https://alexwang.ai/posts/associative-memory/ </br>
+
 > <br> Diffusion will be everywhere </br>
 > <br> https://varunneal.github.io/essays/diffusion </br>
 
