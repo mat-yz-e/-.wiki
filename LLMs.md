@@ -1,4 +1,7 @@
 
+> <br> Large Flow Language Models </br>
+> <br> https://arxiv.org/abs/2610.28559 </br>
+
 > <br> Context Language Models </br>
 > <br> https://github.com/facebookresearch/context-language-models </br>
 
