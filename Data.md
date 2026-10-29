@@ -1,4 +1,7 @@
 
+> <br> HeavyDB is an in-memory, column store, SQL relational database designed from the ground up to run on GPUs. </br>
+> <br> https://github.com/heavyai/heavydb </br>
+
 > <br> ReScraper: Unified Scraping and Cleaning of Web Data for Effective LLM Pretraining </br>
 > <br> https://github.com/cxcscmu/ReScraper </br>
 
