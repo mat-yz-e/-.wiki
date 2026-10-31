@@ -1,4 +1,7 @@
 
+> <br> BioEmu2 A foundation model for biomolecular structure and dynamics </br>
+> <br> https://github.com/microsoft/bioemu2 </br>
+
 > <br> RFD4-Proteina </br>
 > <br> https://rfd4-proteina.org/#recycling-examples </br>
 
