@@ -1,4 +1,7 @@
 
+> <br> Training Foundation Models with a Single Algorithm </br>
+> <br> https://arxiv.org/abs/2610.40564 </br>
+
 > <br> Model-Optimizer </br>
 > <br> https://github.com/NVIDIA/Model-Optimizer) </br>
 
