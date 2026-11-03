@@ -1,4 +1,7 @@
 
+> <br> Simplifying and Improving On-Policy Distillation for Few-Step Diffusion </br>
+> <br> https://zjwfufu.github.io/SMD-Page/ </br>
+
 > <br> Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps </br>
 > <br> https://tonyauyeung.github.io/scallop/ </br>
 
