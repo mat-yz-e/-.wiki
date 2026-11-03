@@ -1,4 +1,7 @@
 
+> <br> Small molecule structure elucidation from NMR spectra with generative and reasoning models </br>
+> <br> https://chefnmr.cs.princeton.edu/ </br>
+
 > <br> Robust generative transition-state models for unseen chemistry </br>
 > <br> https://www.nature.com/articles/s43588-026-01034-5 </br>
 
