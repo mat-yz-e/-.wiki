@@ -1,4 +1,7 @@
 
+> <br> Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data </br>
+> <br> https://github.com/NVIDIA/auto-ontology </br>
+
 > <br> HeavyDB is an in-memory, column store, SQL relational database designed from the ground up to run on GPUs. </br>
 > <br> https://github.com/heavyai/heavydb </br>
 
