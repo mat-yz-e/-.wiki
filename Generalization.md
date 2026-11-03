@@ -1,4 +1,7 @@
 
+> <br> Emergence of diffusion models from associative memory through memorization and generalization </br>
+> <br> https://www.nature.com/articles/s41467-026-78727-y </br>
+
 > <br> A Theoretical Analysis of Generalization Dynamics in Neural Networks under Gradient Descent with Weight Decay </brZ> 
 > <br> https://arxiv.org/abs/2609.07755 </br>
 
