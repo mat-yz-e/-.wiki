@@ -1,4 +1,7 @@
 
+> <br> Learn Harness Engineering </br>
+> <br> https://github.com/walkinglabs/learn-harness-engineering </br>
+
 > <br> Applied Agentic Software Engineering </br>
 > <br> https://eecs498-aase.github.io/index.html </br>
 
