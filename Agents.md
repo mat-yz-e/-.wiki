@@ -1,7 +1,5 @@
 
-> <br> Kiro Crew
-
-A persistent workspace for development work that self-improves and continues beyond one session </br>
+> <br> Kiro Crew A persistent workspace for development work that self-improves and continues beyond one session </br>
 > <br> https://github.com/kirodotdev/KiroCrew </br>
 
 > <br> HarnessRouter The unified interface for agent harnesses </br>
