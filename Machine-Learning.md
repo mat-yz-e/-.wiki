@@ -1,4 +1,7 @@
 
+> <br> A Pattern Language for Machine Learning Tasks </br>
+> <br> https://arxiv.org/pdf/2606.28984 </br>
+
 > <br> Provable cluster-preserving visualizations with curvature-based stochastic neighbor embeddings </br>
 > <br> https://www.pnas.org/doi/10.1073/pnas.2509171123 </br>
 
