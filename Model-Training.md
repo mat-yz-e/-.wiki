@@ -1,4 +1,7 @@
 
+> <br> The Ultimate MoE Training Handbook </br>
+> <br> https://huggingface.co/spaces/huggingface/moe-blogpost#s-1 </br>
+
 > <br> Training Foundation Models with a Single Algorithm </br>
 > <br> https://arxiv.org/abs/2610.40564 </br>
 
