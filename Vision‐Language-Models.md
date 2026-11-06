@@ -1,4 +1,7 @@
 
+> <br> VFlash Enabling System-1 VLMs for Physical AI. </br>
+> <br> https://research.nvidia.com/labs/lpr/vflash/ </br> 
+
 > <br> Mage-VL — codec-native streaming multimodal model </br>
 > <br> https://huggingface.co/spaces/hugging-apps/mage-vl-demo </br>
 
