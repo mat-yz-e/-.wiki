@@ -1,4 +1,7 @@
 
+> <br> AgentPilot: Let a 9B Model Guide Your Agent’s Next Move—Better and Faster </br>
+> <br> https://github.com/HKUDS/AgentPilot </br>
+
 > <br> Kiro Crew A persistent workspace for development work that self-improves and continues beyond one session </br>
 > <br> https://github.com/kirodotdev/KiroCrew </br>
 
