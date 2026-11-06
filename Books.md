@@ -1,4 +1,7 @@
 
+> <br> Deep Learning for Solving and Estimating Dynamic Models in Economics and Finance </br>
+> <br> https://github.com/sischei/Deep_Learning_for_Solving_And_Estimating_Dynamic_Economic_Models </br>
+
 > <br> Mathematics of Data Science </br>
 > <br> https://arxiv.org/abs/2607.11938 </br>
 
