@@ -1,4 +1,7 @@
 
+> <br> AI search engine and MCP server for bots and agents </br>
+> <br> https://github.com/xerj-org/xerj </br>
+
 > <br> Endee.io – A high-performance vector database </br>
 > <br> https://github.com/endee-io/endee </br>
 
