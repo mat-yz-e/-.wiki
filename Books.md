@@ -1,4 +1,7 @@
 
+> <br> Algorithms for Validation </br>
+> <br> https://algorithmsbook.com/validation/ </br>
+
 > <br> Deep Learning for Solving and Estimating Dynamic Models in Economics and Finance </br>
 > <br> https://github.com/sischei/Deep_Learning_for_Solving_And_Estimating_Dynamic_Economic_Models </br>
 
