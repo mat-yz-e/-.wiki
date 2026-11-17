@@ -53,6 +53,9 @@
 > <br> Deep Learning with Python </br>
 > <br> https://deeplearningwithpython.io </br>
 
+> <br> Mathematical theory of deep learning </br>
+> <br> https://arxiv.org/abs/2407.18384 </br>
+
 > <br> Foundations of Large Language Models </br>
 > <br> https://arxiv.org/abs/2501.09223 </br>
 
