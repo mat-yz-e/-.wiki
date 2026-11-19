@@ -1,4 +1,7 @@
 
+> <br> Predict the airflow around any 3D object </br>
+> <br> https://flow-around-stuff.com/?shape=plane&yaw=0#post </br>
+
 > <br> Symplectic Neural Flows for Modeling and Discovery </br>
 > <br> https://arxiv.org/abs/2412.16787 </br>
 
