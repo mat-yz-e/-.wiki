@@ -1,4 +1,7 @@
 
+> <br> Turn your coding agents into research agents </br>
+> <br> https://github.com/alphaXiv/OpenResearch </br>
+
 > <br> Science Skills </br>
 > <br> https://github.com/google-deepmind/science-skills </br>
 
