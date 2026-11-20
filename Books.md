@@ -1,4 +1,8 @@
 
+> <br> Data-Driven Modeling & Scientific Computation </br>
+> <br> https://faculty.washington.edu/kutz/kutz_book_v2.pdf </br>
+> <br> https://github.com/nathankutz/ScientificComputing </br>
+
 > <br> Algorithms for Validation </br>
 > <br> https://algorithmsbook.com/validation/ </br>
 
