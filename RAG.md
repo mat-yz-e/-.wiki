@@ -1,4 +1,7 @@
 
+> <br> PageIndex: Document Index for Vectorless, Reasoning-based RAG </br>
+> <br> https://github.com/VectifyAI/PageIndex </br>
+
 > <br> PIXELRAG: Web Screenshots Beat Text for Retrieval-Augmented Generation </br>
 > <br> https://github.com/StarTrail-org/PixelRAG </br>
 
