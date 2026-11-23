@@ -1,4 +1,7 @@
 
+> <br> Neural operators for scientific machine learning </br>
+> <br> https://zenteiq-research.github.io/scirex/ </br>
+
 > <br> Scientific Machine Learning for PDEs </br>
 > <br> https://www.scimba.org/ </br>
 
