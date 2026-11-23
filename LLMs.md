@@ -1,4 +1,7 @@
 
+> <br> Inkling 2 Mini </br>
+> <br> https://thinkingmachines.ai/news/inkling-2-mini/ </br>
+
 > <br> Large Flow Language Models </br>
 > <br> https://arxiv.org/abs/2610.28559 </br>
 
