@@ -1,4 +1,7 @@
 
+> <br>  An open-source, clean-room CAE application in pure Rust. </br>
+> <br> https://github.com/tangency-labs/fieldcraft </br>
+
 > <br> Predict the airflow around any 3D object </br>
 > <br> https://flow-around-stuff.com/?shape=plane&yaw=0#post </br>
 
