@@ -1,4 +1,7 @@
 
+> <br> Train your own 64M LLM from scratch in 2 hours. </br>
+> <br> https://github.com/jingyaogong/minimind </br>
+
 > <br> The Ultimate MoE Training Handbook </br>
 > <br> https://huggingface.co/spaces/huggingface/moe-blogpost#s-1 </br>
 
