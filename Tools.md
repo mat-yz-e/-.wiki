@@ -1,4 +1,7 @@
 
+> <br> Open-source download manager  </br>
+> <br> https://github.com/OpenSelena/libreget </br>
+
 > <br> Programmatic video for coding agents </br>
 > <br> https://github.com/nexu-io/html-video </br>
 
