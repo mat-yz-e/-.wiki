@@ -1,4 +1,7 @@
 
+> <br> Search From the Start: Search-Native Pretraining for Language Models </br>
+> <br> https://arxiv.org/abs/2611.26809 </br>
+
 > <br> AI search engine and MCP server for bots and agents </br>
 > <br> https://github.com/xerj-org/xerj </br>
 
