@@ -1,4 +1,7 @@
 
+> <br> eBPF-based security platform </br>
+> <br> https://github.com/shirudo-dev/shirudo </br>
+
 > <br> Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents </br>
 > <br> https://github.com/vercel-labs/deepsec/ </br>
 
