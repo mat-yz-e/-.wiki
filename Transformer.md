@@ -1,4 +1,7 @@
 
+> <br> The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers </br>
+> <br> https://github.com/Interactive-Active-AI/NextTransformer </br>
+
 > <br>  Sparser, Faster, Lighter Transformer Language Models </br>
 > <br> https://github.com/SakanaAI/sparser-faster-llms </br>
 
