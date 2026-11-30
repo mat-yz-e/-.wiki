@@ -1,4 +1,7 @@
 
+> <br> Learning to evolve by matching velocities </br>
+> <br> https://arxiv.org/pdf/2611.00448 </br>
+
 > <br>  An open-source, clean-room CAE application in pure Rust. </br>
 > <br> https://github.com/tangency-labs/fieldcraft </br>
 
