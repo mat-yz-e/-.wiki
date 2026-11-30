@@ -1,4 +1,7 @@
 
+> <br> Probability and Statistics for Data Science </br>
+> <br> https://www.ps4ds.net/ </br>
+
 > <br> Data-Driven Modeling & Scientific Computation </br>
 > <br> https://faculty.washington.edu/kutz/kutz_book_v2.pdf </br>
 > <br> https://github.com/nathankutz/ScientificComputing </br>
