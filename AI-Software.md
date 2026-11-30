@@ -1,4 +1,7 @@
 
+> <br> An embeddable, portable, branchable virtual machine to safely run Agents locally. </br>
+> <br> https://github.com/smol-machines/smolvm </br>
+
 > <br> Code understanding for the world of autonomous software factories. </br>
 > <br> https://github.com/awslabs/codekb </br>
 
