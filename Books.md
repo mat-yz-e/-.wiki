@@ -1,4 +1,7 @@
 
+> <br> Dive into Deep Learning </br>
+> <br> https://d2l.ai/ </br>
+
 > <br> Probability and Statistics for Data Science </br>
 > <br> https://www.ps4ds.net/ </br>
 
