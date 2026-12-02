@@ -1,4 +1,7 @@
 
+> <br> Scalable AI </br>
+> <br> https://scalable-ai.eecs.berkeley.edu/F2026/ </br>
+
 > <br> Learn Harness Engineering </br>
 > <br> https://github.com/walkinglabs/learn-harness-engineering </br>
 
