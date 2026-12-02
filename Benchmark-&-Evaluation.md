@@ -1,4 +1,7 @@
 
+> <br> [Laminar](https://laminar.sh/) is an open-source observability platform purpose-built for AI agents. </br>
+> <br> https://github.com/lmnr-ai/lmnr </br>
+
 > <br> Soft-Prompt Tuning for Fair and Efficient LLM Benchmark Evaluation </br>
 > <br> https://arxiv.org/abs/2606.12117 </br>
 
