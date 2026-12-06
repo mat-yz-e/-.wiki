@@ -1,4 +1,7 @@
 
+> <br> Amazon Ergo </br>
+> <br> https://huggingface.co/Amazon-FMR/Ergo </br>
+
 > <br> Inkling 2 Mini </br>
 > <br> https://thinkingmachines.ai/news/inkling-2-mini/ </br>
 > <br> https://www.goodfire.com/research/interpreting-inkling-2-mini/ </br>
