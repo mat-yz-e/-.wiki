@@ -1,4 +1,7 @@
 
+> <br> aura: AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution </br> 
+> <br> https://github.com/kyutai-labs/aura </br>
+
 > <br> Supertonic is a lightning-fast, on-device multilingual text-to-speech system </br>
 > <br> https://github.com/supertone-inc/supertonic </br>
 
