@@ -1,5 +1,5 @@
 
-> <br> LiteLM Google's on-device runtime for high-performance ML & GenAI deployment on edge platforms. </br>
+> <br> LiteRT Google's on-device runtime for high-performance ML & GenAI deployment on edge platforms. </br>
 > <br> https://github.com/google-ai-edge/LiteRT </br>
 
 > <br> The simplest way to serve AI/ML models in production </br>
