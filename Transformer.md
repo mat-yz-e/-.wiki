@@ -1,4 +1,7 @@
 
+> <br> NCM: Next Concept Modeling </br>
+> <br> https://github.com/HazyResearch/ncm </br>
+
 > <br> The comprehensive, cutting-edge open-source framework, benchmark and auto-research platform for next-generation Transformers </br>
 > <br> https://github.com/Interactive-Active-AI/NextTransformer </br>
 
