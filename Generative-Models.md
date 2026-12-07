@@ -1,3 +1,5 @@
+> <br> Beckmann Transport Models: From Autonomous Flows to One-Step Maps </br>
+> <br> https://arxiv.org/abs/2608.01692 </br>
 
 > <br> Simplifying and Improving On-Policy Distillation for Few-Step Diffusion </br>
 > <br> https://zjwfufu.github.io/SMD-Page/ </br>
