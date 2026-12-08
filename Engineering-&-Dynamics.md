@@ -1,4 +1,7 @@
 
+> <br> Querying Gaussian Futures for End-to-End Autonomous Driving </br>
+> <br> https://gausspilot.github.io/ </br>
+
 > <br> Learning to evolve by matching velocities </br>
 > <br> https://arxiv.org/pdf/2611.00448 </br>
 
