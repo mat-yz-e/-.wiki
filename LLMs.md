@@ -1,4 +1,7 @@
 
+> <br> Towards Training Your Language Flow Model from Scratch </br>
+> <br> https://bfl.ai/research/flung </br>
+
 > <br> Amazon Ergo </br>
 > <br> https://huggingface.co/Amazon-FMR/Ergo </br>
 
