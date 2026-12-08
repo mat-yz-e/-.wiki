@@ -1,4 +1,9 @@
 
+> <br>  Chronos-3: Steering forecasts with natural language </br>
+> <br> https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language </br>
+
+> <br> TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification </br>
+> <br> https://github.com/EDF-Lab/ts-icl </br> 
 
 > <br> Ensemble Modeling for Time Series Forecasting: an Adaptive Robust Optimization Approach </br>
 > <br> https://github.com/leobix/adaptive_ensemble </br>
