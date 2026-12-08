@@ -1,5 +1,8 @@
 
-> <br> > <br> Manifold-Aligned World-Action Modeling for Real-Time Robot Control </br> 
+> <br> FLUX 3 Action </br>
+> <br> https://bfl.ai/models/flux-3-action </br>
+
+> <br> Manifold-Aligned World-Action Modeling for Real-Time Robot Control </br> 
 > <br> https://ucd-dare.github.io/VITA-WAM/ </br>
 
 > <br>  FLUX 3 Action Base  </br>
