@@ -1,4 +1,8 @@
 
+
+> <br> Ensemble Modeling for Time Series Forecasting: an Adaptive Robust Optimization Approach </br>
+> <br> https://github.com/leobix/adaptive_ensemble </br>
+
 > <br> Timestral </br>
 > <br> https://github.com/mistralai/timestral </br>
 
