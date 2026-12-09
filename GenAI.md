@@ -1,4 +1,7 @@
 
+> <br> Ideogram 4.6 dev: Open image model at the frontier of precise editing </br>
+> <br> https://huggingface.co/ideogram-ai/Ideogram-4.6-dev </br>
+
 > <br> PDMD: Projected Distribution Matching Distillation for Video Diffusion Models </br>
 > <br> https://arxiv.org/abs/2609.35768 </br>
 
