@@ -1,4 +1,7 @@
 
+> <br> Unifying Reasoning and Planning through Energy Minimization </br>
+> <br> https://arxiv.org/abs/2612.07853 </br>
+
 > <br> Flow Reasoning Models: Turning Flows Into Efficient Recurrent Reasoners </br>
 > <br> https://arxiv.org/abs/2606.29150 </br>
 
