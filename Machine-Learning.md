@@ -1,4 +1,7 @@
 
+> <br> An Energy-Based Perspective on Machine Learning </br>
+> <br> https://arxiv.org/abs/2611.14383 </br>
+
 > <br> A Pattern Language for Machine Learning Tasks </br>
 > <br> https://arxiv.org/pdf/2606.28984 </br>
 
