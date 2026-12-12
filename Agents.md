@@ -1,6 +1,7 @@
 
 > <br> https://github.com/strands-labs/strands-decider </br>
 > <br> Strands Decider - A small, fast decision model for agentic AI </br>
+https://github.com/strands-agents/harness-sdk
 > <br> https://github.com/strands-labs/ai-functions </br>
 
 > <br> AgentPilot: Let a 9B Model Guide Your Agent’s Next Move—Better and Faster </br>
