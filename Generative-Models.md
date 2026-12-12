@@ -1,3 +1,7 @@
+
+> <br> When Riemann flows with Wasserstein: Generative Modeling of Probability Distributions on Manifolds </br>
+> <br> https://arxiv.org/abs/2609.25659 </br>
+
 > <br> Beckmann Transport Models: From Autonomous Flows to One-Step Maps </br>
 > <br> https://arxiv.org/abs/2608.01692 </br>
 
