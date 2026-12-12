@@ -1,4 +1,7 @@
 
+> <br> Emergent weight morphologies in deep neural networks </br>
+> <br> https://www.nature.com/articles/s41467-026-79714-z#code-availability </br>
+
 > <br> Improving Neural Network Training by Decoupling the Magnitude and Direction of Weight Vectors </br>
 > <br> https://arxiv.org/abs/2606.25971 </br>
 
