@@ -1,4 +1,7 @@
 
+> <br> AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression </br>
+> <br> https://arxiv.org/abs/2612.05524 </br>
+
 > <br> Ideogram 4.6 dev: Open image model at the frontier of precise editing </br>
 > <br> https://huggingface.co/ideogram-ai/Ideogram-4.6-dev </br>
 
