@@ -1,4 +1,7 @@
 
+> <br> FlashRetrieve: Searching 100M+ documents in 56 microseconds </br>
+> <br> https://retrieval.blog/flash-retr/ </br>
+
 > <br> Search From the Start: Search-Native Pretraining for Language Models </br>
 > <br> https://arxiv.org/abs/2611.26809 </br>
 
