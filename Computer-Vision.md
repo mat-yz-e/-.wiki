@@ -1,4 +1,7 @@
 
+> <br> Agentic Geometric Perception </br>
+> <br> https://agentic-geometric-perception.github.io/ </br>
+
 > <br> A 4B grounding foundation model for physical intelligence </br>
 > <br> https://github.com/groundingpi/GroundingPI </br>
 
