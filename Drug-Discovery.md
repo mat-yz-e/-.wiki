@@ -1,4 +1,7 @@
 
+> <br> Generative models in industrial drug discovery: perspectives from REINVENT </br>
+> <br> https://pubs.rsc.org/sc/article/doi/10.1039/d6sc06542b/1386871/Generative-models-in-industrial-drug-discovery </br>
+
 > <br> A Unified 3D Generative Model for Synthesizable Structure-Based Drug Design </br>
 > <br> https://github.com/LPDI-EPFL/lddm </br>
 
