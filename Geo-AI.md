@@ -1,4 +1,7 @@
 
+> <br> Regional climate risk assessment from climate models using probabilistic machine learning </br>
+> <br> https://github.com/google-research/swirl-dynamics/tree/main/swirl_dynamics/projects/genfocal </br>
+
 > <br> Valdrada is a city-scale digital twin of New York City </br>
 > <br> https://mehmetkeremturkcan.com/valdrada/ </br>
 
