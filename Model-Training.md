@@ -1,4 +1,7 @@
 
+> <br> Geometric imprinting in pretraining </br>
+> <br> https://www.radicalnumerics.ai/blog/geometric-imprinting-pretraining </br>
+
 > <br> Train your own 64M LLM from scratch in 2 hours. </br>
 > <br> https://github.com/jingyaogong/minimind </br>
 
