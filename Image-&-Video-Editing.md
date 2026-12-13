@@ -1,4 +1,7 @@
 
+> Surround - Camera-Controllable 360° Video Generation from Sparse7br Views via Persistent 3D Conditioning </br>
+> <br> https://github.com/facebookresearch/surround </br>
+
 > <br> HyperFrames - The open-source AI video editor: create, edit, remake </br>
 > <br> https://github.com/heygen-com/hyperframes </br>
 
