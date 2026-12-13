@@ -1,4 +1,7 @@
 
+> <br> SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust </br>
+> <br> https://github.com/rsasaki0109/visloc-rs </br>
+
 > br> OrthoSLAM - Aerial Localization and Mapping without a Surface Model </br>
 > <br> https://tum-vision.github.io/OrthoSLAM/#flight </br>
 
