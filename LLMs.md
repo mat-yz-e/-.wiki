@@ -1,4 +1,7 @@
 
+> <br>  Qwen4-35B-A3B · GSQ-RCO GGUFs  </br>
+> <br> https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF </br>
+
 > <br> Towards Training Your Language Flow Model from Scratch </br>
 > <br> https://bfl.ai/research/flung </br>
 
