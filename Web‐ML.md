@@ -1,4 +1,6 @@
 
+> <br> https://huggingface.co/spaces/webgpu-kernels/diffusers.js </br>
+
 > <br> WebGPU-accelerated Mixture of Experts </br>
 > <br> https://huggingface.co/spaces/LiquidAI/LFM2-MoE-WebGPU </br>
 
