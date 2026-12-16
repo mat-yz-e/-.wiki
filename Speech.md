@@ -1,4 +1,7 @@
 
+> <br> Caramel-2, a voice model that runs on your MacBook </br>
+> <br> https://github.com/naklecha/caramel-2 </br>
+
 > <br> aura: AURA is a 1.3B speech-to-video generative model that runs in real time on a single H100 GPU at 576px resolution </br> 
 > <br> https://github.com/kyutai-labs/aura </br>
 
