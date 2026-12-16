@@ -1,4 +1,7 @@
 
+> <br> EfficientStream Towards Real-Time Streaming Video Understanding on Mobile Devices </br>
+> <br> https://ahmedheakl.github.io/EfficientStream/#top </br>
+
 > <br> VFlash Enabling System-1 VLMs for Physical AI. </br>
 > <br> https://research.nvidia.com/labs/lpr/vflash/ </br> 
 
