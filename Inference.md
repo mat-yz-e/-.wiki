@@ -1,4 +1,7 @@
 
+> <br> Unfolding Generative Flows with Koopman Operators: Trajectory-Preserving Linearization </br>
+> <br> https://github.com/facebookresearch/loopmap </br>
+
 > <br> LiteRT Google's on-device runtime for high-performance ML & GenAI deployment on edge platforms. </br>
 > <br> https://github.com/google-ai-edge/LiteRT </br>
 
