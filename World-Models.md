@@ -1,4 +1,7 @@
 
+> <br> Code World Model Official Repo </br>
+> <br> https://github.com/buaacyw/code-world-model </br>
+
 > <br> Open-source Dreamer world-model implementation in JAX </br>
 > <br> https://github.com/next-state/open-dreamer </br>
 
