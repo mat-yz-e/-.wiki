@@ -1,6 +1,4 @@
 
-> <br> Structure-from-Motion by Looping a Feedforward Transformer </br>
-> <br> https://github.com/facebookresearch/loopmap </br>
 
 > <br> LiteRT Google's on-device runtime for high-performance ML & GenAI deployment on edge platforms. </br>
 > <br> https://github.com/google-ai-edge/LiteRT </br>
