@@ -1,4 +1,7 @@
 
+> <br> NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents </br>
+> <br> https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/ </br>
+
 > <br>  Qwen4-35B-A3B · GSQ-RCO GGUFs  </br>
 > <br> https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF </br>
 
