@@ -1,4 +1,7 @@
 
+> <br> Automated failure analysis for models and agent harnesses. </br>
+> <br> https://github.com/NVIDIA/AutoFA </br>
+
 > <br> An embeddable, portable, branchable virtual machine to safely run Agents locally. </br>
 > <br> https://github.com/smol-machines/smolvm </br>
 
