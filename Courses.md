@@ -1,4 +1,8 @@
 
+
+> <br> CS 221M: Mechanistic Interpretability </br>
+> <br> https://cs221m.github.io/ </br>
+
 > <br> Scalable AI </br>
 > <br> https://scalable-ai.eecs.berkeley.edu/F2026/ </br>
 
