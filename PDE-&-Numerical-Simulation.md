@@ -1,4 +1,7 @@
 
+> <br> Towards a Unified Approach to Numerics and Proofs in Partial Differential Equations </br>
+> <br> https://www.robertj1.com/ai4science/numerical-mathematics-in-lean/ </br>
+
 > <br> Neural operators for scientific machine learning </br>
 > <br> https://zenteiq-research.github.io/scirex/ </br>
 
