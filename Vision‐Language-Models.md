@@ -1,4 +1,7 @@
 
+> <br> Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything. </br>
+> <br> https://github.com/baidu/Unlimited-SVG </br>
+
 > <br> EfficientStream Towards Real-Time Streaming Video Understanding on Mobile Devices </br>
 > <br> https://ahmedheakl.github.io/EfficientStream/#top </br>
 
