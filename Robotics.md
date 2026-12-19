@@ -1,4 +1,7 @@
 
+> <br> STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World </br>
+> <br> https://github.com/ExcitedButter/STRING </br>
+
 > <br> SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust </br>
 > <br> https://github.com/rsasaki0109/visloc-rs </br>
 
