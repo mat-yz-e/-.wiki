@@ -1,4 +1,7 @@
 
+> <br> Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models </br>
+> <br> https://research.meta.ai/blog/muse-glimmer-1-5 </br>
+
 > <br> NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents </br>
 > <br> https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/ </br>
 
