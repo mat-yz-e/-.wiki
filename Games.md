@@ -1,4 +1,7 @@
 
+> <br> The open-source studio for making games with AI. </br>
+> <br> https://github.com/WhiteTowerAI/ohmygame </br>
+
 > <br>  MultiGen: Level-Design for Editable Multiplayer Worlds in Diffusion Game Engines </br>
 > <br> https://ryanpo.com/multigen/ </br>
 
