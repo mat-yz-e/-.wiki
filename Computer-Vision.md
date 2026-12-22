@@ -1,4 +1,7 @@
 
+> <br> Open vocaulary object counting </br>
+> <br> https://github.com/jerpelhan/GECO3 </br>
+
 > <br> Agentic Geometric Perception </br>
 > <br> https://agentic-geometric-perception.github.io/ </br>
 
