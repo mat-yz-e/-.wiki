@@ -1,4 +1,7 @@
 
+> <br> A 99KB machine learning library for extracting articles from HTML </br>
+> <br> https://webxtract.taekim.dev/ </br>
+
 > <br> dots.ocr - Multilingual Document Layout Parsing in a Single Vision-Language Model  </br>
 > <br> https://github.com/rednote-hilab/dots.ocr </br>
 
