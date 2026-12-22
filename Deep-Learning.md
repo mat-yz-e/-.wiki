@@ -1,4 +1,7 @@
 
+> <br> The Emergent Symbolic Structure of Artificial Neural Networks </br>
+> <br> https://arxiv.org/pdf/2608.29530 </br>
+
 > <br> Emergent weight morphologies in deep neural networks </br>
 > <br> https://www.nature.com/articles/s41467-026-79714-z#code-availability </br>
 
