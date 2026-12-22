@@ -1,4 +1,6 @@
 
+> <br> https://www.cumhuriyet.com.tr/bilim-teknoloji/fosil-yakita-alternatif-olabilir-karbondioksitten-plastik-uretildi-2567140 </br>
+
 > <br> https://www.dunya.com/ekonomi/istanbulun-gobeginden-koye-tasinda-bir-inekle-basladi-simdi-ciftlik-sahibi-haberi-851060 </br>
 
 > <br> https://www.cumhuriyet.com.tr/cumhuriyet-pazar/steinbeck-in-cathy-sine-yeni-bir-bakis-2545442 </br>
