@@ -1,4 +1,7 @@
 
+> <br> Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds </br>
+> <br> https://arxiv.org/abs/2603.28764 </br>
+
 > <br> Exploy: EXport and dePLOY Reinforcement Learning policies </br>
 > <br> https://github.com/rai-opensource/exploy </br>
 
