@@ -1,4 +1,7 @@
 
+> <br> Koopman Flow Maps: Mode Structure for Flow Map Matching </br>
+> <br> https://arxiv.org/pdf/2612.14356 </br> 
+
 > <br> When Riemann flows with Wasserstein: Generative Modeling of Probability Distributions on Manifolds </br>
 > <br> https://arxiv.org/abs/2609.25659 </br>
 
