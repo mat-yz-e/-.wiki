@@ -1,4 +1,7 @@
 
+> <br> Fisher information and the geometry of memorization in neural networks </br>
+> <br> https://arxiv.org/abs/2610.16161 </br>
+
 > <br> Emergence of diffusion models from associative memory through memorization and generalization </br>
 > <br> https://www.nature.com/articles/s41467-026-78727-y </br>
 
