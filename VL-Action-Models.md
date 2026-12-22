@@ -1,4 +1,7 @@
 
+> <br> Datum-4B A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents </br>
+> <br> https://bennidict23.github.io/Datum-4B </br>
+
 > <br> FLUX 3 Action </br>
 > <br> https://bfl.ai/models/flux-3-action </br>
 
