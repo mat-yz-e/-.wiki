@@ -1,4 +1,7 @@
 
+> <br> Multiagent Intelligence at Scale </br>
+> <br> https://github.com/microsoft/Agensh </br>
+
 > <br> https://github.com/strands-labs/strands-decider </br>
 > <br> Strands Decider - A small, fast decision model for agentic AI </br>
 > <br> https://github.com/strands-agents/harness-sdk </br>
