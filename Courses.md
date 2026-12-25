@@ -1,4 +1,6 @@
 
+> <br> NLP: Self-supervised Models </br>
+> <br> https://self-supervised.cs.jhu.edu/fa2026/ </br>
 
 > <br> CS 221M: Mechanistic Interpretability </br>
 > <br> https://cs221m.github.io/ </br>
